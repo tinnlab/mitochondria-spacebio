@@ -1,0 +1,476 @@
+module	group	gene
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	CIAO1
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	CIAO2A
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	CIAO2B
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	CIAO3
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	CIAPIN1
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	GLRX3
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	MMS19
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	NDOR1
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	NUBP1
+Fe-S cluster biogenesis and clients	Cytosolic CIA biogenesis	NUBP2
+Fe-S cluster biogenesis and clients	Fe-S clients: respiratory and TCA	ACO2
+Fe-S cluster biogenesis and clients	Fe-S clients: respiratory and TCA	ETFDH
+Fe-S cluster biogenesis and clients	Fe-S clients: respiratory and TCA	LIAS
+Fe-S cluster biogenesis and clients	Fe-S clients: respiratory and TCA	UQCRFS1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	ABCB7
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	BOLA1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	BOLA3
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	CISD1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	CISD3
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	FDX1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	FDX2
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	FDXR
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	FXN
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	GLRX5
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	GRPEL1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	GRPEL2
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	HSCB
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	HSPA9
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	IBA57
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	ISCA1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	ISCA2
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	ISCU
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	LYRM4
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	NFS1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	NFU1
+Fe-S cluster biogenesis and clients	Mitochondrial ISC biogenesis	NUBPL
+HIF pathway	HIF family	ARNT
+HIF pathway	HIF family	EPAS1
+HIF pathway	HIF family	HIF1A
+HIF pathway	HIF family	HIF3A
+HIF pathway	HIF regulators	EGLN1
+HIF pathway	HIF regulators	EGLN2
+HIF pathway	HIF regulators	EGLN3
+HIF pathway	HIF regulators	EP300
+HIF pathway	HIF regulators	VHL
+HIF pathway	HIF1A regulation of mitochondria	COX4I2
+HIF pathway	HIF1A regulation of mitochondria	GFER
+HIF pathway	HIF1A regulation of mitochondria	PDK1
+HIF pathway	Selected HIF targets, ABCG2 to MET	ABCG2
+HIF pathway	Selected HIF targets, ABCG2 to MET	ADM
+HIF pathway	Selected HIF targets, ABCG2 to MET	ANGPT1
+HIF pathway	Selected HIF targets, ABCG2 to MET	ANGPT2
+HIF pathway	Selected HIF targets, ABCG2 to MET	ANGPTL4
+HIF pathway	Selected HIF targets, ABCG2 to MET	AURKA
+HIF pathway	Selected HIF targets, ABCG2 to MET	CCN2
+HIF pathway	Selected HIF targets, ABCG2 to MET	CP
+HIF pathway	Selected HIF targets, ABCG2 to MET	CTSC
+HIF pathway	Selected HIF targets, ABCG2 to MET	CXCL12
+HIF pathway	Selected HIF targets, ABCG2 to MET	CXCR4
+HIF pathway	Selected HIF targets, ABCG2 to MET	CYBB
+HIF pathway	Selected HIF targets, ABCG2 to MET	EDN1
+HIF pathway	Selected HIF targets, ABCG2 to MET	ENG
+HIF pathway	Selected HIF targets, ABCG2 to MET	EPO
+HIF pathway	Selected HIF targets, ABCG2 to MET	FECH
+HIF pathway	Selected HIF targets, ABCG2 to MET	FLT1
+HIF pathway	Selected HIF targets, ABCG2 to MET	GADD45A
+HIF pathway	Selected HIF targets, ABCG2 to MET	GPX3
+HIF pathway	Selected HIF targets, ABCG2 to MET	HMOX1
+HIF pathway	Selected HIF targets, ABCG2 to MET	ID2
+HIF pathway	Selected HIF targets, ABCG2 to MET	IGF2
+HIF pathway	Selected HIF targets, ABCG2 to MET	IGFBP3
+HIF pathway	Selected HIF targets, ABCG2 to MET	KDR
+HIF pathway	Selected HIF targets, ABCG2 to MET	L1CAM
+HIF pathway	Selected HIF targets, ABCG2 to MET	LEP
+HIF pathway	Selected HIF targets, ABCG2 to MET	LGALS1
+HIF pathway	Selected HIF targets, ABCG2 to MET	LOX
+HIF pathway	Selected HIF targets, ABCG2 to MET	LOXL2
+HIF pathway	Selected HIF targets, ABCG2 to MET	LOXL4
+HIF pathway	Selected HIF targets, ABCG2 to MET	MET
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	MMP1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	MMP14
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	MMP2
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	MMP9
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	NDRG1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	NOS2
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	NOS3
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	NPM1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	NPPA
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	NR4A1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	NT5E
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	PDGFB
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	PGF
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	PGM1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	PLAUR
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	PMAIP1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	POU5F1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	PPP5C
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	RORA
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	SERPINE1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	SNAI1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	SNAI2
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	SOD2
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	STC2
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	TCF3
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	TERT
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	TF
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	TFF3
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	TGFA
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	TGFB3
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	TWIST1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	VEGFA
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	VIM
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	WT1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	ZEB1
+HIF pathway	Selected HIF targets, MMP1 to ZEB2	ZEB2
+Mitophagy	Autophagy machinery	AMBRA1
+Mitophagy	Autophagy machinery	ATG12
+Mitophagy	Autophagy machinery	ATG13
+Mitophagy	Autophagy machinery	ATG14
+Mitophagy	Autophagy machinery	ATG16L1
+Mitophagy	Autophagy machinery	ATG3
+Mitophagy	Autophagy machinery	ATG4A
+Mitophagy	Autophagy machinery	ATG4B
+Mitophagy	Autophagy machinery	ATG4D
+Mitophagy	Autophagy machinery	ATG5
+Mitophagy	Autophagy machinery	ATG7
+Mitophagy	Autophagy machinery	ATG9A
+Mitophagy	Autophagy machinery	ATG9B
+Mitophagy	Autophagy machinery	BECN1
+Mitophagy	Autophagy machinery	GABARAP
+Mitophagy	Autophagy machinery	GABARAPL1
+Mitophagy	Autophagy machinery	GABARAPL2
+Mitophagy	Autophagy machinery	MAP1LC3A
+Mitophagy	Autophagy machinery	MAP1LC3B
+Mitophagy	Autophagy machinery	MAP1LC3C
+Mitophagy	Autophagy machinery	PIK3C3
+Mitophagy	Autophagy machinery	RB1CC1
+Mitophagy	Autophagy machinery	ULK1
+Mitophagy	Autophagy machinery	VPS13D
+Mitophagy	Autophagy machinery	WDR45B
+Mitophagy	Autophagy machinery	WIPI1
+Mitophagy	Autophagy machinery	WIPI2
+Mitophagy	Autophagy machinery	ZFYVE1
+Mitophagy	Receptor-mediated	BCL2L1
+Mitophagy	Receptor-mediated	BCL2L13
+Mitophagy	Receptor-mediated	BNIP3
+Mitophagy	Receptor-mediated	BNIP3L
+Mitophagy	Receptor-mediated	CSNK2A1
+Mitophagy	Receptor-mediated	CSNK2A2
+Mitophagy	Receptor-mediated	FBXL4
+Mitophagy	Receptor-mediated	FKBP8
+Mitophagy	Receptor-mediated	FUNDC1
+Mitophagy	Receptor-mediated	MAPK8
+Mitophagy	Receptor-mediated	MAPK9
+Mitophagy	Receptor-mediated	MARCHF5
+Mitophagy	Receptor-mediated	MCL1
+Mitophagy	Receptor-mediated	NLRX1
+Mitophagy	Receptor-mediated	PPTC7
+Mitophagy	Receptor-mediated	SAMM50
+Mitophagy	Receptor-mediated	SRC
+Mitophagy	Receptor-mediated	TMEM11
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	AMFR
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	ARIH1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	CALCOCO2
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	FBXO7
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	HDAC6
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	HUWE1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	MFN2
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	MUL1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	NIPSNAP1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	NIPSNAP2
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	OPTN
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	PARK7
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	PARL
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	PGAM5
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	PHB2
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	PINK1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	PRKN
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	RABGEF1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	RHOT1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	RHOT2
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	SIAH1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	SMURF1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	SNCAIP
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	SQSTM1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	TAX1BP1
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	TIMM23
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	TOMM7
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	UBE2D2
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	UBE2D3
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	UBE2L3
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	UBE2N
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	UBXN6
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	USP15
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	USP30
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	USP8
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	VCP
+Mitophagy	Ubiquitin-dependent (PINK1/PRKN)	VDAC1
+Mitoribosome subunits	Large subunit (39S)	MRPL1
+Mitoribosome subunits	Large subunit (39S)	MRPL10
+Mitoribosome subunits	Large subunit (39S)	MRPL11
+Mitoribosome subunits	Large subunit (39S)	MRPL12
+Mitoribosome subunits	Large subunit (39S)	MRPL13
+Mitoribosome subunits	Large subunit (39S)	MRPL14
+Mitoribosome subunits	Large subunit (39S)	MRPL15
+Mitoribosome subunits	Large subunit (39S)	MRPL16
+Mitoribosome subunits	Large subunit (39S)	MRPL17
+Mitoribosome subunits	Large subunit (39S)	MRPL18
+Mitoribosome subunits	Large subunit (39S)	MRPL19
+Mitoribosome subunits	Large subunit (39S)	MRPL2
+Mitoribosome subunits	Large subunit (39S)	MRPL20
+Mitoribosome subunits	Large subunit (39S)	MRPL21
+Mitoribosome subunits	Large subunit (39S)	MRPL22
+Mitoribosome subunits	Large subunit (39S)	MRPL23
+Mitoribosome subunits	Large subunit (39S)	MRPL24
+Mitoribosome subunits	Large subunit (39S)	MRPL27
+Mitoribosome subunits	Large subunit (39S)	MRPL28
+Mitoribosome subunits	Large subunit (39S)	MRPL3
+Mitoribosome subunits	Large subunit (39S)	MRPL30
+Mitoribosome subunits	Large subunit (39S)	MRPL32
+Mitoribosome subunits	Large subunit (39S)	MRPL33
+Mitoribosome subunits	Large subunit (39S)	MRPL34
+Mitoribosome subunits	Large subunit (39S)	MRPL35
+Mitoribosome subunits	Large subunit (39S)	MRPL36
+Mitoribosome subunits	Large subunit (39S)	MRPL37
+Mitoribosome subunits	Large subunit (39S)	MRPL38
+Mitoribosome subunits	Large subunit (39S)	MRPL39
+Mitoribosome subunits	Large subunit (39S)	MRPL4
+Mitoribosome subunits	Large subunit (39S)	MRPL40
+Mitoribosome subunits	Large subunit (39S)	MRPL41
+Mitoribosome subunits	Large subunit (39S)	MRPL42
+Mitoribosome subunits	Large subunit (39S)	MRPL43
+Mitoribosome subunits	Large subunit (39S)	MRPL44
+Mitoribosome subunits	Large subunit (39S)	MRPL45
+Mitoribosome subunits	Large subunit (39S)	MRPL46
+Mitoribosome subunits	Large subunit (39S)	MRPL47
+Mitoribosome subunits	Large subunit (39S)	MRPL48
+Mitoribosome subunits	Large subunit (39S)	MRPL49
+Mitoribosome subunits	Large subunit (39S)	MRPL50
+Mitoribosome subunits	Large subunit (39S)	MRPL51
+Mitoribosome subunits	Large subunit (39S)	MRPL52
+Mitoribosome subunits	Large subunit (39S)	MRPL53
+Mitoribosome subunits	Large subunit (39S)	MRPL54
+Mitoribosome subunits	Large subunit (39S)	MRPL55
+Mitoribosome subunits	Large subunit (39S)	MRPL57
+Mitoribosome subunits	Large subunit (39S)	MRPL58
+Mitoribosome subunits	Large subunit (39S)	MRPL9
+Mitoribosome subunits	Not assigned to a subunit in the custom set	AURKAIP1
+Mitoribosome subunits	Not assigned to a subunit in the custom set	CHCHD1
+Mitoribosome subunits	Not assigned to a subunit in the custom set	DAP3
+Mitoribosome subunits	Not assigned to a subunit in the custom set	GADD45GIP1
+Mitoribosome subunits	Not assigned to a subunit in the custom set	MRPS36
+Mitoribosome subunits	Not assigned to a subunit in the custom set	PTCD3
+Mitoribosome subunits	Small subunit (28S)	MRPS10
+Mitoribosome subunits	Small subunit (28S)	MRPS11
+Mitoribosome subunits	Small subunit (28S)	MRPS12
+Mitoribosome subunits	Small subunit (28S)	MRPS14
+Mitoribosome subunits	Small subunit (28S)	MRPS15
+Mitoribosome subunits	Small subunit (28S)	MRPS16
+Mitoribosome subunits	Small subunit (28S)	MRPS17
+Mitoribosome subunits	Small subunit (28S)	MRPS18A
+Mitoribosome subunits	Small subunit (28S)	MRPS18B
+Mitoribosome subunits	Small subunit (28S)	MRPS18C
+Mitoribosome subunits	Small subunit (28S)	MRPS2
+Mitoribosome subunits	Small subunit (28S)	MRPS21
+Mitoribosome subunits	Small subunit (28S)	MRPS22
+Mitoribosome subunits	Small subunit (28S)	MRPS23
+Mitoribosome subunits	Small subunit (28S)	MRPS24
+Mitoribosome subunits	Small subunit (28S)	MRPS25
+Mitoribosome subunits	Small subunit (28S)	MRPS26
+Mitoribosome subunits	Small subunit (28S)	MRPS27
+Mitoribosome subunits	Small subunit (28S)	MRPS28
+Mitoribosome subunits	Small subunit (28S)	MRPS30
+Mitoribosome subunits	Small subunit (28S)	MRPS31
+Mitoribosome subunits	Small subunit (28S)	MRPS33
+Mitoribosome subunits	Small subunit (28S)	MRPS34
+Mitoribosome subunits	Small subunit (28S)	MRPS35
+Mitoribosome subunits	Small subunit (28S)	MRPS5
+Mitoribosome subunits	Small subunit (28S)	MRPS6
+Mitoribosome subunits	Small subunit (28S)	MRPS7
+Mitoribosome subunits	Small subunit (28S)	MRPS9
+OXPHOS subunits	Complex I mtDNA	MT-ND1
+OXPHOS subunits	Complex I mtDNA	MT-ND2
+OXPHOS subunits	Complex I mtDNA	MT-ND3
+OXPHOS subunits	Complex I mtDNA	MT-ND4
+OXPHOS subunits	Complex I mtDNA	MT-ND4L
+OXPHOS subunits	Complex I mtDNA	MT-ND5
+OXPHOS subunits	Complex I mtDNA	MT-ND6
+OXPHOS subunits	Complex I nuclear	NDUFA1
+OXPHOS subunits	Complex I nuclear	NDUFA10
+OXPHOS subunits	Complex I nuclear	NDUFA11
+OXPHOS subunits	Complex I nuclear	NDUFA12
+OXPHOS subunits	Complex I nuclear	NDUFA13
+OXPHOS subunits	Complex I nuclear	NDUFA2
+OXPHOS subunits	Complex I nuclear	NDUFA3
+OXPHOS subunits	Complex I nuclear	NDUFA5
+OXPHOS subunits	Complex I nuclear	NDUFA6
+OXPHOS subunits	Complex I nuclear	NDUFA7
+OXPHOS subunits	Complex I nuclear	NDUFA8
+OXPHOS subunits	Complex I nuclear	NDUFA9
+OXPHOS subunits	Complex I nuclear	NDUFAB1
+OXPHOS subunits	Complex I nuclear	NDUFB1
+OXPHOS subunits	Complex I nuclear	NDUFB10
+OXPHOS subunits	Complex I nuclear	NDUFB11
+OXPHOS subunits	Complex I nuclear	NDUFB2
+OXPHOS subunits	Complex I nuclear	NDUFB3
+OXPHOS subunits	Complex I nuclear	NDUFB4
+OXPHOS subunits	Complex I nuclear	NDUFB5
+OXPHOS subunits	Complex I nuclear	NDUFB6
+OXPHOS subunits	Complex I nuclear	NDUFB7
+OXPHOS subunits	Complex I nuclear	NDUFB8
+OXPHOS subunits	Complex I nuclear	NDUFB9
+OXPHOS subunits	Complex I nuclear	NDUFC1
+OXPHOS subunits	Complex I nuclear	NDUFC2
+OXPHOS subunits	Complex I nuclear	NDUFS1
+OXPHOS subunits	Complex I nuclear	NDUFS2
+OXPHOS subunits	Complex I nuclear	NDUFS3
+OXPHOS subunits	Complex I nuclear	NDUFS4
+OXPHOS subunits	Complex I nuclear	NDUFS5
+OXPHOS subunits	Complex I nuclear	NDUFS6
+OXPHOS subunits	Complex I nuclear	NDUFS7
+OXPHOS subunits	Complex I nuclear	NDUFS8
+OXPHOS subunits	Complex I nuclear	NDUFV1
+OXPHOS subunits	Complex I nuclear	NDUFV2
+OXPHOS subunits	Complex I nuclear	NDUFV3
+OXPHOS subunits	Complex II nuclear	SDHA
+OXPHOS subunits	Complex II nuclear	SDHB
+OXPHOS subunits	Complex II nuclear	SDHC
+OXPHOS subunits	Complex II nuclear	SDHD
+OXPHOS subunits	Complex III mtDNA	MT-CYB
+OXPHOS subunits	Complex III nuclear	CYC1
+OXPHOS subunits	Complex III nuclear	UQCR10
+OXPHOS subunits	Complex III nuclear	UQCR11
+OXPHOS subunits	Complex III nuclear	UQCRB
+OXPHOS subunits	Complex III nuclear	UQCRC1
+OXPHOS subunits	Complex III nuclear	UQCRC2
+OXPHOS subunits	Complex III nuclear	UQCRH
+OXPHOS subunits	Complex III nuclear	UQCRQ
+OXPHOS subunits	Complex IV mtDNA	MT-CO1
+OXPHOS subunits	Complex IV mtDNA	MT-CO2
+OXPHOS subunits	Complex IV mtDNA	MT-CO3
+OXPHOS subunits	Complex IV nuclear	COX4I1
+OXPHOS subunits	Complex IV nuclear	COX5A
+OXPHOS subunits	Complex IV nuclear	COX5B
+OXPHOS subunits	Complex IV nuclear	COX6A1
+OXPHOS subunits	Complex IV nuclear	COX6A2
+OXPHOS subunits	Complex IV nuclear	COX6B1
+OXPHOS subunits	Complex IV nuclear	COX6B2
+OXPHOS subunits	Complex IV nuclear	COX6C
+OXPHOS subunits	Complex IV nuclear	COX7A1
+OXPHOS subunits	Complex IV nuclear	COX7A2
+OXPHOS subunits	Complex IV nuclear	COX7A2L
+OXPHOS subunits	Complex IV nuclear	COX7B
+OXPHOS subunits	Complex IV nuclear	COX7B2
+OXPHOS subunits	Complex IV nuclear	COX7C
+OXPHOS subunits	Complex IV nuclear	COX8A
+OXPHOS subunits	Complex IV nuclear	COX8C
+OXPHOS subunits	Complex IV nuclear	NDUFA4
+OXPHOS subunits	Complex V mtDNA	MT-ATP6
+OXPHOS subunits	Complex V mtDNA	MT-ATP8
+OXPHOS subunits	Complex V nuclear	ATP5F1A
+OXPHOS subunits	Complex V nuclear	ATP5F1B
+OXPHOS subunits	Complex V nuclear	ATP5F1C
+OXPHOS subunits	Complex V nuclear	ATP5F1D
+OXPHOS subunits	Complex V nuclear	ATP5F1E
+OXPHOS subunits	Complex V nuclear	ATP5IF1
+OXPHOS subunits	Complex V nuclear	ATP5MC1
+OXPHOS subunits	Complex V nuclear	ATP5MC2
+OXPHOS subunits	Complex V nuclear	ATP5MC3
+OXPHOS subunits	Complex V nuclear	ATP5MD
+OXPHOS subunits	Complex V nuclear	ATP5ME
+OXPHOS subunits	Complex V nuclear	ATP5MF
+OXPHOS subunits	Complex V nuclear	ATP5MG
+OXPHOS subunits	Complex V nuclear	ATP5MPL
+OXPHOS subunits	Complex V nuclear	ATP5PB
+OXPHOS subunits	Complex V nuclear	ATP5PD
+OXPHOS subunits	Complex V nuclear	ATP5PF
+OXPHOS subunits	Complex V nuclear	ATP5PO
+OXPHOS subunits	Complex V nuclear	DMAC2L
+mTOR signalling and glycolysis	AKT	AKT1
+mTOR signalling and glycolysis	AKT	AKT2
+mTOR signalling and glycolysis	AKT	AKT3
+mTOR signalling and glycolysis	AMPK	PRKAA2
+mTOR signalling and glycolysis	AMPK	PRKAB1
+mTOR signalling and glycolysis	AMPK	PRKAG1
+mTOR signalling and glycolysis	GSK3B / LKB1 axis	CAB39
+mTOR signalling and glycolysis	GSK3B / LKB1 axis	GSK3B
+mTOR signalling and glycolysis	GSK3B / LKB1 axis	STK11
+mTOR signalling and glycolysis	GSK3B / LKB1 axis	STRADA
+mTOR signalling and glycolysis	Glycolysis	ALDOA
+mTOR signalling and glycolysis	Glycolysis	ENO1
+mTOR signalling and glycolysis	Glycolysis	GAPDH
+mTOR signalling and glycolysis	Glycolysis	GCK
+mTOR signalling and glycolysis	Glycolysis	GPI
+mTOR signalling and glycolysis	Glycolysis	HK1
+mTOR signalling and glycolysis	Glycolysis	HK2
+mTOR signalling and glycolysis	Glycolysis	HK3
+mTOR signalling and glycolysis	Glycolysis	LDHA
+mTOR signalling and glycolysis	Glycolysis	LDHB
+mTOR signalling and glycolysis	Glycolysis	PFKL
+mTOR signalling and glycolysis	Glycolysis	PFKM
+mTOR signalling and glycolysis	Glycolysis	PGK1
+mTOR signalling and glycolysis	Glycolysis	PKM
+mTOR signalling and glycolysis	Glycolysis	SLC16A1
+mTOR signalling and glycolysis	Glycolysis	SLC16A3
+mTOR signalling and glycolysis	Glycolysis	SLC2A1
+mTOR signalling and glycolysis	Glycolysis	SLC2A4
+mTOR signalling and glycolysis	REDD1	DDIT4
+mTOR signalling and glycolysis	mTORC1	AKT1S1
+mTOR signalling and glycolysis	mTORC1	CLIP1
+mTOR signalling and glycolysis	mTORC1	DEPTOR
+mTOR signalling and glycolysis	mTORC1	EIF4EBP1
+mTOR signalling and glycolysis	mTORC1	GRB10
+mTOR signalling and glycolysis	mTORC1	LPIN1
+mTOR signalling and glycolysis	mTORC1	MLST8
+mTOR signalling and glycolysis	mTORC1	MTOR
+mTOR signalling and glycolysis	mTORC1	RHEB
+mTOR signalling and glycolysis	mTORC1	RPS6KB1
+mTOR signalling and glycolysis	mTORC1	RPTOR
+mTOR signalling and glycolysis	mTORC1	TELO2
+mTOR signalling and glycolysis	mTORC1	TSC1
+mTOR signalling and glycolysis	mTORC1	TSC2
+mTOR signalling and glycolysis	mTORC1	TTI1
+mTOR signalling and glycolysis	mTORC2	MAPKAP1
+mTOR signalling and glycolysis	mTORC2	PRR5
+mTOR signalling and glycolysis	mTORC2	PRR5L
+mTOR signalling and glycolysis	mTORC2	RICTOR
+mtDNA and mt-dsRNA innate immune response	Inflammasome	AIM2
+mtDNA and mt-dsRNA innate immune response	Inflammasome	CASP1
+mtDNA and mt-dsRNA innate immune response	Inflammasome	GSDMD
+mtDNA and mt-dsRNA innate immune response	Inflammasome	IL18
+mtDNA and mt-dsRNA innate immune response	Inflammasome	IL1B
+mtDNA and mt-dsRNA innate immune response	Inflammasome	IL1R1
+mtDNA and mt-dsRNA innate immune response	Inflammasome	NLRP3
+mtDNA and mt-dsRNA innate immune response	Inflammasome	PYCARD
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	DDX60
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	IFIH1
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	IFIT1
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	IFIT3
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	ISG15
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	MAVS
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	OAS1
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	OAS2
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	OAS3
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	RIGI
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	TRIM25
+mtDNA and mt-dsRNA innate immune response	MAVS singlesome / RLR	ZNFX1
+mtDNA and mt-dsRNA innate immune response	NF-kB signalling	NFKB1
+mtDNA and mt-dsRNA innate immune response	NF-kB signalling	NFKB2
+mtDNA and mt-dsRNA innate immune response	NF-kB signalling	NFKBIA
+mtDNA and mt-dsRNA innate immune response	NF-kB signalling	RELA
+mtDNA and mt-dsRNA innate immune response	NF-kB signalling	RELB
+mtDNA and mt-dsRNA innate immune response	Parent set only	IFI16
+mtDNA and mt-dsRNA innate immune response	Release of mtDNA / mt-dsRNA	CMPK2
+mtDNA and mt-dsRNA innate immune response	Release of mtDNA / mt-dsRNA	FEN1
+mtDNA and mt-dsRNA innate immune response	Release of mtDNA / mt-dsRNA	MGME1
+mtDNA and mt-dsRNA innate immune response	Release of mtDNA / mt-dsRNA	OGG1
+mtDNA and mt-dsRNA innate immune response	Release of mtDNA / mt-dsRNA	PPIF
+mtDNA and mt-dsRNA innate immune response	Toll-like receptors	MYD88
+mtDNA and mt-dsRNA innate immune response	Toll-like receptors	TICAM1
+mtDNA and mt-dsRNA innate immune response	Toll-like receptors	TLR3
+mtDNA and mt-dsRNA innate immune response	Toll-like receptors	TLR9
+mtDNA and mt-dsRNA innate immune response	ZBP1 axis	ADAR
+mtDNA and mt-dsRNA innate immune response	ZBP1 axis	ADARB1
+mtDNA and mt-dsRNA innate immune response	ZBP1 axis	RIPK1
+mtDNA and mt-dsRNA innate immune response	ZBP1 axis	RIPK3
+mtDNA and mt-dsRNA innate immune response	ZBP1 axis	ZBP1
+mtDNA and mt-dsRNA innate immune response	cGAS-STING	CGAS
+mtDNA and mt-dsRNA innate immune response	cGAS-STING	STING1
+mtDNA and mt-dsRNA innate immune response	mt-dsRNA sensing (other)	EIF2AK2
+mtDNA and mt-dsRNA innate immune response	mt-dsRNA sensing (other)	IFIT2
+mtDNA and mt-dsRNA innate immune response	mtDNA sensing (other)	IRF3
+mtDNA and mt-dsRNA innate immune response	mtDNA sensing (other)	IRF7
+mtDNA and mt-dsRNA innate immune response	mtDNA sensing (other)	TBK1
+mtDNA and mt-dsRNA innate immune response	mtDNA sensing (other)	TFAM

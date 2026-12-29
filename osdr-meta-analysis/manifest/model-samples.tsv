@@ -1,0 +1,988 @@
+table	sample	group	reference_group	sign	summed_columns	file	column	plex
+OSD-107	GSM2083028	Wild Type & None & uG by rotary cell culture system						
+OSD-107	GSM2083029	Wild Type & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system						
+OSD-107	GSM2083030	Wild Type & None & 1G on Earth						
+OSD-107	GSM2083031	Wild Type & 10-8 PTHrP1-36 peptide & 1G on Earth						
+OSD-107	GSM2083032	Wild Type & None & uG by rotary cell culture system						
+OSD-107	GSM2083033	Wild Type & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system						
+OSD-107	GSM2083034	Wild Type & None & 1G on Earth						
+OSD-107	GSM2083035	Wild Type & 10-8 PTHrP1-36 peptide & 1G on Earth						
+OSD-107	GSM2083036	Pthrp-/- & None & uG by rotary cell culture system						
+OSD-107	GSM2083037	Pthrp-/- & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system						
+OSD-107	GSM2083038	Pthrp-/- & None & 1G on Earth						
+OSD-107	GSM2083039	Pthrp-/- & 10-8 PTHrP1-36 peptide & 1G on Earth						
+OSD-107	GSM2083040	Pthrp-/- & None & uG by rotary cell culture system						
+OSD-107	GSM2083041	Pthrp-/- & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system						
+OSD-107	GSM2083042	Pthrp-/- & None & 1G on Earth						
+OSD-107	GSM2083043	Pthrp-/- & 10-8 PTHrP1-36 peptide & 1G on Earth						
+OSD-111	Mmus_C57-6IBCh_SLS_FLT_Rep1	Space Flight & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_FLT_Rep2	Space Flight & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_FLT_Rep3	Space Flight & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_GC_Rep1	Ground Control & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_GC_Rep2	Ground Control & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_GC_Rep3	Ground Control & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_VIV_Rep1	Vivarium Control & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_VIV_Rep2	Vivarium Control & Soleus						
+OSD-111	Mmus_C57-6IBCh_SLS_VIV_Rep3	Vivarium Control & Soleus						
+OSD-111	Mmus_C57-6IBCh_EDL_FLT_Rep1	Space Flight & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_FLT_Rep2	Space Flight & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_FLT_Rep3	Space Flight & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_GC_Rep1	Ground Control & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_GC_Rep2	Ground Control & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_GC_Rep3	Ground Control & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_VIV_Rep1	Vivarium Control & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_VIV_Rep2	Vivarium Control & Extensor digitorum longus						
+OSD-111	Mmus_C57-6IBCh_EDL_VIV_Rep3	Vivarium Control & Extensor digitorum longus						
+OSD-114	GSM2464155	Space Flight & Non-treated						
+OSD-114	GSM2464156	Space Flight & Non-treated						
+OSD-114	GSM2464157	Space Flight & Non-treated						
+OSD-114	GSM2464158	Space Flight & Non-treated						
+OSD-114	GSM2464159	Space Flight & Bleomycin						
+OSD-114	GSM2464160	Space Flight & Bleomycin						
+OSD-114	GSM2464161	Space Flight & Bleomycin						
+OSD-114	GSM2464162	Ground Control & Non-treated						
+OSD-114	GSM2464163	Ground Control & Non-treated						
+OSD-114	GSM2464164	Ground Control & Non-treated						
+OSD-114	GSM2464165	Ground Control & Non-treated						
+OSD-114	GSM2464166	Ground Control & Bleomycin						
+OSD-114	GSM2464167	Ground Control & Bleomycin						
+OSD-114	GSM2464168	Ground Control & Bleomycin						
+OSD-114	GSM2464169	Ground Control & Bleomycin						
+OSD-118	9703627026_C	Ground Control & 3 day						
+OSD-118	9703627026_E	Ground Control & 14 day						
+OSD-118	9703627026_F	Ground Control & 14 day						
+OSD-118	9703627026_G	Ground Control & 3 day						
+OSD-118	9703627026_I	Space Flight & 14 day						
+OSD-118	9703627026_J	Space Flight & 3 day						
+OSD-118	9703627026_L	Ground Control & 14 day						
+OSD-118	9703627046_B	Space Flight & 3 day						
+OSD-118	9703627046_C	Space Flight & 3 day						
+OSD-118	9703627046_F	Ground Control & 3 day						
+OSD-118	9703627046_J	Ground Control & 3 day						
+OSD-118	9703627046_L	Space Flight & 14 day						
+OSD-118	9703627069_A	Space Flight & 3 day						
+OSD-118	9703627069_D	Space Flight & 14 day						
+OSD-118	9703627069_E	Ground Control & 14 day						
+OSD-118	9703627069_G	Space Flight & 14 day						
+OSD-135	Mmus_C57-6IBCh_LD_FLT_Rep1	Space Flight & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_FLT_Rep2	Space Flight & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_FLT_Rep3	Space Flight & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_FLT_Rep4	Space Flight & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_FLT_Rep5	Space Flight & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_GC_Rep1	Ground Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_GC_Rep2	Ground Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_GC_Rep3	Ground Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_GC_Rep4	Ground Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_GC_Rep5	Ground Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_VIV_Rep1	Vivarium Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_VIV_Rep2	Vivarium Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_VIV_Rep3	Vivarium Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_VIV_Rep4	Vivarium Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_LD_VIV_Rep5	Vivarium Control & longissimus dorsi muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_FLT_Rep1	Space Flight & tongue muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_FLT_Rep2	Space Flight & tongue muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_FLT_Rep3	Space Flight & tongue muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_GC_Rep1	Ground Control & tongue muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_GC_Rep2	Ground Control & tongue muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_GC_Rep3	Ground Control & tongue muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_VIV_Rep1	Vivarium Control & tongue muscle						
+OSD-135	Mmus_C57-6IBCh_TNG_VIV_Rep2	Vivarium Control & tongue muscle						
+OSD-144	GSM1480712	Asynchronous cells & uG by random positioning machine	Asynchronous cells & 1G on Earth	1				
+OSD-144	GSM1480713	Asynchronous cells & uG by random positioning machine	Asynchronous cells & 1G on Earth	-1				
+OSD-144	GSM1480714	Asynchronous cells & uG by random positioning machine	Asynchronous cells & 1G on Earth	1				
+OSD-144	GSM1480715	Asynchronous cells & uG by random positioning machine	Asynchronous cells & 1G on Earth	-1				
+OSD-144	GSM1480716	G1 & uG by random positioning machine	G1 & 1G on Earth	1				
+OSD-144	GSM1480717	G1 & uG by random positioning machine	G1 & 1G on Earth	-1				
+OSD-144	GSM1480718	G1 & uG by random positioning machine	G1 & 1G on Earth	1				
+OSD-144	GSM1480719	G1 & uG by random positioning machine	G1 & 1G on Earth	-1				
+OSD-144	GSM1480720	G2 & uG by random positioning machine	G2 & 1G on Earth	-1				
+OSD-144	GSM1480721	G2 & uG by random positioning machine	G2 & 1G on Earth	1				
+OSD-144	GSM1480722	G2 & uG by random positioning machine	G2 & 1G on Earth	1				
+OSD-144	GSM1480723	G2 & uG by random positioning machine	G2 & 1G on Earth	-1				
+OSD-164_spleen	Mmus_C57-6T_LVR_GC_Rep1_G1	Ground Control & Liver						
+OSD-164_spleen	Mmus_C57-6T_LVR_GC_Rep2_G2	Ground Control & Liver						
+OSD-164_spleen	Mmus_C57-6T_LVR_GC_Rep3_G3	Ground Control & Liver						
+OSD-164_spleen	Mmus_C57-6T_SPL_GC_Rep2_G2	Ground Control & Spleen						
+OSD-164_spleen	Mmus_C57-6T_SPL_GC_Rep3_G3	Ground Control & Spleen						
+OSD-164_spleen	Mmus_C57-6T_LVR_FLT_Rep1_F1	Space Flight & Liver						
+OSD-164_spleen	Mmus_C57-6T_LVR_FLT_Rep2_F2	Space Flight & Liver						
+OSD-164_spleen	Mmus_C57-6T_SPL_FLT_Rep1_F1	Space Flight & Spleen						
+OSD-164_spleen	Mmus_C57-6T_SPL_FLT_Rep2_F2	Space Flight & Spleen						
+OSD-164_spleen	Mmus_C57-6T_SPL_FLT_Rep3_F3	Space Flight & Spleen						
+OSD-164_liver	Mmus_C57-6T_LVR_GC_Rep1_G1	Ground Control & Liver						
+OSD-164_liver	Mmus_C57-6T_LVR_GC_Rep2_G2	Ground Control & Liver						
+OSD-164_liver	Mmus_C57-6T_LVR_GC_Rep3_G3	Ground Control & Liver						
+OSD-164_liver	Mmus_C57-6T_SPL_GC_Rep1_G1	Ground Control & Spleen						
+OSD-164_liver	Mmus_C57-6T_SPL_GC_Rep2_G2	Ground Control & Spleen						
+OSD-164_liver	Mmus_C57-6T_SPL_GC_Rep3_G3	Ground Control & Spleen						
+OSD-164_liver	Mmus_C57-6T_LVR_FLT_Rep1_F1	Space Flight & Liver						
+OSD-164_liver	Mmus_C57-6T_LVR_FLT_Rep2_F2	Space Flight & Liver						
+OSD-164_liver	Mmus_C57-6T_SPL_FLT_Rep1_F1	Space Flight & Spleen						
+OSD-164_liver	Mmus_C57-6T_SPL_FLT_Rep2_F2	Space Flight & Spleen						
+OSD-164_liver	Mmus_C57-6T_SPL_FLT_Rep3_F3	Space Flight & Spleen						
+OSD-174	GSM1930654	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930655	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930656	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930657	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930658	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930659	Return plus 30 to 90 day & Male & post-flight						
+OSD-174	GSM1930660	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930661	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930662	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930663	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930664	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930665	Return plus 30 to 90 day & Male & post-flight						
+OSD-174	GSM1930666	Launch minus 180 to 90 day & Female & pre-flight						
+OSD-174	GSM1930667	Launch minus 60 to 14 day & Female & pre-flight						
+OSD-174	GSM1930668	Launch plus 20 to 37 day & Female & in-flight						
+OSD-174	GSM1930669	Return minus 20 to 7 day & Female & in-flight						
+OSD-174	GSM1930670	Return plus 2 to 7 day & Female & post-flight						
+OSD-174	GSM1930671	Return plus 30 to 90 day & Female & post-flight						
+OSD-174	GSM1930672	Launch minus 180 to 90 day & Female & pre-flight						
+OSD-174	GSM1930673	Launch minus 60 to 14 day & Female & pre-flight						
+OSD-174	GSM1930674	Launch plus 20 to 37 day & Female & in-flight						
+OSD-174	GSM1930675	Return minus 20 to 7 day & Female & in-flight						
+OSD-174	GSM1930676	Return plus 2 to 7 day & Female & post-flight						
+OSD-174	GSM1930677	Return plus 30 to 90 day & Female & post-flight						
+OSD-174	GSM1930678	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930679	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930680	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930681	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930682	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930683	Return plus 30 to 90 day & Male & post-flight						
+OSD-174	GSM1930684	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930685	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930686	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930687	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930688	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930689	Return plus 30 to 90 day & Male & post-flight						
+OSD-174	GSM1930690	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930691	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930692	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930693	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930694	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930695	Return plus 30 to 90 day & Male & post-flight						
+OSD-174	GSM1930696	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930697	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930698	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930699	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930700	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930701	Return plus 30 to 90 day & Male & post-flight						
+OSD-174	GSM1930702	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930703	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930704	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930705	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930706	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930707	Return plus 30 to 90 day & Male & post-flight						
+OSD-174	GSM1930708	Launch minus 180 to 90 day & Male & pre-flight						
+OSD-174	GSM1930709	Launch minus 60 to 14 day & Male & pre-flight						
+OSD-174	GSM1930710	Launch plus 20 to 37 day & Male & in-flight						
+OSD-174	GSM1930711	Return minus 20 to 7 day & Male & in-flight						
+OSD-174	GSM1930712	Return plus 2 to 7 day & Male & post-flight						
+OSD-174	GSM1930713	Return plus 30 to 90 day & Male & post-flight						
+OSD-175	GSM312299	He-4 ion radiation & 0.5 gray						
+OSD-175	GSM312300	He-4 ion radiation & 0.5 gray						
+OSD-175	GSM312301	He-4 ion radiation & 0.5 gray						
+OSD-175	GSM312302	He-4 ion radiation & 0.5 gray						
+OSD-175	GSM312303	bystander effect & 0 gray						
+OSD-175	GSM312304	bystander effect & 0 gray						
+OSD-175	GSM312305	bystander effect & 0 gray						
+OSD-175	GSM312306	bystander effect & 0 gray						
+OSD-175	GSM312307	sham-irradiated & 0 gray						
+OSD-175	GSM312308	sham-irradiated & 0 gray						
+OSD-175	GSM312309	sham-irradiated & 0 gray						
+OSD-175	GSM312310	sham-irradiated & 0 gray						
+OSD-21	Mmus_C57-6J_GST-M19_CTRL_Rep1	Normally Loaded Control & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M1_CTRL_Rep2	Normally Loaded Control & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M21_CTRL_Rep3	Normally Loaded Control & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M22_CTRL_Rep4	Normally Loaded Control & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M2_CTRL_Rep5	Normally Loaded Control & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M14_HLU-RL_Rep1	Hindlimb Unloaded and Reloaded & 12 days plus reloading for 3.5hr & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M15_HLU-RL_Rep2	Hindlimb Unloaded and Reloaded & 12 days plus reloading for 3.5hr & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M16_HLU-RL_Rep3	Hindlimb Unloaded and Reloaded & 12 days plus reloading for 3.5hr & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M18_HLU-RL_Rep4	Hindlimb Unloaded and Reloaded & 12 days plus reloading for 3.5hr & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M33_HLU-RL_Rep5	Hindlimb Unloaded and Reloaded & 12 days plus reloading for 3.5hr & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M11_HLU_Rep1	Hindlimb Unloaded & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M25_HLU_Rep2	Hindlimb Unloaded & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M30_HLU_Rep3	Hindlimb Unloaded & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M8_HLU_Rep4	Hindlimb Unloaded & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M9_HLU_Rep5	Hindlimb Unloaded & 12 days & calf muscle & Not Applicable						
+OSD-21	Mmus_C57-6J_GST-M1_GC_Rep1	Not Applicable & 11 days 19hr & Gastrocnemius & Ground Control						
+OSD-21	Mmus_C57-6J_GST-M2_GC_Rep2	Not Applicable & 11 days 19hr & Gastrocnemius & Ground Control						
+OSD-21	Mmus_C57-6J_GST-M3_GC_Rep3	Not Applicable & 11 days 19hr & Gastrocnemius & Ground Control						
+OSD-21	Mmus_C57-6J_GST-M4_GC_Rep4	Not Applicable & 11 days 19hr & Gastrocnemius & Ground Control						
+OSD-21	Mmus_C57-6J_GST-M10_FLT_Rep1	Not Applicable & 11 days 19hr & Gastrocnemius & Space Flight						
+OSD-21	Mmus_C57-6J_GST-M11_FLT_Rep2	Not Applicable & 11 days 19hr & Gastrocnemius & Space Flight						
+OSD-21	Mmus_C57-6J_GST-M8_FLT_Rep3	Not Applicable & 11 days 19hr & Gastrocnemius & Space Flight						
+OSD-21	Mmus_C57-6J_GST-M9_FLT_Rep4	Not Applicable & 11 days 19hr & Gastrocnemius & Space Flight						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IRC_Rep1_M18	Normally Loaded Control & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IRC_Rep2_M21	Normally Loaded Control & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IRC_Rep3_M22	Normally Loaded Control & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IRC_Rep4_M25	Normally Loaded Control & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IRC_Rep5_M2	Normally Loaded Control & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IRC_Rep6_M12	Normally Loaded Control & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IR_Rep1_M7	Normally Loaded Control & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IR_Rep2_M13	Normally Loaded Control & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IR_Rep3_M14	Normally Loaded Control & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IR_Rep4_M23	Normally Loaded Control & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IR_Rep5_M24	Normally Loaded Control & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLLC_IR_Rep6_M1	Normally Loaded Control & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLU_IRC_Rep1_M8	Hindlimb Unloaded & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLU_IRC_Rep3_M16	Hindlimb Unloaded & non-irradiated						
+OSD-211	Mmus_C57-6J_SPL_HLU_IR_Rep1_M3	Hindlimb Unloaded & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLU_IR_Rep2_M9	Hindlimb Unloaded & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLU_IR_Rep3_M11	Hindlimb Unloaded & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLU_IR_Rep4_M15	Hindlimb Unloaded & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLU_IR_Rep5_M17	Hindlimb Unloaded & cobalt-57 gamma radiation						
+OSD-211	Mmus_C57-6J_SPL_HLU_IR_Rep6_M19	Hindlimb Unloaded & cobalt-57 gamma radiation						
+OSD-223	F08	Space Flight & Wild Type & root & 0.76G by centrifugation						
+OSD-223	F18	Space Flight & Wild Type & root & 0.76G by centrifugation						
+OSD-223	F03	Space Flight & InsP 5-ptase Transgenic & root & 0.76G by centrifugation						
+OSD-223	F13	Space Flight & InsP 5-ptase Transgenic & root & 0.76G by centrifugation						
+OSD-223	F28	Space Flight & Wild Type & root & uG						
+OSD-223	F38	Space Flight & Wild Type & root & uG						
+OSD-223	F23	Space Flight & InsP 5-ptase Transgenic & root & uG						
+OSD-223	F33	Space Flight & InsP 5-ptase Transgenic & root & uG						
+OSD-223	F48	Space Flight & Wild Type & root & 0.76G by centrifugation						
+OSD-223	F58	Space Flight & Wild Type & root & 0.76G by centrifugation						
+OSD-223	F43	Space Flight & InsP 5-ptase Transgenic & root & 0.76G by centrifugation						
+OSD-223	F53	Space Flight & InsP 5-ptase Transgenic & root & 0.76G by centrifugation						
+OSD-223	F68	Space Flight & Wild Type & root & uG						
+OSD-223	F78	Space Flight & Wild Type & root & uG						
+OSD-223	F63	Space Flight & InsP 5-ptase Transgenic & root & uG						
+OSD-223	F73	Space Flight & InsP 5-ptase Transgenic & root & uG						
+OSD-223	GC14	Ground Control & Wild Type & root & 1G on Earth						
+OSD-223	GC16	Ground Control & Wild Type & root & 1G on Earth						
+OSD-223	GC01	Ground Control & InsP 5-ptase Transgenic & root & 1G on Earth						
+OSD-223	GC13	Ground Control & InsP 5-ptase Transgenic & root & 1G on Earth						
+OSD-223	FLS18	Space Flight & Wild Type & shoot & 0.76G by centrifugation						
+OSD-223	FLS13	Space Flight & InsP 5-ptase Transgenic & shoot & 0.76G by centrifugation						
+OSD-223	FLS28	Space Flight & Wild Type & shoot & uG						
+OSD-223	FLS38	Space Flight & Wild Type & shoot & uG						
+OSD-223	FLS23	Space Flight & InsP 5-ptase Transgenic & shoot & uG						
+OSD-223	FLS33	Space Flight & InsP 5-ptase Transgenic & shoot & uG						
+OSD-223	FLS48	Space Flight & Wild Type & shoot & 0.76G by centrifugation						
+OSD-223	FLS58	Space Flight & Wild Type & shoot & 0.76G by centrifugation						
+OSD-223	FLS43	Space Flight & InsP 5-ptase Transgenic & shoot & 0.76G by centrifugation						
+OSD-223	FLS53	Space Flight & InsP 5-ptase Transgenic & shoot & 0.76G by centrifugation						
+OSD-223	FLS68	Space Flight & Wild Type & shoot & uG						
+OSD-223	FLS78	Space Flight & Wild Type & shoot & uG						
+OSD-223	FLS63	Space Flight & InsP 5-ptase Transgenic & shoot & uG						
+OSD-223	FLS73	Space Flight & InsP 5-ptase Transgenic & shoot & uG						
+OSD-223	GCS14	Ground Control & Wild Type & shoot & 1G on Earth						
+OSD-223	GCS1	Ground Control & Wild Type & shoot & 1G on Earth						
+OSD-223	GCS13	Ground Control & InsP 5-ptase Transgenic & shoot & 1G on Earth						
+OSD-223	GCS2	Ground Control & InsP 5-ptase Transgenic & shoot & 1G on Earth						
+OSD-223	GCS18	Ground Control & Wild Type & shoot & 1G on Earth						
+OSD-223	GCS17	Ground Control & InsP 5-ptase Transgenic & shoot & 1G on Earth						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep1_B1	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep2_B2	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep3_B3	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep4_B4	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep5_B5	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep6_B6	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep7_B7	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep8_B8	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep9_B9	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_LAR_Rep10_B10	Basal Control & 1 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep1_G2	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep2_G3	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep3_G4	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep4_G5	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep5_G6	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep6_G7	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep8_G9	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_GC_LAR_Rep9_G10	Ground Control & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_FLT_LAR_Rep2_F2	Space Flight & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4	Space Flight & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_FLT_LAR_Rep4_F5	Space Flight & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_FLT_LAR_Rep5_F6	Space Flight & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_FLT_LAR_Rep6_F7	Space Flight & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_FLT_LAR_Rep7_F8	Space Flight & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_FLT_LAR_Rep9_F10	Space Flight & ~30 day & On Earth & Upon euthanasia						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep1_B1	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep2_B2	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep3_B3	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep4_B4	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep5_B5	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep6_B6	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep7_B7	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep8_B8	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_BSL_ISS-T_Rep9_B9	Basal Control & 1 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep1_G1	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep2_G2	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep3_G3	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep5_G5	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep6_G6	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep7_G7	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep8_G8	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep9_G9	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_GC_ISS-T_Rep10_G10	Ground Control & ~60 day & On Earth & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep1_F1	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep2_F2	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep3_F3	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep4_F4	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep5_F5	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep6_F6	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep7_F7	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep9_F9	Space Flight & ~60 day & On ISS & Carcass						
+OSD-244	Mmus_C57-6T_TMS_FLT_ISS-T_Rep10_F10	Space Flight & ~60 day & On ISS & Carcass						
+OSD-283	GSM2700741	uG by parabolic flight						
+OSD-283	GSM2700742	uG by parabolic flight						
+OSD-283	GSM2700743	uG by parabolic flight						
+OSD-283	GSM2700744	uG by parabolic flight						
+OSD-283	GSM2700745	uG by parabolic flight						
+OSD-283	GSM2700746	uG by parabolic flight						
+OSD-283	GSM2700747	uG by parabolic flight						
+OSD-283	GSM2700748	uG by parabolic flight						
+OSD-283	GSM2700749	1G by horizontal flight						
+OSD-283	GSM2700750	1G by horizontal flight						
+OSD-283	GSM2700751	1G by horizontal flight						
+OSD-283	GSM2700752	1G by horizontal flight						
+OSD-283	GSM2700753	1G by horizontal flight						
+OSD-283	GSM2700754	1G by horizontal flight						
+OSD-283	GSM2700755	1G by horizontal flight						
+OSD-283	GSM2700756	1G by horizontal flight						
+OSD-283	GSM2700757	1.8G by parabolic flight						
+OSD-283	GSM2700758	1.8G by parabolic flight						
+OSD-283	GSM2700759	1.8G by parabolic flight						
+OSD-283	GSM2700760	1.8G by parabolic flight						
+OSD-283	GSM2700761	1.8G by parabolic flight						
+OSD-283	GSM2700762	1.8G by parabolic flight						
+OSD-283	GSM2700763	1G on Earth						
+OSD-283	GSM2700764	1G on Earth						
+OSD-283	GSM2700765	1G on Earth						
+OSD-283	GSM2700766	1G on Earth						
+OSD-283	GSM2700767	1G on Earth						
+OSD-283	GSM2700768	1G on Earth						
+OSD-297	GSM2700787	uG by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700788	uG by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700789	uG by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700790	uG by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700791	uG by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700792	uG by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700793	uG by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700794	uG by parabolic flight & with inhibitor SKF96365						
+OSD-297	GSM2700795	uG by parabolic flight & with inhibitor SKF96365						
+OSD-297	GSM2700796	uG by parabolic flight & with inhibitor SKF96365						
+OSD-297	GSM2700797	uG by parabolic flight & with inhibitor SKF96365						
+OSD-297	GSM2700798	13.5G by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700799	13.5G by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700800	13.5G by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700801	13.5G by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700802	13.5G by parabolic flight & without inhibitor SKF96365						
+OSD-297	GSM2700803	1G on Earth & without inhibitor SKF96365						
+OSD-297	GSM2700804	1G on Earth & without inhibitor SKF96365						
+OSD-297	GSM2700805	1G on Earth & without inhibitor SKF96365						
+OSD-297	GSM2700806	1G on Earth & without inhibitor SKF96365						
+OSD-297	GSM2700807	1G on Earth & without inhibitor SKF96365						
+OSD-297	GSM2700808	1G on Earth & without inhibitor SKF96365						
+OSD-297	GSM2700809	1G on Earth & with inhibitor SKF96365						
+OSD-297	GSM2700810	1G on Earth & with inhibitor SKF96365						
+OSD-297	GSM2700811	1G on Earth & with inhibitor SKF96365						
+OSD-297	GSM2700812	1G on Earth & with inhibitor SKF96365						
+OSD-32	GSM309515	Normally Loaded Control						
+OSD-32	GSM309516	Normally Loaded Control						
+OSD-32	GSM309517	Normally Loaded Control						
+OSD-32	GSM309518	Normally Loaded Control						
+OSD-32	GSM309519	Hindlimb Unloaded						
+OSD-32	GSM309520	Hindlimb Unloaded						
+OSD-32	GSM309521	Hindlimb Unloaded						
+OSD-32	GSM309522	Hindlimb Unloaded						
+OSD-401	GSM5398358	Ground Control & Gastrocnemius						
+OSD-401	GSM5398359	Ground Control & Gastrocnemius						
+OSD-401	GSM5398360	Ground Control & Gastrocnemius						
+OSD-401	GSM5398361	Space Flight & Gastrocnemius						
+OSD-401	GSM5398362	Space Flight & Gastrocnemius						
+OSD-401	GSM5398363	Space Flight & Gastrocnemius						
+OSD-401	GSM5398364	Ground Control & Quadriceps femoris						
+OSD-401	GSM5398365	Ground Control & Quadriceps femoris						
+OSD-401	GSM5398366	Ground Control & Quadriceps femoris						
+OSD-401	GSM5398367	Space Flight & Quadriceps femoris						
+OSD-401	GSM5398368	Space Flight & Quadriceps femoris						
+OSD-401	GSM5398369	Space Flight & Quadriceps femoris						
+OSD-462	RR10_KDN_WT_BSL_B1_mRNA	Basal Control			RR10_KDN_WT_BSL_B1_mRNA_techrep1			
+OSD-462	RR10_KDN_WT_BSL_B3_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B5_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B7_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B9_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B11_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B13_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B15_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B17_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_BSL_B19_mRNA	Basal Control						
+OSD-462	RR10_KDN_WT_FLT_F1_mRNA	Space Flight			RR10_KDN_WT_FLT_F1_mRNA_techrep1;RR10_KDN_WT_FLT_F1_mRNA_techrep2;RR10_KDN_WT_FLT_F1_mRNA_techrep3			
+OSD-462	RR10_KDN_WT_FLT_F3_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_FLT_F5_mRNA	Space Flight			RR10_KDN_WT_FLT_F5_mRNA_techrep1			
+OSD-462	RR10_KDN_WT_FLT_F7_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_FLT_F9_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_FLT_F12_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_FLT_F14_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_FLT_F16_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_FLT_F18_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_FLT_F20_mRNA	Space Flight						
+OSD-462	RR10_KDN_WT_GC_G1_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_GC_G3_mRNA	Ground Control			RR10_KDN_WT_GC_G3_mRNA_techrep1;RR10_KDN_WT_GC_G3_mRNA_techrep2;RR10_KDN_WT_GC_G3_mRNA_techrep3			
+OSD-462	RR10_KDN_WT_GC_G5_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_GC_G7_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_GC_G9_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_GC_G12_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_GC_G16_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_GC_G18_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_GC_G20_mRNA	Ground Control						
+OSD-462	RR10_KDN_WT_VIV_V1_mRNA	Vivarium Control			RR10_KDN_WT_VIV_V1_mRNA_techrep1			
+OSD-462	RR10_KDN_WT_VIV_V2_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V3_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V4_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V5_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V6_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V7_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V8_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V9_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V10_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V11_mRNA	Vivarium Control						
+OSD-462	RR10_KDN_WT_VIV_V12_mRNA	Vivarium Control						
+OSD-516	367402	Male & Ground Control & Vitamin D						
+OSD-516	367403	Male & Ground Control & Vitamin D						
+OSD-516	367404	Male & Ground Control & Vitamin D						
+OSD-516	367405	Female & Ground Control & Vitamin D						
+OSD-516	367406	Female & Ground Control & Vitamin D						
+OSD-516	367407	Female & Ground Control & Vitamin D						
+OSD-516	367408	Male & Ground Control & Vitamin D						
+OSD-516	367409	Male & Ground Control & Vitamin D						
+OSD-516	367410	Male & Ground Control & Vitamin D						
+OSD-516	367411	Male & Ground Control & 2% human serum						
+OSD-516	367412	Male & Ground Control & 2% human serum						
+OSD-516	367413	Female & Ground Control & 2% human serum						
+OSD-516	367414	Female & Ground Control & 2% human serum						
+OSD-516	367415	Female & Ground Control & 2% human serum						
+OSD-516	367416	Male & Ground Control & 2% human serum						
+OSD-516	367417	Male & Ground Control & 2% human serum						
+OSD-516	367418	Male & Ground Control & media						
+OSD-516	367419	Male & Ground Control & media						
+OSD-516	367420	Female & Ground Control & media						
+OSD-516	367421	Female & Ground Control & media						
+OSD-516	367422	Female & Ground Control & media						
+OSD-516	367423	Female & Ground Control & media						
+OSD-516	367424	Female & Ground Control & media						
+OSD-516	367425	Female & Ground Control & media						
+OSD-516	367426	Male & Ground Control & Vitamin D						
+OSD-516	367427	Male & Ground Control & Vitamin D						
+OSD-516	367428	Male & Ground Control & Vitamin D						
+OSD-516	367429	Female & Ground Control & Vitamin D						
+OSD-516	367430	Female & Ground Control & Vitamin D						
+OSD-516	367431	Female & Ground Control & Vitamin D						
+OSD-516	367432	Female & Ground Control & Vitamin D						
+OSD-516	367433	Female & Ground Control & Vitamin D						
+OSD-516	367434	Male & Ground Control & 2% human serum						
+OSD-516	367435	Male & Ground Control & 2% human serum						
+OSD-516	367436	Male & Ground Control & 2% human serum						
+OSD-516	367437	Female & Ground Control & 2% human serum						
+OSD-516	367438	Female & Ground Control & 2% human serum						
+OSD-516	367439	Female & Ground Control & 2% human serum						
+OSD-516	367440	Female & Ground Control & 2% human serum						
+OSD-516	367441	Female & Ground Control & 2% human serum						
+OSD-516	367442	Female & Ground Control & 2% human serum						
+OSD-516	367443	Male & Space Flight & media						
+OSD-516	367444	Male & Space Flight & media						
+OSD-516	367445	Female & Space Flight & media						
+OSD-516	367446	Female & Space Flight & media						
+OSD-516	367447	Male & Space Flight & media						
+OSD-516	367448	Male & Space Flight & media						
+OSD-516	367449	Male & Space Flight & media						
+OSD-516	367450	Male & Space Flight & Vitamin D						
+OSD-516	367451	Male & Space Flight & Vitamin D						
+OSD-516	367452	Female & Space Flight & Vitamin D						
+OSD-516	367453	Female & Space Flight & Vitamin D						
+OSD-516	367454	Male & Space Flight & 2% human serum						
+OSD-516	367455	Male & Space Flight & 2% human serum						
+OSD-516	367456	Male & Space Flight & 2% human serum						
+OSD-516	367457	Female & Space Flight & 2% human serum						
+OSD-516	367458	Female & Space Flight & 2% human serum						
+OSD-516	367459	Female & Space Flight & 2% human serum						
+OSD-516	367460	Male & Space Flight & 2% human serum						
+OSD-516	367461	Male & Space Flight & 2% human serum						
+OSD-516	367462	Male & Space Flight & media						
+OSD-516	367463	Female & Space Flight & media						
+OSD-516	367464	Female & Space Flight & Vitamin D						
+OSD-516	367465	Male & Space Flight & Vitamin D						
+OSD-516	367466	Male & Space Flight & Vitamin D						
+OSD-516	367467	Male & Space Flight & Vitamin D						
+OSD-516	367468	Female & Space Flight & Vitamin D						
+OSD-516	367469	Female & Space Flight & Vitamin D						
+OSD-516	367470	Female & Space Flight & Vitamin D						
+OSD-516	367471	Male & Space Flight & 2% human serum						
+OSD-516	367472	Male & Space Flight & 2% human serum						
+OSD-516	367473	Male & Space Flight & 2% human serum						
+OSD-516	367474	Female & Space Flight & 2% human serum						
+OSD-516	367475	Female & Space Flight & 2% human serum						
+OSD-516	367476	Female & Space Flight & 2% human serum						
+OSD-516	367477	Female & Space Flight & 2% human serum						
+OSD-516	367478	Female & Space Flight & 2% human serum						
+OSD-522	GC-A2_S1_L001	Plant Shoots & Ground Control						
+OSD-522	GC-B2_S2_L001	Plant Shoots & Ground Control						
+OSD-522	GC-C2_S3_L001	Plant Shoots & Ground Control						
+OSD-522	GC-D2_S4_L001	Plant Shoots & Ground Control						
+OSD-522	GC-E2_S5_L001	Plant Shoots & Ground Control						
+OSD-522	GC-F2_S6_L001	Plant Shoots & Ground Control						
+OSD-522	FT-A2_S7_L001	Plant Shoots & Space Flight						
+OSD-522	FT-B2_S8_L001	Plant Shoots & Space Flight						
+OSD-522	FT-C2_S9_L001	Plant Shoots & Space Flight						
+OSD-522	FT-D2_S10_L001	Plant Shoots & Space Flight						
+OSD-522	FT-E2_S11_L001	Plant Shoots & Space Flight						
+OSD-522	FT-F2_S12_L001	Plant Shoots & Space Flight						
+OSD-539	GSM6238894	Male & Ground Control						
+OSD-539	GSM6238895	Male & Parabolic Flight						
+OSD-539	GSM6238896	Male & Lab Control						
+OSD-539	GSM6238897	Male & Ground Control						
+OSD-539	GSM6238898	Male & Parabolic Flight						
+OSD-539	GSM6238899	Male & Lab Control						
+OSD-539	GSM6238900	Male & Ground Control						
+OSD-539	GSM6238901	Male & Parabolic Flight						
+OSD-539	GSM6238902	Male & Lab Control						
+OSD-539	GSM6238906	Female & Ground Control						
+OSD-539	GSM6238907	Female & Parabolic Flight						
+OSD-539	GSM6238908	Female & Lab Control						
+OSD-539	GSM6238909	Female & Ground Control						
+OSD-539	GSM6238910	Female & Parabolic Flight						
+OSD-539	GSM6238911	Female & Lab Control						
+OSD-561	RRRM2_Cb_FLT_LAR_OLD_FO2	29 week & Space Flight & On Earth & LAR						
+OSD-561	RRRM2_Cb_FLT_LAR_OLD_FO3	29 week & Space Flight & On Earth & LAR						
+OSD-561	RRRM2_Cb_FLT_LAR_OLD_FO5	29 week & Space Flight & On Earth & LAR						
+OSD-561	RRRM2_Cb_GC_LAR_OLD_GO12	29 week & Ground Control & On Earth & LAR						
+OSD-561	RRRM2_Cb_GC_LAR_OLD_GO13	29 week & Ground Control & On Earth & LAR						
+OSD-561	RRRM2_Cb_GC_LAR_OLD_GO15	29 week & Ground Control & On Earth & LAR						
+OSD-561	RRRM2_Cb_FLT_LAR_YNG_FY7	12 week & Space Flight & On Earth & LAR						
+OSD-561	RRRM2_Cb_FLT_LAR_YNG_FY10	12 week & Space Flight & On Earth & LAR						
+OSD-561	RRRM2_Cb_GC_LAR_YNG_GY1	12 week & Ground Control & On Earth & LAR						
+OSD-561	RRRM2_Cb_GC_LAR_YNG_GY4	12 week & Ground Control & On Earth & LAR						
+OSD-561	RRRM2_Cb_GC_LAR_YNG_GY5	12 week & Ground Control & On Earth & LAR						
+OSD-562	RRRM2_HPC_FLT_LAR_OLD_FO2	29 week & Space Flight & On Earth & LAR						
+OSD-562	RRRM2_HPC_FLT_LAR_OLD_FO3	29 week & Space Flight & On Earth & LAR						
+OSD-562	RRRM2_HPC_FLT_LAR_OLD_FO5	29 week & Space Flight & On Earth & LAR						
+OSD-562	RRRM2_HPC_GC_LAR_OLD_GO12	29 week & Ground Control & On Earth & LAR						
+OSD-562	RRRM2_HPC_GC_LAR_OLD_GO13	29 week & Ground Control & On Earth & LAR						
+OSD-562	RRRM2_HPC_GC_LAR_OLD_GO15	29 week & Ground Control & On Earth & LAR						
+OSD-562	RRRM2_HPC_FLT_LAR_YNG_FY6	12 week & Space Flight & On Earth & LAR						
+OSD-562	RRRM2_HPC_FLT_LAR_YNG_FY7	12 week & Space Flight & On Earth & LAR						
+OSD-562	RRRM2_HPC_FLT_LAR_YNG_FY10	12 week & Space Flight & On Earth & LAR						
+OSD-562	RRRM2_HPC_GC_LAR_YNG_GY1	12 week & Ground Control & On Earth & LAR						
+OSD-562	RRRM2_HPC_GC_LAR_YNG_GY4	12 week & Ground Control & On Earth & LAR						
+OSD-562	RRRM2_HPC_GC_LAR_YNG_GY5	12 week & Ground Control & On Earth & LAR						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_YNG_BY1	Basal Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_YNG_BY3	Basal Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_YNG_BY5	Basal Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_YNG_BY7	Basal Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_YNG_BY9	Basal Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_OLD_BO11	Basal Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_OLD_BO13	Basal Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_OLD_BO15	Basal Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_OLD_BO17	Basal Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_BSL_ISS-T_OLD_BO19	Basal Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_YNG_FY1	Space Flight & 12 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_YNG_FY3	Space Flight & 12 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_YNG_FY5	Space Flight & 12 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_YNG_FY7	Space Flight & 12 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_YNG_FY9	Space Flight & 12 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_OLD_FO11	Space Flight & 29 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_OLD_FO13	Space Flight & 29 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_OLD_FO15	Space Flight & 29 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_OLD_FO17	Space Flight & 29 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_FLT_ISS-T_OLD_FO19	Space Flight & 29 week & On ISS & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_YNG_GY1	Ground Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_YNG_GY3	Ground Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_YNG_GY4	Ground Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_YNG_GY5	Ground Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_YNG_GY8	Ground Control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_OLD_GO12	Ground Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_OLD_GO13	Ground Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_OLD_GO14	Ground Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_OLD_GO15	Ground Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_GC_ISS-T_OLD_GO16	Ground Control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_YNG_VY2	Vivarium control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_YNG_VY6	Vivarium control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_YNG_VY8	Vivarium control & 12 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_OLD_VO12	Vivarium control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_OLD_VO14	Vivarium control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_OLD_VO17	Vivarium control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_OLD_VO18	Vivarium control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_heart	RRRM2_HRT_VIV_ISS-T_OLD_VO20	Vivarium control & 29 week & On Earth & ISS-T & Heart						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_YNG_BY1	Basal Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_OLD_BO3	Basal Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_YNG_BY5	Basal Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_OLD_BO7	Basal Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_YNG_BY9	Basal Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_OLD_BO11	Basal Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_YNG_BY13	Basal Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_OLD_BO15	Basal Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_YNG_BY17	Basal Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_BSL_LAR_OLD_BO19	Basal Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_OLD_FO1	Space Flight & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_OLD_FO3	Space Flight & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_OLD_FO5	Space Flight & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_YNG_FY6	Space Flight & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_YNG_FY8	Space Flight & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_YNG_FY10	Space Flight & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_YNG_FY12	Space Flight & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_YNG_FY14	Space Flight & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_OLD_FO17	Space Flight & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_FLT_LAR_OLD_FO19	Space Flight & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_YNG_GY1	Ground Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_YNG_GY3	Ground Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_YNG_GY5	Ground Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_YNG_GY7	Ground Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_YNG_GY9	Ground Control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_OLD_GO11	Ground Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_OLD_GO13	Ground Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_OLD_GO15	Ground Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_OLD_GO17	Ground Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_GC_LAR_OLD_GO19	Ground Control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_YNG_VY1	Vivarium control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_OLD_VO3	Vivarium control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_YNG_VY5	Vivarium control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_OLD_VO7	Vivarium control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_YNG_VY10	Vivarium control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_OLD_VO11	Vivarium control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_OLD_VO12	Vivarium control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_OLD_VO15	Vivarium control & 29 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_YNG_VY16	Vivarium control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-580_right-ventricle	RRRM2_HRT_VIV_LAR_YNG_VY19	Vivarium control & 12 week & On Earth & LAR & heart right ventricle						
+OSD-7	Atha_WS-0_Whole-Plant_FLT_Rep1	Whole Organism & Space Flight						
+OSD-7	Atha_WS-0_Whole-Plant_FLT_Rep2	Whole Organism & Space Flight						
+OSD-7	Atha_WS-0_Whole-Plant_FLT_Rep3	Whole Organism & Space Flight						
+OSD-7	Atha_WS-0_Whole-Plant_GC_Rep1	Whole Organism & Ground Control						
+OSD-7	Atha_WS-0_Whole-Plant_GC_Rep2	Whole Organism & Ground Control						
+OSD-7	Atha_WS-0_Whole-Plant_GC_Rep3	Whole Organism & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Shoot_FLT_Rep1	Plant Shoots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Shoot_FLT_Rep2	Plant Shoots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Shoot_FLT_Rep3	Plant Shoots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Shoot_FLT_Rep4	Plant Shoots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Shoot_FLT_Rep5	Plant Shoots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Shoot_GC_Rep1	Plant Shoots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Shoot_GC_Rep2	Plant Shoots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Shoot_GC_Rep3	Plant Shoots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Shoot_GC_Rep4	Plant Shoots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Shoot_GC_Rep5	Plant Shoots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_FLT_Rep1	hypocotyl & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_FLT_Rep2	hypocotyl & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_FLT_Rep3	hypocotyl & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_FLT_Rep4	hypocotyl & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_FLT_Rep5	hypocotyl & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_GC_Rep1	hypocotyl & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_GC_Rep2	hypocotyl & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_GC_Rep3	hypocotyl & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_GC_Rep4	hypocotyl & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Hypocotyl_GC_Rep5	hypocotyl & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Root_FLT_Rep1	Plant Roots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Root_FLT_Rep2	Plant Roots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Root_FLT_Rep3	Plant Roots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Root_FLT_Rep4	Plant Roots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Root_FLT_Rep5	Plant Roots & Space Flight						
+OSD-7	Atha_WS-0_Col-0_Root_GC_Rep1	Plant Roots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Root_GC_Rep2	Plant Roots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Root_GC_Rep3	Plant Roots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Root_GC_Rep4	Plant Roots & Ground Control						
+OSD-7	Atha_WS-0_Col-0_Root_GC_Rep5	Plant Roots & Ground Control						
+OSD-715	F1	Space Flight						
+OSD-715	F2	Space Flight						
+OSD-715	F3	Space Flight						
+OSD-715	F4	Space Flight						
+OSD-715	F5	Space Flight						
+OSD-715	F6	Space Flight						
+OSD-715	GC1	Ground Control						
+OSD-715	GC2	Ground Control						
+OSD-715	GC3	Ground Control						
+OSD-715	GC4	Ground Control						
+OSD-715	GC5	Ground Control						
+OSD-715	GC6	Ground Control						
+OSD-771	RRRM2_R-KDN_BSL_LAR_YNG_BY1	Basal Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_OLD_BO3	Basal Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_YNG_BY5	Basal Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_OLD_BO7	Basal Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_YNG_BY9	Basal Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_OLD_BO11	Basal Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_YNG_BY13	Basal Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_OLD_BO15	Basal Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_YNG_BY17	Basal Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_BSL_LAR_OLD_BO19	Basal Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_OLD_FO1	Space Flight & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_OLD_FO3	Space Flight & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_OLD_FO5	Space Flight & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_YNG_FY6	Space Flight & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_YNG_FY8	Space Flight & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_YNG_FY10	Space Flight & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_YNG_FY12	Space Flight & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_YNG_FY14	Space Flight & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_OLD_FO17	Space Flight & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_FLT_LAR_OLD_FO19	Space Flight & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_YNG_GY1	Ground Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_YNG_GY3	Ground Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_YNG_GY5	Ground Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_YNG_GY7	Ground Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_YNG_GY9	Ground Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_OLD_GO11	Ground Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_OLD_GO13	Ground Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_OLD_GO15	Ground Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_OLD_GO17	Ground Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_GC_LAR_OLD_GO19	Ground Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_YNG_VY1	Vivarium Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_OLD_VO3	Vivarium Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_YNG_VY5	Vivarium Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_OLD_VO7	Vivarium Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_YNG_VY10	Vivarium Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_OLD_VO11	Vivarium Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_OLD_VO12	Vivarium Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_OLD_VO15	Vivarium Control & 29 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_YNG_VY16	Vivarium Control & 12 week & On Earth & LAR						
+OSD-771	RRRM2_R-KDN_VIV_LAR_YNG_VY19	Vivarium Control & 12 week & On Earth & LAR						
+OSD-88	GSM1110641	Fe-56 ion radiation & 551 day						
+OSD-88	GSM1110642	Fe-56 ion radiation & 551 day						
+OSD-88	GSM1110643	Fe-56 ion radiation & 551 day						
+OSD-88	GSM1110644	Fe-56 ion radiation & 551 day						
+OSD-88	GSM1110645	Fe-56 ion radiation & 551 day						
+OSD-88	GSM1110646	sham-irradiated & 551 day						
+OSD-88	GSM1110647	sham-irradiated & 551 day						
+OSD-88	GSM1110648	sham-irradiated & 551 day						
+OSD-88	GSM1110649	sham-irradiated & 551 day						
+OSD-88	GSM1110650	sham-irradiated & 551 day						
+OSD-88	GSM1110651	sham-irradiated & 551 day						
+OSD-88	GSM1110652	sham-irradiated & 551 day						
+OSD-88	GSM1110653	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110654	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110655	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110656	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110657	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110658	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110659	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110660	Fe-56 ion radiation & 143 day						
+OSD-88	GSM1110661	sham-irradiated & 143 day						
+OSD-88	GSM1110662	sham-irradiated & 143 day						
+OSD-88	GSM1110663	sham-irradiated & 143 day						
+OSD-88	GSM1110664	sham-irradiated & 143 day						
+OSD-88	GSM1110665	sham-irradiated & 143 day						
+OSD-88	GSM1110666	sham-irradiated & 143 day						
+OSD-88	GSM1110667	sham-irradiated & 143 day						
+OSD-88	GSM1110668	sham-irradiated & 143 day						
+OSD-88	GSM1110669	sham-irradiated & 143 day						
+OSD-88	GSM1110670	sham-irradiated & 143 day						
+OSD-88	GSM1110671	Not Applicable &						
+OSD-88	GSM1110672	Not Applicable &						
+OSD-88	GSM1110673	Not Applicable &						
+OSD-88	GSM1110674	Not Applicable &						
+OSD-88	GSM1110675	Not Applicable &						
+OSD-88	GSM1110676	Not Applicable &						
+OSD-89	GSM1642885	sham-irradiated & 68 day						
+OSD-89	GSM1642886	sham-irradiated & 68 day						
+OSD-89	GSM1642887	sham-irradiated & 68 day						
+OSD-89	GSM1642888	sham-irradiated & 68 day						
+OSD-89	GSM1642889	sham-irradiated & 68 day						
+OSD-89	GSM1642890	sham-irradiated & 68 day						
+OSD-89	GSM1642891	sham-irradiated & 68 day						
+OSD-89	GSM1642892	sham-irradiated & 68 day						
+OSD-89	GSM1642893	sham-irradiated & 68 day						
+OSD-89	GSM1642894	proton & 68 day						
+OSD-89	GSM1642895	proton & 68 day						
+OSD-89	GSM1642896	proton & 68 day						
+OSD-89	GSM1642897	proton & 68 day						
+OSD-89	GSM1642898	proton & 68 day						
+OSD-89	GSM1642899	proton & 68 day						
+OSD-89	GSM1642900	proton & 68 day						
+OSD-89	GSM1642901	proton & 68 day						
+OSD-89	GSM1642902	proton & 68 day						
+OSD-89	GSM1642903	proton & 68 day						
+OSD-89	GSM1642904	sham-irradiated & 736 day						
+OSD-89	GSM1642905	sham-irradiated & 736 day						
+OSD-89	GSM1642906	sham-irradiated & 736 day						
+OSD-89	GSM1642907	sham-irradiated & 736 day						
+OSD-89	GSM1642908	sham-irradiated & 736 day						
+OSD-89	GSM1642909	sham-irradiated & 736 day						
+OSD-89	GSM1642910	sham-irradiated & 736 day						
+OSD-89	GSM1642911	sham-irradiated & 736 day						
+OSD-89	GSM1642912	sham-irradiated & 736 day						
+OSD-89	GSM1642913	proton & 736 day						
+OSD-89	GSM1642914	proton & 736 day						
+OSD-89	GSM1642915	proton & 736 day						
+OSD-89	GSM1642916	proton & 736 day						
+OSD-89	GSM1642917	proton & 736 day						
+OSD-89	GSM1642918	proton & 736 day						
+OSD-89	GSM1642919	proton & 736 day						
+OSD-89	GSM1642920	proton & 736 day						
+OSD-89	GSM1642921	proton & 736 day						
+OSD-89	GSM1642922	proton & 736 day						
+OSD-941	GROUND_APP_A	Ground Control & APP & familial Alzheimer's disease (fAD) mutation			GROUND_APP_A_S30_L005;GROUND_APP_A_S30_L006			
+OSD-941	GROUND_APP_B	Ground Control & APP & familial Alzheimer's disease (fAD) mutation			GROUND_APP_B_S39_L005;GROUND_APP_B_S39_L006			
+OSD-941	GROUND_APP_C	Ground Control & APP & familial Alzheimer's disease (fAD) mutation			GROUND_APP_C_S48_L005;GROUND_APP_C_S48_L006			
+OSD-941	GROUND_PSEN1_A	Ground Control & PSEN1 & familial Alzheimer's disease (fAD) mutation			GROUND_PSEN1_A_S28_L005;GROUND_PSEN1_A_S28_L006			
+OSD-941	GROUND_PSEN1_B	Ground Control & PSEN1 & familial Alzheimer's disease (fAD) mutation			GROUND_PSEN1_B_S37_L005;GROUND_PSEN1_B_S37_L006			
+OSD-941	GROUND_PSEN2_A	Ground Control & PSEN2 & familial Alzheimer's disease (fAD) mutation			GROUND_PSEN2_A_S29_L005;GROUND_PSEN2_A_S29_L006			
+OSD-941	GROUND_PSEN2_B	Ground Control & PSEN2 & familial Alzheimer's disease (fAD) mutation			GROUND_PSEN2_B_S38_L005;GROUND_PSEN2_B_S38_L006			
+OSD-941	GROUND_PSEN2_C	Ground Control & PSEN2 & familial Alzheimer's disease (fAD) mutation			GROUND_PSEN2_C_S47_L005;GROUND_PSEN2_C_S47_L006			
+OSD-941	ISS_APP_A	Space Flight & APP & familial Alzheimer's disease (fAD) mutation			ISS_APP_A_S3_L005;ISS_APP_A_S3_L006			
+OSD-941	ISS_APP_B	Space Flight & APP & familial Alzheimer's disease (fAD) mutation			ISS_APP_B_S12_L005;ISS_APP_B_S12_L006			
+OSD-941	ISS_APP_C	Space Flight & APP & familial Alzheimer's disease (fAD) mutation			ISS_APP_C_S21_L005;ISS_APP_C_S21_L006			
+OSD-941	ISS_PSEN1_A	Space Flight & PSEN1 & familial Alzheimer's disease (fAD) mutation			ISS_PSEN1_A_S1_L005;ISS_PSEN1_A_S1_L006			
+OSD-941	ISS_PSEN1_B	Space Flight & PSEN1 & familial Alzheimer's disease (fAD) mutation			ISS_PSEN1_B_S10_L005;ISS_PSEN1_B_S10_L006			
+OSD-941	ISS_PSEN1_C	Space Flight & PSEN1 & familial Alzheimer's disease (fAD) mutation			ISS_PSEN1_C_S19_L005;ISS_PSEN1_C_S19_L006			
+OSD-941	ISS_PSEN2_A	Space Flight & PSEN2 & familial Alzheimer's disease (fAD) mutation			ISS_PSEN2_A_S2_L005;ISS_PSEN2_A_S2_L006			
+OSD-941	ISS_PSEN2_B	Space Flight & PSEN2 & familial Alzheimer's disease (fAD) mutation			ISS_PSEN2_B_S11_L005;ISS_PSEN2_B_S11_L006			
+OSD-941	ISS_PSEN2_C	Space Flight & PSEN2 & familial Alzheimer's disease (fAD) mutation			ISS_PSEN2_C_S20_L005;ISS_PSEN2_C_S20_L006			
+OSD-941	GROUND_WTAD_A	Ground Control & Wild Type & Wild Type			GROUND_WTAD_A_S31_L005;GROUND_WTAD_A_S31_L006			
+OSD-941	GROUND_WTAD_B	Ground Control & Wild Type & Wild Type			GROUND_WTAD_B_S40_L005;GROUND_WTAD_B_S40_L006			
+OSD-941	GROUND_WTAD_C	Ground Control & Wild Type & Wild Type			GROUND_WTAD_C_S49_L005;GROUND_WTAD_C_S49_L006			
+OSD-941	ISS_WTAD_A	Space Flight & Wild Type & Wild Type			ISS_WTAD_A_S4_L005;ISS_WTAD_A_S4_L006			
+OSD-941	ISS_WTAD_B	Space Flight & Wild Type & Wild Type			ISS_WTAD_B_S13_L005;ISS_WTAD_B_S13_L006			
+OSD-941	ISS_WTAD_C	Space Flight & Wild Type & Wild Type			ISS_WTAD_C_S22_L005;ISS_WTAD_C_S22_L006			
+OSD-956	GLDS-779_rna-seq_SITW005B	Space Flight & 1G by centrifugation						
+OSD-956	GLDS-779_rna-seq_SITW005C	Space Flight & 1G by centrifugation						
+OSD-956	GLDS-779_rna-seq_SITW005D	Space Flight & uG						
+OSD-956	GLDS-779_rna-seq_SITW005E	Space Flight & uG						
+OSD-973	K-0-2	non-irradiated &						
+OSD-973	K-0-4	non-irradiated &						
+OSD-973	K-0-3	non-irradiated &						
+OSD-973	K-20-4	cesium-137 gamma radiation & 21 milligray						
+OSD-973	K-20-2	cesium-137 gamma radiation & 21 milligray						
+OSD-973	K-20-3	cesium-137 gamma radiation & 21 milligray						
+OSD-973	K-400-1	cesium-137 gamma radiation & 420 milligray						
+OSD-973	K-400-3	cesium-137 gamma radiation & 420 milligray						
+OSD-973	K-400-4	cesium-137 gamma radiation & 420 milligray						
+OSD-973	K-8000-1	cesium-137 gamma radiation & 8000 milligray						
+OSD-973	K-8000-2	cesium-137 gamma radiation & 8000 milligray						
+OSD-973	K-8000-3	cesium-137 gamma radiation & 8000 milligray						
+OSD-974	1412023099_A	non-irradiated &						
+OSD-974	1412023099_B	non-irradiated &						
+OSD-974	1412023099_C	non-irradiated &						
+OSD-974	1412023099_D	cesium-137 gamma radiation & 21 milligray						
+OSD-974	1412023099_E	cesium-137 gamma radiation & 21 milligray						
+OSD-974	1412023099_F	cesium-137 gamma radiation & 21 milligray						
+OSD-974	1412023129_A	cesium-137 gamma radiation & 420 milligray						
+OSD-974	1412023129_B	cesium-137 gamma radiation & 420 milligray						
+OSD-974	1412023129_C	cesium-137 gamma radiation & 420 milligray						
+OSD-974	1412023129_D	cesium-137 gamma radiation & 8000 milligray						
+OSD-974	1412023129_E	cesium-137 gamma radiation & 8000 milligray						
+OSD-974	1412023129_F	cesium-137 gamma radiation & 8000 milligray						
+OSD-98_proteins	Mmus_C57-6J_ADR_FLT_Rep7_M21	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (126) / (131)	
+OSD-98_proteins	Mmus_C57-6J_ADR_FLT_Rep8_M22	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (127_N) / (131)	
+OSD-98_proteins	Mmus_C57-6J_ADR_FLT_Rep9_M29	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (127_C) / (131)	
+OSD-98_proteins	Mmus_C57-6J_ADR_FLT_Rep10_M30	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (128_N) / (131)	
+OSD-98_proteins	Mmus_C57-6J_ADR_GC_Rep6_M31	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (128_C) / (131)	
+OSD-98_proteins	Mmus_C57-6J_ADR_GC_Rep7_M38	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (129_N) / (131)	
+OSD-98_proteins	Mmus_C57-6J_ADR_GC_Rep8_M39	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (129_C) / (131)	
+OSD-98_proteins	Mmus_C57-6J_ADR_GC_Rep9_M40	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_ADR_TargetProtein.txt	Ratios: (130_N) / (131)	
+OSD-101_proteins	Mmus_C57-6J_GST_GC_Rep1_M33	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein.txt	Ratios: (128_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_GC_Rep2_M34	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein.txt	Ratios: (128_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_GC_Rep3_M35	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein.txt	Ratios: (129_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_FLT_Rep1_M23	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein.txt	Ratios: (126) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_FLT_Rep2_M24	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein.txt	Ratios: (127_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_FLT_Rep3_M25	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein.txt	Ratios: (127_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_1_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_GC_Rep4_M36	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein.txt	Ratios: (128_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_GC_Rep5_M37	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein.txt	Ratios: (128_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_GC_Rep6_M38	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein.txt	Ratios: (129_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_FLT_Rep4_M26	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein.txt	Ratios: (126) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_FLT_Rep5_M27	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein.txt	Ratios: (127_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein
+OSD-101_proteins	Mmus_C57-6J_GST_FLT_Rep6_M28	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein.txt	Ratios: (127_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_GST_2_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_FLT_Rep1_M23	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein.txt	Ratios: (126) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_FLT_Rep2_M24	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein.txt	Ratios: (127_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_FLT_Rep3_M25	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein.txt	Ratios: (127_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_GC_Rep1_M33	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein.txt	Ratios: (128_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_GC_Rep2_M34	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein.txt	Ratios: (128_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_GC_Rep3_M35	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein.txt	Ratios: (129_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_1_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_FLT_Rep4_M26	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein.txt	Ratios: (126) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_FLT_Rep5_M27	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein.txt	Ratios: (127_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_FLT_Rep6_M28	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein.txt	Ratios: (127_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_GC_Rep4_M36	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein.txt	Ratios: (128_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_GC_Rep5_M37	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein.txt	Ratios: (128_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein
+OSD-102_proteins	Mmus_C57-6J_KDN_GC_Rep6_M38	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein.txt	Ratios: (129_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_KDNL_2_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_FLT_Rep1_M23	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein.txt	Ratios: (126) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_FLT_Rep2_M24	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein.txt	Ratios: (127_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_FLT_Rep3_M25	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein.txt	Ratios: (127_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_GC_Rep1_M33	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein.txt	Ratios: (128_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_GC_Rep2_M34	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein.txt	Ratios: (128_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_GC_Rep3_M35	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein.txt	Ratios: (129_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_QDR_1_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_FLT_Rep4_M26	Space Flight				OSD-103/extracted/160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein.txt	Ratios: (126) / (131)	160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_FLT_Rep5_M27	Space Flight				OSD-103/extracted/160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein.txt	Ratios: (127_N) / (131)	160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_FLT_Rep6_M28	Space Flight				OSD-103/extracted/160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein.txt	Ratios: (127_C) / (131)	160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_GC_Rep4_M36	Ground Control				OSD-103/extracted/160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein.txt	Ratios: (128_N) / (131)	160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_GC_Rep5_M37	Ground Control				OSD-103/extracted/160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein.txt	Ratios: (128_C) / (131)	160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein
+OSD-103_proteins	Mmus_C57-6J_Quad_GC_Rep6_M38	Ground Control				OSD-103/extracted/160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein.txt	Ratios: (129_N) / (131)	160804_SHLai_Chakravarty_NASA_5579_TMT_QDR_2_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_GC_Rep1_M33	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein.txt	Ratios: (128_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_GC_Rep2_M34	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein.txt	Ratios: (128_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_GC_Rep3_M35	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein.txt	Ratios: (129_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_FLT_Rep1_M23	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein.txt	Ratios: (126) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_FLT_Rep2_M24	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein.txt	Ratios: (127_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_FLT_Rep3_M25	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein.txt	Ratios: (127_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_1_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_GC_Rep4_M36	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein.txt	Ratios: (128_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_GC_Rep5_M37	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein.txt	Ratios: (128_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_GC_Rep6_M38	Ground Control				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein.txt	Ratios: (129_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_FLT_Rep4_M26	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein.txt	Ratios: (126) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_FLT_Rep5_M27	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein.txt	Ratios: (127_N) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein
+OSD-105_proteins	Mmus_C57-6J_TA_FLT_Rep6_M28	Space Flight				OSD-103/extracted/160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein.txt	Ratios: (127_C) / (131)	160730_SHLai_Chakravarty_NASA_5579_TMT_TA_2_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_BSL_Rep1_B1	Basal Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (129_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_BSL_Rep2_B2	Basal Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (130_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_BSL_Rep3_B3	Basal Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (130_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_GC_Rep1_G1	Ground Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (126) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_GC_Rep2_G2	Ground Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (127_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_GC_Rep3_G3	Ground Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (127_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_FLT_Rep1_F1	Space Flight				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (128_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_FLT_Rep2_F2	Space Flight				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (128_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_FLT_Rep3_F3	Space Flight				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein.txt	Ratios: (129_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G1_B3_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_BSL_Rep4_B4	Basal Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (129_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_BSL_Rep5_B6	Basal Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (130_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_BSL_Rep6_B7	Basal Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (130_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_GC_Rep4_G5	Ground Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (126) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_GC_Rep5_G6	Ground Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (127_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_GC_Rep6_G7	Ground Control				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (127_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_FLT_Rep4_F4	Space Flight				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (128_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_FLT_Rep5_F5	Space Flight				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (128_C) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-137_proteins	Mmus_BAL-TAL_LVR_FLT_Rep6_F6	Space Flight				OSD-137/extracted/170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein.txt	Ratios: (129_N) / (131)	170322_SHLai_Chakravarty_NASA_6432_G5_B7_TargetProtein
+OSD-161_proteins	Mmus_BAL-TAL_ADR_BSL_Rep6_B2	Basal Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR1_Proteins.txt	Abundances (Grouped): 129N	171207_NASA_SLP_7401_ADR1_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_BSL_Rep7_B5	Basal Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR1_Proteins.txt	Abundances (Grouped): 129C	171207_NASA_SLP_7401_ADR1_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_GC_Rep6_G2	Ground Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR1_Proteins.txt	Abundances (Grouped): 126	171207_NASA_SLP_7401_ADR1_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_GC_Rep7_G5	Ground Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR1_Proteins.txt	Abundances (Grouped): 127N	171207_NASA_SLP_7401_ADR1_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_GC_Rep8_G6	Ground Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR1_Proteins.txt	Abundances (Grouped): 127C	171207_NASA_SLP_7401_ADR1_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_FLT_Rep6_F2	Space Flight				OSD-161/extracted/171207_NASA_SLP_7401_ADR1_Proteins.txt	Abundances (Grouped): 128N	171207_NASA_SLP_7401_ADR1_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_FLT_Rep7_F5	Space Flight				OSD-161/extracted/171207_NASA_SLP_7401_ADR1_Proteins.txt	Abundances (Grouped): 128C	171207_NASA_SLP_7401_ADR1_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_BSL_Rep10_B10	Basal Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 130N	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_BSL_Rep8_B6	Basal Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 129N	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_BSL_Rep9_B9	Basal Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 129C	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_GC_Rep10_G10	Ground Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 127N	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_GC_Rep9_G9	Ground Control				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 126	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_FLT_Rep10_F10	Space Flight				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 128C	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_FLT_Rep8_F6	Space Flight				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 127C	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-161_proteins	Mmus_BAL-TAL_ADR_FLT_Rep9_F9	Space Flight				OSD-161/extracted/171207_NASA_SLP_7401_ADR2_Proteins.txt	Abundances (Grouped): 128N	171207_NASA_SLP_7401_ADR2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_BSL_Rep5_B1	Basal Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 129C	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_BSL_Rep1_B2	Basal Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 130N	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_BSL_Rep2_B3	Basal Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 130C	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_GC_Rep1_G1	Ground Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 126	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_GC_Rep2_G2	Ground Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 127N	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_GC_Rep5_G3	Ground Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 127C	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_FLT_Rep1_F1	Space Flight				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 128N	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_FLT_Rep2_F2	Space Flight				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 128C	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_FLT_Rep3_F3	Space Flight				OSD-162/extracted/171207_NASA_SLP_7401_EYE1_Proteins.txt	Abundances (Grouped): 129N	171207_NASA_SLP_7401_EYE1_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_BSL_Rep3_B4	Basal Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 129C	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_BSL_Rep4_B5	Basal Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 130N	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_BSL_Rep6_B6	Basal Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 130C	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_GC_Rep3_G4	Ground Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 126	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_GC_Rep4_G5	Ground Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 127N	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_GC_Rep6_G6	Ground Control				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 127C	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_FLT_Rep4_F4	Space Flight				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 128N	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_FLT_Rep5_F5	Space Flight				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 128C	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-162_proteins	Mmus_BAL-TAL_EYE_FLT_Rep6_F6	Space Flight				OSD-162/extracted/171207_NASA_SLP_7401_EYE2_Proteins.txt	Abundances (Grouped): 129N	171207_NASA_SLP_7401_EYE2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_BSL_Rep1_B1	Basal Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 129C	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_BSL_Rep2_B2	Basal Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 130N	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_BSL_Rep3_B3	Basal Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 130C	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_GC_Rep1_G1	Ground Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 126	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_GC_Rep2_G2	Ground Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 127N	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_GC_Rep3_G3	Ground Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 127C	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_FLT_Rep1_F2	Space Flight				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 128N	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_FLT_Rep2_F3	Space Flight				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 128C	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_FLT_Rep3_F4	Space Flight				OSD-163/extracted/171207_NASA_SLP_7401_KDN1_Proteins.txt	Abundances (Grouped): 129N	171207_NASA_SLP_7401_KDN1_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_BSL_Rep4_B4	Basal Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 129C	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_BSL_Rep5_B5	Basal Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 130N	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_BSL_Rep6_B6	Basal Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 130C	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_GC_Rep4_G4	Ground Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 126	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_GC_Rep5_G5	Ground Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 127N	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_GC_Rep6_G6	Ground Control				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 127C	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_FLT_Rep4_F5	Space Flight				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 128N	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_FLT_Rep5_F6	Space Flight				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 128C	171207_NASA_SLP_7401_KDN2_Proteins
+OSD-163_proteins	Mmus_BAL-TAL_KDN_FLT_Rep6_F7	Space Flight				OSD-163/extracted/171207_NASA_SLP_7401_KDN2_Proteins.txt	Abundances (Grouped): 129N	171207_NASA_SLP_7401_KDN2_Proteins

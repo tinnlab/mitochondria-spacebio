@@ -1,0 +1,11 @@
+comparison_id	accession	organism	exposure	tissue	assay	group_a	group_b	n_a	n_b	de_table	rna_comparison_id
+OSD-98|proteins|Space Flight|Ground Control	OSD-98	Mus musculus	spaceflight	adrenal gland	proteomics	Space Flight	Ground Control	4	4	differential-expression/OSD-98_proteins.csv	OSD-98|Space Flight|Ground Control
+OSD-101|proteins|Space Flight|Ground Control	OSD-101	Mus musculus	spaceflight	gastrocnemius	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-101_proteins.csv	OSD-101|Space Flight|Ground Control
+OSD-102|proteins|Space Flight|Ground Control	OSD-102	Mus musculus	spaceflight	kidney	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-102_proteins.csv	OSD-102|Space Flight|Ground Control
+OSD-103|proteins|Space Flight|Ground Control	OSD-103	Mus musculus	spaceflight	quadriceps	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-103_proteins.csv	OSD-103|Space Flight|Ground Control
+OSD-105|proteins|Space Flight|Ground Control	OSD-105	Mus musculus	spaceflight	tibialis anterior	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-105_proteins.csv	OSD-105|Space Flight|Ground Control
+OSD-137|proteins|Space Flight|Ground Control	OSD-137	Mus musculus	spaceflight	liver	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-137_proteins.csv	OSD-137|Space Flight|Ground Control
+OSD-161|proteins|Space Flight|Ground Control	OSD-161	Mus musculus	spaceflight	adrenal gland	proteomics	Space Flight	Ground Control	5	5	differential-expression/OSD-161_proteins.csv	OSD-161|Space Flight|Ground Control
+OSD-162|proteins|Space Flight|Ground Control	OSD-162	Mus musculus	spaceflight	eye	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-162_proteins.csv	OSD-162|Space Flight|Ground Control
+OSD-163|proteins|Space Flight|Ground Control	OSD-163	Mus musculus	spaceflight	kidney	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-163_proteins.csv	OSD-163|Space Flight|Ground Control
+OSD-715|Space Flight|Ground Control	OSD-715	Mus musculus	spaceflight	retina	proteomics	Space Flight	Ground Control	6	6	differential-expression/OSD-715.csv	OSD-255|Space Flight|Ground Control

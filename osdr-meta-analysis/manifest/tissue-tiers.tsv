@@ -1,0 +1,22 @@
+tissue	tier	radiosensitivity
+EDL	S1	low
+adrenal gland	S2	intermediate
+brain	S1	low
+brain (cerebellum)	S1	low
+brain (cerebral hemisphere)	S1	low
+brain (hippocampus)	S1	low
+eye	S3	high and very high
+gastrocnemius	S1	low
+heart	S2	intermediate
+kidney	S2	intermediate
+liver	S2	intermediate
+longissimus dorsi	S1	low
+lung	S2	intermediate
+quadriceps	S1	low
+retina	S3	high and very high
+skin	S3	high and very high
+soleus	S1	low
+spleen	S3	high and very high
+thymus	S3	high and very high
+tibialis anterior	S1	low
+tongue muscle	S1	low

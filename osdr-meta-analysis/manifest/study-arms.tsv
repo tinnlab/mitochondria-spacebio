@@ -1,0 +1,218 @@
+comparison_id	tier	tissue_group	exposure	collection_timing
+OSD-21|Not Applicable & 11 days 19hr & Gastrocnemius & Space Flight|Not Applicable & 11 days 19hr & Gastrocnemius & Ground Control	S1	Muscle (G)	spaceflight	return
+OSD-111|Space Flight & Soleus|Ground Control & Soleus	S1	Muscle (S)	spaceflight	return
+OSD-111|Space Flight & Extensor digitorum longus|Ground Control & Extensor digitorum longus	S1	Muscle (EDL)	spaceflight	return
+OSD-135|Space Flight & longissimus dorsi muscle|Ground Control & longissimus dorsi muscle	S1	Muscle (B)	spaceflight	return
+OSD-135|Space Flight & tongue muscle|Ground Control & tongue muscle	S1	Muscle (T)	spaceflight	return
+OSD-103|Space Flight|Ground Control	S1	Muscle (Q)	spaceflight	in-flight
+OSD-101|Space Flight|Ground Control	S1	Muscle (G)	spaceflight	in-flight
+OSD-419|Space Flight|Ground Control	S1	Muscle (G)	spaceflight	in-flight
+OSD-104|Space Flight|Ground Control	S1	Muscle (S)	spaceflight	in-flight
+OSD-105|Space Flight|Ground Control	S1	Muscle (TA)	spaceflight	in-flight
+OSD-99|Space Flight|Ground Control	S1	Muscle (EDL)	spaceflight	in-flight
+OSD-352|Space Flight|Ground Control	S1	Brain	spaceflight	in-flight
+OSD-714|Mouse Habitat Unit 1 (MHU-1) & Space Flight & uG|Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G on Earth	S1	Muscle (S)	spaceflight	return
+OSD-326|Space Flight|Ground Control	S1	Muscle (Q)	spaceflight	in-flight
+OSD-401|Space Flight & Quadriceps femoris|Ground Control & Quadriceps femoris	S1	Muscle (Q)	spaceflight	in-flight
+OSD-401|Space Flight & Gastrocnemius|Ground Control & Gastrocnemius	S1	Muscle (G)	spaceflight	in-flight
+OSD-561|12 week & Space Flight & On Earth & LAR|12 week & Ground Control & On Earth & LAR	S1	Brain	spaceflight	return
+OSD-561|29 week & Space Flight & On Earth & LAR|29 week & Ground Control & On Earth & LAR	S1	Brain	spaceflight	return
+OSD-562|12 week & Space Flight & On Earth & LAR|12 week & Ground Control & On Earth & LAR	S1	Brain	spaceflight	return
+OSD-562|29 week & Space Flight & On Earth & LAR|29 week & Ground Control & On Earth & LAR	S1	Brain	spaceflight	return
+OSD-613|Space Flight & 12 week|Ground Control & 12 week	S1	Brain	spaceflight	in-flight
+OSD-613|Space Flight & 29 week|Ground Control & 29 week	S1	Brain	spaceflight	in-flight
+OSD-525|Space Flight|Ground Control	S1	Brain	spaceflight	return
+OSD-563|Space Flight|Ground Control	S1	Brain	spaceflight	in-flight
+OSD-612|Space Flight|Ground Control	S1	Brain	spaceflight	in-flight
+OSD-564|Space Flight|Ground Control	S1	Brain	spaceflight	in-flight
+OSD-666|Space Flight|Ground Control	S1	Muscle (Q)	spaceflight	return
+OSD-770|Space Flight|Ground Control	S1	Muscle (S)	spaceflight	return
+OSD-576|Space Flight|Ground Control	S1	Muscle (TA)	spaceflight	return
+OSD-665|Space Flight|Ground Control	S1	Muscle (EDL)	spaceflight	return
+OSD-202|cobalt-57 gamma radiation & Hindlimb Unloaded & 1 month|cobalt-57 gamma radiation & Normally Loaded Control & 1 month	S1	Brain	gravity analog	
+OSD-202|cobalt-57 gamma radiation & Hindlimb Unloaded & 4 month|cobalt-57 gamma radiation & Normally Loaded Control & 4 month	S1	Brain	gravity analog	
+OSD-202|non-irradiated & Hindlimb Unloaded & 4 month|non-irradiated & Normally Loaded Control & 4 month	S1	Brain	gravity analog	
+OSD-32|Hindlimb Unloaded|Normally Loaded Control	S1	Brain	gravity analog	
+OSD-876|Hindlimb Unloaded|Normally Loaded Control	S1	Muscle (G)	gravity analog	
+OSD-880|Control & Hindlimb Unloaded|Control & Normally Loaded Control	S1	Muscle (G)	gravity analog	
+OSD-880|Zfp697 mKO & Hindlimb Unloaded|Zfp697 mKO & Normally Loaded Control	S1	Muscle (G)	gravity analog	
+OSD-295|6 month & Hindlimb Unloaded & Not Applicable|6 month & Normally Loaded Control & Not Applicable	S1	Muscle (S)	gravity analog	
+OSD-949|AMPKalpha mKO & Female & Hindlimb Unloaded|AMPKalpha mKO & Female & Normally Loaded Control	S1	Muscle (S)	gravity analog	
+OSD-949|AMPKalpha mKO & Male & Hindlimb Unloaded|AMPKalpha mKO & Male & Normally Loaded Control	S1	Muscle (S)	gravity analog	
+OSD-949|Control & Female & Hindlimb Unloaded|Control & Female & Normally Loaded Control	S1	Muscle (S)	gravity analog	
+OSD-949|Control & Male & Hindlimb Unloaded|Control & Male & Normally Loaded Control	S1	Muscle (S)	gravity analog	
+OSD-227|gastrocnemius muscle & Hindlimb Suspension|gastrocnemius muscle & control	S1	Muscle (G)	gravity analog	
+OSD-227|soleus muscle & Hindlimb Suspension|soleus muscle & control	S1	Muscle (S)	gravity analog	
+OSD-202|cobalt-57 gamma radiation & Hindlimb Unloaded & 4 month|non-irradiated & Hindlimb Unloaded & 4 month	S1	Brain	radiation	
+OSD-202|cobalt-57 gamma radiation & Normally Loaded Control & 1 month|non-irradiated & Normally Loaded Control & 1 month	S1	Brain	radiation	
+OSD-202|cobalt-57 gamma radiation & Normally Loaded Control & 4 month|non-irradiated & Normally Loaded Control & 4 month	S1	Brain	radiation	
+OSD-374|proton|sham-irradiated	S1	Brain	radiation	
+OSD-173|Space Flight|Ground Control	S2	Liver	spaceflight	return
+OSD-25|Space Flight|Ground Control	S2	Liver	spaceflight	return
+OSD-599|Space Flight|Ground Control	S2	Heart	spaceflight	in-flight
+OSD-98|Space Flight|Ground Control	S2	Adrenal gland	spaceflight	in-flight
+OSD-102|Space Flight|Ground Control	S2	Kidney	spaceflight	in-flight
+OSD-164|Space Flight & Liver|Ground Control & Liver	S2	Liver	spaceflight	in-flight
+OSD-47|Space Flight|Ground Control	S2	Liver	spaceflight	in-flight
+OSD-48|Space Flight & Carcass|Ground Control & Carcass	S2	Liver	spaceflight	in-flight
+OSD-48|Space Flight & Upon euthanasia|Ground Control & Upon euthanasia	S2	Liver	spaceflight	in-flight
+OSD-161|Space Flight|Ground Control	S2	Adrenal gland	spaceflight	in-flight
+OSD-270|Space Flight|Ground Control	S2	Heart	spaceflight	in-flight
+OSD-163|Space Flight|Ground Control	S2	Kidney	spaceflight	in-flight
+OSD-137|Space Flight|Ground Control	S2	Liver	spaceflight	in-flight
+OSD-242|Space Flight|Ground Control	S2	Liver	spaceflight	return
+OSD-686|Space Flight & uG|Ground Control & 1G on Earth	S2	Liver	spaceflight	return
+OSD-245|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	S2	Liver	spaceflight	in-flight
+OSD-248|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	S2	Lung	spaceflight	in-flight
+OSD-245|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	S2	Liver	spaceflight	return
+OSD-248|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	S2	Lung	spaceflight	return
+OSD-253|C3H/HeJ & Space Flight & ~25 day & White light|C3H/HeJ & Ground Control Rerun & ~25 day & White light	S2	Kidney	spaceflight	in-flight
+OSD-253|C3H/HeJ & Space Flight & ~75 day & White light|C3H/HeJ & Ground Control Rerun & ~75 day & White light	S2	Kidney	spaceflight	in-flight
+OSD-253|C57BL/6J & Space Flight & ~25 day & White light|C57BL/6J & Ground Control Rerun & ~25 day & White light	S2	Kidney	spaceflight	in-flight
+OSD-253|C57BL/6J & Space Flight & ~75 day & White light|C57BL/6J & Ground Control Rerun & ~75 day & White light	S2	Kidney	spaceflight	in-flight
+OSD-379|Space Flight & 22 to 23 day & On ISS & Carcass & 10 to 12 week|Ground Control & 24 day & On Earth & Carcass & 10 to 12 week	S2	Liver	spaceflight	in-flight
+OSD-379|Space Flight & 22 to 23 day & On ISS & Carcass & 32 week|Ground Control & 24 day & On Earth & Carcass & 32 week	S2	Liver	spaceflight	in-flight
+OSD-379|Space Flight & ~40 day & On Earth & Upon euthanasia & 10 to 12 week|Ground Control & ~40 day & On Earth & Upon euthanasia & 10 to 12 week	S2	Liver	spaceflight	return
+OSD-379|Space Flight & ~40 day & On Earth & Upon euthanasia & 32 week|Ground Control & ~40 day & On Earth & Upon euthanasia & 32 week	S2	Liver	spaceflight	return
+OSD-580|Space Flight & 12 week & On ISS & ISS-T & Heart|Ground Control & 12 week & On Earth & ISS-T & Heart	S2	Heart	spaceflight	in-flight
+OSD-580|Space Flight & 29 week & On ISS & ISS-T & Heart|Ground Control & 29 week & On Earth & ISS-T & Heart	S2	Heart	spaceflight	in-flight
+OSD-580|Space Flight & 12 week & On Earth & LAR & heart right ventricle|Ground Control & 12 week & On Earth & LAR & heart right ventricle	S2	Heart	spaceflight	return
+OSD-580|Space Flight & 29 week & On Earth & LAR & heart right ventricle|Ground Control & 29 week & On Earth & LAR & heart right ventricle	S2	Heart	spaceflight	return
+OSD-771|Space Flight & 12 week & On Earth & LAR|Ground Control & 12 week & On Earth & LAR	S2	Kidney	spaceflight	return
+OSD-771|Space Flight & 29 week & On Earth & LAR|Ground Control & 29 week & On Earth & LAR	S2	Kidney	spaceflight	return
+OSD-512|Space Flight|Ground Control	S2	Adrenal gland	spaceflight	return
+OSD-462|Space Flight|Ground Control	S2	Kidney	spaceflight	in-flight
+OSD-513|Space Flight|Ground Control	S2	Kidney	spaceflight	return
+OSD-463|Space Flight|Ground Control	S2	Liver	spaceflight	return
+OSD-464|Space Flight|Ground Control	S2	Lung	spaceflight	return
+OSD-900|Space Flight & Wild Type|Ground Control & Wild Type	S2	Lung	spaceflight	in-flight
+OSD-900|Space Flight & p21-null|Ground Control & p21-null	S2	Lung	spaceflight	in-flight
+OSD-548|tail suspension|sham	S2	Heart	gravity analog	
+OSD-566|Female & mixed radiation field|Female & sham-irradiated	S2	Adrenal gland	radiation	
+OSD-566|Male & mixed radiation field|Male & sham-irradiated	S2	Adrenal gland	radiation	
+OSD-720|Female & cesium-137 gamma radiation & 440 day|Female & sham-irradiated & 440 day	S2	Heart	radiation	
+OSD-720|Female & cesium-137 gamma radiation & 550 day|Female & sham-irradiated & 550 day	S2	Heart	radiation	
+OSD-720|Female & mixed radiation & 440 day|Female & sham-irradiated & 440 day	S2	Heart	radiation	
+OSD-720|Female & mixed radiation & 550 day|Female & sham-irradiated & 550 day	S2	Heart	radiation	
+OSD-720|Male & cesium-137 gamma radiation & 440 day|Male & sham-irradiated & 440 day	S2	Heart	radiation	
+OSD-720|Male & cesium-137 gamma radiation & 660 day|Male & sham-irradiated & 660 day	S2	Heart	radiation	
+OSD-720|Male & mixed radiation & 440 day|Male & sham-irradiated & 440 day	S2	Heart	radiation	
+OSD-720|Male & mixed radiation & 660 day|Male & sham-irradiated & 660 day	S2	Heart	radiation	
+OSD-881|Female & cesium-137 gamma radiation & Normal Diet & 530 day|Female & sham-irradiated & Normal Diet & 530 day	S2	Heart	radiation	
+OSD-881|Female & mixed radiation & Normal Diet & 530 day|Female & sham-irradiated & Normal Diet & 530 day	S2	Heart	radiation	
+OSD-881|Male & mixed radiation & Normal Diet & 750 day|Male & sham-irradiated & Normal Diet & 750 day	S2	Heart	radiation	
+OSD-973|cesium-137 gamma radiation & 21 milligray|non-irradiated &	S2	Kidney	radiation	
+OSD-294|Fe-56 ion radiation & 1 month|non-irradiated & 1 month	S2	Liver	radiation	
+OSD-294|Fe-56 ion radiation & 2 month|non-irradiated & 2 month	S2	Liver	radiation	
+OSD-294|Fe-56 ion radiation & 4 month|non-irradiated & 4 month	S2	Liver	radiation	
+OSD-322|Fe-56 ion radiation & 1 month|non-irradiated & 1 month	S2	Liver	radiation	
+OSD-322|Fe-56 ion radiation & 12 month|non-irradiated & 12 month	S2	Liver	radiation	
+OSD-322|Fe-56 ion radiation & 2 month|non-irradiated & 2 month	S2	Liver	radiation	
+OSD-322|Fe-56 ion radiation & 4 month|non-irradiated & 4 month	S2	Liver	radiation	
+OSD-322|Fe-56 ion radiation & 9 month|non-irradiated & 9 month	S2	Liver	radiation	
+OSD-322|O-16 ion radiation & 1 month|non-irradiated & 1 month	S2	Liver	radiation	
+OSD-322|O-16 ion radiation & 12 month|non-irradiated & 12 month	S2	Liver	radiation	
+OSD-322|O-16 ion radiation & 2 month|non-irradiated & 2 month	S2	Liver	radiation	
+OSD-322|O-16 ion radiation & 4 month|non-irradiated & 4 month	S2	Liver	radiation	
+OSD-322|O-16 ion radiation & 9 month|non-irradiated & 9 month	S2	Liver	radiation	
+OSD-322|Si-28 ion radiation & 1 month|non-irradiated & 1 month	S2	Liver	radiation	
+OSD-322|Si-28 ion radiation & 12 month|non-irradiated & 12 month	S2	Liver	radiation	
+OSD-322|Si-28 ion radiation & 2 month|non-irradiated & 2 month	S2	Liver	radiation	
+OSD-322|Si-28 ion radiation & 4 month|non-irradiated & 4 month	S2	Liver	radiation	
+OSD-322|Si-28 ion radiation & 9 month|non-irradiated & 9 month	S2	Liver	radiation	
+OSD-93|A/JSlc & C-12 ion radiation|A/JSlc & non-irradiated	S2	Lung	radiation	
+OSD-93|A/JSlc & cesium-137 gamma radiation|A/JSlc & non-irradiated	S2	Lung	radiation	
+OSD-93|C3H/HeNrs & C-12 ion radiation|C3H/HeNrs & non-irradiated	S2	Lung	radiation	
+OSD-93|C3H/HeNrs & cesium-137 gamma radiation|C3H/HeNrs & non-irradiated	S2	Lung	radiation	
+OSD-93|C57BL/6JSlc & C-12 ion radiation|C57BL/6JSlc & non-irradiated	S2	Lung	radiation	
+OSD-93|C57BL/6JSlc & cesium-137 gamma radiation|C57BL/6JSlc & non-irradiated	S2	Lung	radiation	
+OSD-87|Space Flight|Ground Control	S3	Retina	spaceflight	return
+OSD-100|Space Flight|Ground Control	S3	Eye	spaceflight	in-flight
+OSD-164|Space Flight & Spleen|Ground Control & Spleen	S3	Spleen	spaceflight	in-flight
+OSD-162|Space Flight|Ground Control	S3	Eye	spaceflight	in-flight
+OSD-194|Space Flight|Ground Control	S3	Retina	spaceflight	in-flight
+OSD-288|Space Flight & uG|Ground Control & 1G on Earth	S3	Spleen	spaceflight	return
+OSD-289|MHU-1 & Space Flight & uG|MHU-1 & Ground Control & 1G on Earth	S3	Thymus	spaceflight	return
+OSD-241|Space Flight|Ground Control	S3	Skin	spaceflight	return
+OSD-255|Space Flight|Ground Control	S3	Retina	spaceflight	return
+OSD-715|Space Flight|Ground Control	S3	Retina	spaceflight	return
+OSD-238|Space Flight & uG & JAXA Chow|Ground Control & 1G on Earth & JAXA Chow	S3	Skin	spaceflight	return
+OSD-239|Space Flight & uG & JAXA Chow|Ground Control & 1G on Earth & JAXA Chow	S3	Skin	spaceflight	return
+OSD-420|Space Flight|Ground Control	S3	Spleen	spaceflight	return
+OSD-421|Space Flight|Ground Control	S3	Thymus	spaceflight	return
+OSD-243|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	S3	Skin	spaceflight	in-flight
+OSD-246|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	S3	Spleen	spaceflight	in-flight
+OSD-244|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	S3	Thymus	spaceflight	in-flight
+OSD-243|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	S3	Skin	spaceflight	return
+OSD-246|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	S3	Spleen	spaceflight	return
+OSD-244|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	S3	Thymus	spaceflight	return
+OSD-254|C3H/HeJ & Space Flight & ~25 day|C3H/HeJ & Ground Control & ~25 day	S3	Skin	spaceflight	in-flight
+OSD-254|C3H/HeJ & Space Flight & ~75 day|C3H/HeJ & Ground Control & ~75 day	S3	Skin	spaceflight	in-flight
+OSD-254|C57BL/6J & Space Flight & ~25 day|C57BL/6J & Ground Control & ~25 day	S3	Skin	spaceflight	in-flight
+OSD-254|C57BL/6J & Space Flight & ~75 day|C57BL/6J & Ground Control & ~75 day	S3	Skin	spaceflight	in-flight
+OSD-506|Space Flight|Ground Control	S3	Spleen	spaceflight	return
+OSD-515|Space Flight|Ground Control	S3	Thymus	spaceflight	return
+OSD-758|Space Flight & uG|Ground Control & 1G on Earth	S3	Retina	spaceflight	return
+OSD-4|Space Flight|Ground Control	S3	Thymus	spaceflight	return
+OSD-203|1 month & cobalt-57 gamma radiation & Hindlimb Unloaded|1 month & cobalt-57 gamma radiation & Normally Loaded Control	S3	Retina	gravity analog	
+OSD-203|1 month & non-irradiated & Hindlimb Unloaded|1 month & non-irradiated & Normally Loaded Control	S3	Retina	gravity analog	
+OSD-203|4 month & cobalt-57 gamma radiation & Hindlimb Unloaded|4 month & cobalt-57 gamma radiation & Normally Loaded Control	S3	Retina	gravity analog	
+OSD-203|4 month & non-irradiated & Hindlimb Unloaded|4 month & non-irradiated & Normally Loaded Control	S3	Retina	gravity analog	
+OSD-203|7 day & cobalt-57 gamma radiation & Hindlimb Unloaded|7 day & cobalt-57 gamma radiation & Normally Loaded Control	S3	Retina	gravity analog	
+OSD-203|7 day & non-irradiated & Hindlimb Unloaded|7 day & non-irradiated & Normally Loaded Control	S3	Retina	gravity analog	
+OSD-237|Hindlimb Unloaded & cobalt-57 gamma radiation|Normally Loaded Control & cobalt-57 gamma radiation	S3	Skin	gravity analog	
+OSD-237|Hindlimb Unloaded & non-irradiated|Normally Loaded Control & non-irradiated	S3	Skin	gravity analog	
+OSD-201|Hindlimb Unloaded & not tetanus toxoid injected & CpG injected|Hindlimb Loaded Control & not tetanus toxoid injected & CpG injected	S3	Spleen	gravity analog	
+OSD-201|Hindlimb Unloaded & not tetanus toxoid injected & not CpG injected|Hindlimb Loaded Control & not tetanus toxoid injected & not CpG injected	S3	Spleen	gravity analog	
+OSD-201|Hindlimb Unloaded & tetanus toxoid injected & CpG injected|Hindlimb Loaded Control & tetanus toxoid injected & CpG injected	S3	Spleen	gravity analog	
+OSD-201|Hindlimb Unloaded & tetanus toxoid injected & not CpG injected|Hindlimb Loaded Control & tetanus toxoid injected & not CpG injected	S3	Spleen	gravity analog	
+OSD-211|Hindlimb Unloaded & cobalt-57 gamma radiation|Normally Loaded Control & cobalt-57 gamma radiation	S3	Spleen	gravity analog	
+OSD-211|Hindlimb Unloaded & non-irradiated|Normally Loaded Control & non-irradiated	S3	Spleen	gravity analog	
+OSD-203|1 month & cobalt-57 gamma radiation & Hindlimb Unloaded|1 month & non-irradiated & Hindlimb Unloaded	S3	Retina	radiation	
+OSD-203|1 month & cobalt-57 gamma radiation & Normally Loaded Control|1 month & non-irradiated & Normally Loaded Control	S3	Retina	radiation	
+OSD-203|4 month & cobalt-57 gamma radiation & Hindlimb Unloaded|4 month & non-irradiated & Hindlimb Unloaded	S3	Retina	radiation	
+OSD-203|4 month & cobalt-57 gamma radiation & Normally Loaded Control|4 month & non-irradiated & Normally Loaded Control	S3	Retina	radiation	
+OSD-203|7 day & cobalt-57 gamma radiation & Hindlimb Unloaded|7 day & non-irradiated & Hindlimb Unloaded	S3	Retina	radiation	
+OSD-203|7 day & cobalt-57 gamma radiation & Normally Loaded Control|7 day & non-irradiated & Normally Loaded Control	S3	Retina	radiation	
+OSD-237|Hindlimb Unloaded & cobalt-57 gamma radiation|Hindlimb Unloaded & non-irradiated	S3	Skin	radiation	
+OSD-237|Normally Loaded Control & cobalt-57 gamma radiation|Normally Loaded Control & non-irradiated	S3	Skin	radiation	
+OSD-211|Hindlimb Unloaded & cobalt-57 gamma radiation|Hindlimb Unloaded & non-irradiated	S3	Spleen	radiation	
+OSD-211|Normally Loaded Control & cobalt-57 gamma radiation|Normally Loaded Control & non-irradiated	S3	Spleen	radiation	
+OSD-89|proton & 68 day|sham-irradiated & 68 day	S3	Spleen	radiation	
+OSD-89|proton & 736 day|sham-irradiated & 736 day	S3	Spleen	radiation	
+OSD-511|10 to 12 week & Space Flight|10 to 12 week & Ground Control	none	Mammary gland	spaceflight	return
+OSD-511|32 week & Space Flight|32 week & Ground Control	none	Mammary gland	spaceflight	return
+OSD-667|Wild Type & Space Flight|Wild Type & Ground Control	none	Colon	spaceflight	in-flight
+OSD-899|Wild Type & Space Flight|Wild Type & Ground Control	none	Cecum	spaceflight	in-flight
+OSD-899|p21-null & Space Flight|p21-null & Ground Control	none	Cecum	spaceflight	in-flight
+OSD-759|Space Flight & uG|Ground Control & 1G on Earth	none	Optic nerve	spaceflight	return
+OSD-107|Pthrp-/- & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system|Pthrp-/- & 10-8 PTHrP1-36 peptide & 1G on Earth	none	Cell culture: osteoblast	gravity analog	
+OSD-107|Pthrp-/- & None & uG by rotary cell culture system|Pthrp-/- & None & 1G on Earth	none	Cell culture: osteoblast	gravity analog	
+OSD-107|Wild Type & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system|Wild Type & 10-8 PTHrP1-36 peptide & 1G on Earth	none	Cell culture: osteoblast	gravity analog	
+OSD-107|Wild Type & None & uG by rotary cell culture system|Wild Type & None & 1G on Earth	none	Cell culture: osteoblast	gravity analog	
+OSD-30|uG by RWV|1G on Earth	none	Cell culture: osteoblast	gravity analog	
+OSD-467|Hindlimb Unloaded|Normal Loading Control	none	Bone (cortical)	gravity analog	
+OSD-792|non-irradiated & uG by 3D clinostat|non-irradiated & 1G on Earth	none	Cell culture: hypothalamic cell	gravity analog	
+OSD-792|proton & uG by 3D clinostat|proton & 1G on Earth	none	Cell culture: hypothalamic cell	gravity analog	
+OSD-109|Fe-56 ion radiation & 1 day|sham-irradiated & 1 day	none	Cell culture: cardiac myocyte	radiation	
+OSD-117|proton & 1 day|sham-irradiated & 1 day	none	Cell culture: cardiac myocyte	radiation	
+OSD-153|Cobalt-60 gamma radiation & Tgfb1 heterozygote & 1 week|sham-irradiated & Tgfb1 heterozygote & 1 week	none	Mammary gland	radiation	
+OSD-153|Cobalt-60 gamma radiation & Wild Type & 1 week|sham-irradiated & Wild Type & 1 week	none	Mammary gland	radiation	
+OSD-160|1D11 Injection & Cobalt-60 gamma radiation|1D11 Injection & sham-irradiated	none	Mammary tumor	radiation	
+OSD-160|Isotype Control Injection & Cobalt-60 gamma radiation|Isotype Control Injection & sham-irradiated	none	Mammary tumor	radiation	
+OSD-318|Control diet containing 1% sucrose & cesium-137 gamma radiation|Control diet containing 1% sucrose & sham-irradiated	none	Mammary tumor	radiation	
+OSD-318|Control diet containing CAPE & cesium-137 gamma radiation|Control diet containing CAPE & sham-irradiated	none	Mammary tumor	radiation	
+OSD-455|Cesium-137 gamma radiation & 1.5 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	none	Blood	radiation	
+OSD-455|Cesium-137 gamma radiation & 10 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	none	Blood	radiation	
+OSD-455|Cesium-137 gamma radiation & 3 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	none	Blood	radiation	
+OSD-455|Cesium-137 gamma radiation & 6 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	none	Blood	radiation	
+OSD-719|Female & mixed radiation field|Female & sham-irradiated	none	Blood	radiation	
+OSD-719|Male & mixed radiation field|Male & sham-irradiated	none	Blood	radiation	
+OSD-79|TGFb1 heterozygote & Cobalt-60 gamma radiation|TGFb1 heterozygote & sham-irradiated	none	Mammary tumor	radiation	
+OSD-79|Wild Type & Cobalt-60 gamma radiation|Wild Type & sham-irradiated	none	Mammary tumor	radiation	
+OSD-792|proton & 1G on Earth|non-irradiated & 1G on Earth	none	Cell culture: hypothalamic cell	radiation	
+OSD-792|proton & uG by 3D clinostat|non-irradiated & uG by 3D clinostat	none	Cell culture: hypothalamic cell	radiation	
+OSD-813|neutron|non-irradiated	none	Placenta	radiation	
+OSD-88|Fe-56 ion radiation & 143 day|sham-irradiated & 143 day	none	Lung tumor (LLC)	radiation	
+OSD-88|Fe-56 ion radiation & 551 day|sham-irradiated & 551 day	none	Lung tumor (LLC)	radiation	
+OSD-974|cesium-137 gamma radiation & 21 milligray|non-irradiated &	none	Testis	radiation	

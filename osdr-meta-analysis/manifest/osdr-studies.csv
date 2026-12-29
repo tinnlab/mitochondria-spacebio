@@ -1,0 +1,170 @@
+accession,organism,mission,assay,release_date,title
+OSD-1,Drosophila melanogaster,STS-121,transcription profiling,1386720000.0,Expression data from drosophila melanogaster
+OSD-3,Drosophila melanogaster,STS-121,transcription profiling,1314835200.0,Drosophila melanogaster gene expression changes after spaceflight.
+OSD-4,Mus musculus,,transcription profiling,1268179200.0,Microarray Analysis of Space-flown Murine Thymus Tissue
+OSD-7,Arabidopsis thaliana,STS-129,transcription profiling,1380844800.0,"The Arabidopsis spaceflight transcriptome: a comparison of whole plants to discrete root, hypocotyl and shoot responses to the orbital environment"
+OSD-21,Mus musculus,STS-108,transcription profiling,1230422400.0,Effects of spaceflight on murine skeletal muscle gene expression
+OSD-25,Mus musculus,STS-135,transcription profiling,1446076800.0,STS-135 Liver Transcriptomics
+OSD-30,Mus musculus,,transcription profiling,1213315200.0,Transcription profiling of mouse osteoblasts under static vs simulated microgravity
+OSD-32,Mus musculus,,transcription profiling,1218067200.0,Effect of microgravity on brain gene expression in mice
+OSD-34,Drosophila melanogaster,,transcription profiling,1372204800.0,Environmental and simulation facility conditions can modulate a behavioral-driven altered gravity response of Drosophila imagoes transcriptome
+OSD-36,Drosophila melanogaster,Soyuz TMA-2  Soyuz TMA-3,transcription profiling,1277942400.0,Transcription profiling of Drosophila after exposure to microgravity in the International Space Station and in a microgravity simulator
+OSD-47,Mus musculus,SpaceX-4,transcription profiling     protein expression profiling     DNA methylation profiling     Molecular Cellular Imaging,1450137600.0,"Rodent Research-1 (RR1) National Lab Validation Flight: Mouse liver transcriptomic, proteomic, epigenomic and histology data"
+OSD-48,Mus musculus,SpaceX-4,transcription profiling     protein expression profiling     Molecular Cellular Imaging     DNA methylation profiling     RNA methylation profiling,1450137600.0,"Rodent Research-1 (RR1) NASA Validation Flight: Mouse liver transcriptomic, proteomic, epigenomic and histology data"
+OSD-52,Homo sapiens,Expedition 25,transcription profiling,1358640000.0,Expression data from SPHINX (SPaceflight of Huvec: an INtegrated eXperiment)
+OSD-70,Drosophila melanogaster,,transcription profiling,1372204800.0,Environmental and facility conditions promote singular gravity responses of transcriptome during Drosophila metamorphosis
+OSD-78,Homo sapiens,,transcription profiling,1226102400.0,Transcription profiling of human MCF10A cells subjected to ionizing radiation and treatment with transforming growth factor beta-1
+OSD-79,Mus musculus,,transcription profiling,1365033600.0,Murine microenvironment metaprofiles associate with human cancer etiology and intrinsic subtypes
+OSD-85,Drosophila melanogaster,,transcription profiling,1474243200.0,Transcriptomic response of Drosophila melanogaster pupae developed in hypergravity
+OSD-87,Mus musculus,STS-135,transcription profiling,1481846400.0,"Spaceflight effects on the mouse retina: Histological, gene expression and epigenetic changes after flight on STS-135"
+OSD-88,Mus musculus,,transcription profiling,1371081600.0,Age and Space Irradiation Modulate Tumor Progression: Implications for Carcinogenesis Risk
+OSD-89,Mus musculus,,transcription profiling,1434931200.0,Proton Irradiation Impacts Age Driven Modulations of Cancer Progression Influenced by Immune System Transcriptome Modifications from Splenic Tissue
+OSD-91,Homo sapiens,,transcription profiling,1454371200.0,A study of gene expression influenced by simulated microgravity in human lymphoblastoid cells
+OSD-93,Mus musculus,,transcription profiling,1393372800.0,Gene expression profiles of irradiated lung tissue in three mouse strains
+OSD-98,Mus musculus,SpaceX-4,protein expression profiling     DNA methylation profiling     transcription profiling,1488240000.0,"Rodent Research-1 (RR1) NASA Validation Flight: Mouse adrenal gland transcriptomic, proteomic, and epigenomic data"
+OSD-99,Mus musculus,SpaceX-4,DNA methylation profiling     transcription profiling,1488240000.0,Rodent Research-1 (RR1) NASA Validation Flight: Mouse extensor digitorum longus muscle transcriptomic and epigenomic data
+OSD-100,Mus musculus,SpaceX-4,DNA methylation profiling     transcription profiling,1488240000.0,Rodent Research-1 (RR1) NASA Validation Flight: Mouse eye transcriptomic and epigenomic data
+OSD-101,Mus musculus,SpaceX-4,RNA methylation profiling     protein expression profiling     transcription profiling     DNA methylation profiling,1488240000.0,"Rodent Research-1 (RR1) NASA Validation Flight: Mouse left gastrocnemius muscle transcriptomic, proteomic, and epigenomic data"
+OSD-102,Mus musculus,SpaceX-4,protein expression profiling     DNA methylation profiling     transcription profiling     RNA methylation profiling,1488240000.0,"Rodent Research-1 (RR1) NASA Validation Flight: Mouse kidney transcriptomic, proteomic, and epigenomic data"
+OSD-103,Mus musculus,SpaceX-4,protein expression profiling     RNA methylation profiling     DNA methylation profiling     transcription profiling,1488240000.0,"Rodent Research-1 (RR1) NASA Validation Flight: Mouse quadriceps muscle transcriptomic, proteomic, and epigenomic data"
+OSD-104,Mus musculus,SpaceX-4,transcription profiling     DNA methylation profiling,1488240000.0,Rodent Research-1 (RR1) NASA Validation Flight: Mouse soleus muscle transcriptomic and epigenomic data
+OSD-105,Mus musculus,SpaceX-4,transcription profiling     protein expression profiling     DNA methylation profiling     RNA methylation profiling,1488240000.0,"Rodent Research-1 (RR1) NASA Validation Flight: Mouse tibialis anterior muscle transcriptomic, proteomic, and epigenomic data"
+OSD-107,Mus musculus,,transcription profiling,1470700800.0,The Role of PTHrP in Osteoblast Response to Microgravity: Implications for Osteoporosis Development.
+OSD-109,Mus musculus,,transcription profiling,1451606400.0,Delayed Cardiomyocyte Response to Total Body Particle Radiation Exposure - Identification of Regulatory Gene Network [iron]
+OSD-111,Mus musculus,Bion_M1,transcription profiling,1484438400.0,Global gene expression analysis highlights microgravity sensitive key genes in soleus and EDL of 30 days space flown mice
+OSD-112,Caenorhabditis elegans,STS-129,transcription profiling,1472601600.0,"Microgravity effect on C. elegans N2/VC (CERISE, 4 days)"
+OSD-114,Homo sapiens,SpaceX-3,transcription profiling,1484870400.0,Gene Expression Profile Changes due to Bleomycin-Induced DNA Damage in Human Fibroblasts in Space
+OSD-117,Mus musculus,,transcription profiling,1451606400.0,Delayed Cardiomyocyte Response to Total Body Particle Radiation Exposure - Identification of Regulatory Gene Network [proton]
+OSD-118,Homo sapiens,SpaceX-3,transcription profiling     transcription profiling,1493337600.0,Transient gene expression profile changes of confluent human fibroblast cells in spaceflight
+OSD-121,Arabidopsis thaliana,STS-131,transcription profiling     Morphometric analysis     Glycomic Profile,1496880000.0,"Biological Research in Canisters-16 (BRIC-16): Transcriptomics, Glycomics, and Morphometric photography."
+OSD-125,Homo sapiens,,transcription profiling,1486425600.0,mRNA expression profile in DLD-1 and MOLT-4 cancer cell lines cultured under Microgravity
+OSD-127,Homo sapiens,,transcription profiling,1470614400.0,Global gene expression profiles of cardiac progenitors differentiated from human pluripotent stem cells in 3D culture under simulated microgravity
+OSD-129,Homo sapiens,,transcription profiling,1334016000.0,Gene expression profiling of PBL in response to ionizing radiation and modeled microgravity
+OSD-135,Mus musculus,Bion_M1,transcription profiling,1495497600.0,Global gene expression analysis highlights microgravity sensitive key genes in longissimus dorsi and tongue of 30 days space-flown mice
+OSD-137,Mus musculus,SpaceX-8,protein expression profiling     DNA methylation profiling     transcription profiling     Molecular Cellular Imaging,1503878400.0,"Rodent Research-3-CASIS: Mouse liver transcriptomic, proteomic, epigenomic and histology data"
+OSD-144,Arabidopsis thaliana,,transcription profiling,1408752000.0,Gravitational signature of synchronized cell cultures in particular cell cycle stages
+OSD-153,Mus musculus,,transcription profiling,1598486400.0,Non-targeted effects of low dose ionizing radiation act via TGF-beta to promote mammary carcinogenesis
+OSD-160,Mus musculus,,transcription profiling,1428796800.0,Gene expression data from 4T1 irradiated tumors treated with TGFbeta blockade
+OSD-161,Mus musculus,SpaceX-8,protein expression profiling     DNA methylation profiling     transcription profiling,1521158400.0,"Rodent Research-3-CASIS: Mouse adrenal gland transcriptomic, proteomic, and epigenomic data"
+OSD-162,Mus musculus,SpaceX-8,protein expression profiling     transcription profiling,1521158400.0,Rodent Research-3-CASIS: Mouse eye transcriptomic and proteomic data
+OSD-163,Mus musculus,SpaceX-8,protein expression profiling     DNA methylation profiling     transcription profiling,1521158400.0,"Rodent Research-3-CASIS: Mouse kidney transcriptomic, proteomic, and epigenomic data"
+OSD-164,Mus musculus,SpaceX-4,transcription profiling,1516320000.0,Effects of spaceflight on the immunoglobulin repertoire of unimmunized C57BL/6 mice
+OSD-172,Homo sapiens,,transcription profiling,0,Dynamic gene expression response to altered gravity in human T cells (parabolic flight)
+OSD-173,Mus musculus,STS-135,transcription profiling,1525392000.0,STS-135: Mouse Liver Transcriptomics using RNA-Seq
+OSD-174,Homo sapiens,,transcription profiling,1459382400.0,Effects of a Closed Space Environment on Gene Expression in Hair Follicles of Astronauts in the International Space Station
+OSD-175,Homo sapiens,,transcription profiling,1230422400.0,IMR90 4hr bystander experiment 0.5Gy alpha particle strip dish format
+OSD-182,Homo sapiens,,transcription profiling,1301875200.0,"Human skin fibroblast mitochondrial depletion, 0.5 Gy alpha-particle"
+OSD-189,Homo sapiens,,transcription profiling,1520467200.0,Gene expression response to simulated gravity and hypergravity in human T cells
+OSD-194,Mus musculus,SpaceX-8,transcription profiling,1528243200.0,Rodent Research-3-CASIS: Mouse retina transcriptomic data
+OSD-201,Mus musculus,,transcription profiling,1537488000.0,Impact of Antiorthostatic Suspension on Mouse response to Tetanus Toxoid and CpG
+OSD-202,Mus musculus,,transcription profiling     transcription profiling     DNA methylation profiling,1543536000.0,Low dose (0.04 Gy) irradiation (LDR) and hindlimb unloading (HLU) microgravity in mice: brain transcriptomic and epigenomic data
+OSD-203,Mus musculus,,transcription profiling     DNA methylation profiling,1537315200.0,Low dose (0.04 Gy) irradiation (LDR) and hindlimb unloading (HLU) microgravity in mice: retina transcriptomic and epigenomic data
+OSD-207,Drosophila melanogaster,SpaceX-11,transcription profiling     protein expression profiling,1543536000.0,Correlated Gene and Protein Expression in heads from Drosophila reared in microgravity
+OSD-211,Mus musculus,,transcription profiling,1561420800.0,"Transcriptomic analysis of spleens from mice subjected to chronic low-dose radiation, hindlimb unloading or a combination of both"
+OSD-223,Arabidopsis thaliana,STS-135,transcription profiling,1561593600.0,The effect of spaceflight on transgenic Arabidopsis plants with compromised signaling
+OSD-227,Mus musculus,,transcription profiling,1228089600.0,Effect of acute muscle unloading on soleus and gastrocnemius muscle gene expression
+OSD-237,Mus musculus,,transcription profiling,1561420800.0,"Transcriptomic analysis of skin from mice subjected to chronic low-dose radiation, hindlimb unloading or a combination of both"
+OSD-238,Mus musculus,SpaceX-12,transcription profiling,1564358400.0,Transcriptomic analysis of dorsal skin from mice flown on the MHU-2 mission
+OSD-239,Mus musculus,SpaceX-12,transcription profiling,1564358400.0,Transcriptomic analysis of femoral skin from mice flown on the MHU-2 mission
+OSD-241,Mus musculus,SpaceX-11,transcription profiling,1565568000.0,Transcriptional analysis of femoral skin from mice flown on the RR-5 mission
+OSD-242,Mus musculus,SpaceX-12,transcription profiling,1564358400.0,Effect of spaceflight on liver from mice flown on the ISS for 33 days: transcriptional analysis
+OSD-243,Mus musculus,SpaceX-13,transcription profiling,1566777600.0,Transcriptional analysis of dorsal skin from mice flown on the RR-6 mission
+OSD-244,Mus musculus,SpaceX-13,transcription profiling,1566777600.0,Transcriptional analysis of thymus from mice flown on the RR-6 Mission
+OSD-245,Mus musculus,SpaceX-13,transcription profiling,1567728000.0,Transcriptional analysis of liver from mice flown on the RR-6 mission
+OSD-246,Mus musculus,SpaceX-13,transcription profiling,1567728000.0,Transcriptional analysis of spleen from mice flown on the RR-6 mission
+OSD-248,Mus musculus,SpaceX-13,transcription profiling,1567123200.0,Transcriptional analysis of lung from mice flown on the RR-6 mission
+OSD-253,Mus musculus,SpaceX-15,transcription profiling,1573171200.0,Transcriptional analysis of kidneys from mice flown on the RR-7 mission
+OSD-254,Mus musculus,SpaceX-15,transcription profiling,1573171200.0,Transcriptional analysis of dorsal skin from mice flown on the RR-7 mission
+OSD-255,Mus musculus,SpaceX-12,transcription profiling,1559260800.0,"Spaceflight influences gene expression, photoreceptor integrity, and oxidative stress-related damage in the murine retina"
+OSD-270,Mus musculus,SpaceX-8,transcription profiling     transcription profiling,1584489600.0,Bulk and spatially resolved transcriptional analysis of hearts from mice flown on the RR-3
+OSD-283,Homo sapiens,,transcription profiling,1539648000.0,Dynamic gene expression response to altered gravity in human myelomonocytic U937 cells [parabolic]
+OSD-288,Mus musculus,SpaceX-9,transcription profiling,1560816000.0,Transcriptome analysis of murine spleen in space
+OSD-289,Mus musculus,SpaceX-9  SpaceX-12,transcription profiling,1578096000.0,Impact of spaceflight on gene expression in the thymus
+OSD-294,Mus musculus,,transcription profiling,1646265600.0,Efficient Identification of Multiple Pathways: RNA-Seq Analysis of Livers from 56Fe Ion Irradiated Mice
+OSD-295,Mus musculus,,transcription profiling,1526342400.0,RNA-Seq transcriptome profiling of soleus from adult and aged mice following disuse muscle atrophy and recovery
+OSD-297,Homo sapiens,,transcription profiling,1539648000.0,Dynamic gene expression response to altered gravity in human myelomonocytic U937 cells [sounding rocket]
+OSD-318,Mus musculus,,transcription profiling,1575158400.0,RNA seq of tumors derived from irradiated versus sham hosts transplanted with Trp53 null mammary tissue and fed either Control diet versus Caffeic Acid Phenethyl Ester (CAPE) diet.
+OSD-322,Mus musculus,,transcription profiling,1598486400.0,"Comparative RNA-Seq transcriptome analyses reveal dynamic time dependent effects of 56Fe, 16O, and 28Si irradiation on the induction of murine hepatocellular carcinoma"
+OSD-323,Homo sapiens,STS-131,transcription profiling,1614038400.0,Evaluating the effect of spaceflight on the host-pathogen interaction between human intestinal epithelial cells and Salmonella Typhimurium
+OSD-326,Mus musculus,SpaceX-10,transcription profiling,1582416000.0,Gene-metabolite network linked to inhibited bioenergetics in association with spaceflight induced loss of quadriceps muscle
+OSD-352,Mus musculus,SpaceX-8,transcription profiling     transcription profiling     transcription profiling     Chromatin Accessibility,1610582400.0,Multi-modal transcriptional and chromatin accessibility analysis of brains from mice flown on the RR-3 mission
+OSD-367,Homo sapiens,,transcription profiling,1314662400.0,Bystander response to 0.5 Gy of alpha-particles in a human 3-dimensional skin model in 16h after exposure to ionizing radiation
+OSD-368,Homo sapiens,,transcription profiling,1314662400.0,"Biological response to low dose of alpha-particles in a human 3-dimensional skin model, in 1 and 16h after exposure to ionizing radiation."
+OSD-369,Homo sapiens,,transcription profiling,1314662400.0,Bystander responses to 0.5Gy of alpha-particles in a human 3-dimensional skin model in 4h after exposure to ionizing radiation
+OSD-370,Homo sapiens,,transcription profiling,1285027200.0,Insulin resistance induced by physical inactivity is associated with multiple transcriptional changes in skeletal muscle in young men
+OSD-374,Mus musculus,,transcription profiling     DNA methylation profiling,1651104000.0,Bi-directional and shared epigenomic signatures following proton irradiation
+OSD-379,Mus musculus,SpaceX-16,transcription profiling,1621987200.0,Transcriptional profiling of livers from mice flown on Rodent Research Reference Mission-1 (RRRM-1)
+OSD-401,Mus musculus,SpaceX-11,transcription profiling,1624579200.0,Alternative splicing regulates the physiological adaptation of the mouse hind limb postural and phasic muscles to microgravity
+OSD-406,Arabidopsis thaliana,VSS Unity,transcription profiling,1617235200.0,Transcriptomic responses of Arabidopsis thaliana lines WS and sku5 to the Blue Origin NS-12 and Virgin Galactic VP-03 suborbital flights
+OSD-419,Mus musculus,SpaceX-4,transcription profiling,1639612800.0,Transcriptional profiling of the right gastrocnemius muscle from mice flown on the RR-1 mission
+OSD-420,Mus musculus,SpaceX-12,transcription profiling,1639094400.0,Transcriptional profiling of spleens from mice flown on the RR-9 mission
+OSD-421,Mus musculus,SpaceX-12,transcription profiling,1639094400.0,Transcriptional profiling of thymus from mice flown on the RR-9 mission
+OSD-425,Caenorhabditis elegans,,transcription profiling,1630368000.0,The effect of microgravity on the epigenetic modification in C. elegans - JAXA EPIGENETICS spaceflight experiment
+OSD-427,Arabidopsis thaliana,SpaceX-10,transcription profiling,1628812800.0,Characterizing Epigenetic Changes in Methylation Mutants (elp2-5 and met1-7) in Response to Spaceflight. [RNA-Seq]
+OSD-431,Homo sapiens,Soyuz TMA-18M,transcription profiling,1640131200.0,Microgravity and space radiation exert either opposite or synergic effects on single molecular pathways
+OSD-455,Mus musculus,,transcription profiling,1574121600.0,Transcriptomic responses in mouse blood during the first week after in vivo gamma irradiation.
+OSD-462,Mus musculus,SpaceX-21,transcription profiling     transcription profiling     transcription profiling     protein expression profiling     phosphoprotein profiling,1646697600.0,"Transcriptional profiling, protein expression profiling, and phosphoprotein profiling of kidneys from mice flown on the RR-10 mission"
+OSD-463,Mus musculus,SpaceX-21,transcription profiling,1647302400.0,Transcriptional profiling of livers from mice flown on the RR-23 mission
+OSD-464,Mus musculus,SpaceX-21,transcription profiling,1647561600.0,Transcriptional profiling of lungs from mice flown on the RR-23 mission
+OSD-467,Mus musculus,,transcription profiling,1634774400.0,Transcriptomic profiling of cortical bone from hindlimb unloaded mice
+OSD-498,Arabidopsis thaliana,,transcription profiling,1541376000.0,The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq gIR vs mock wt]
+OSD-502,Arabidopsis thaliana,,transcription profiling,1542240000.0,The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq myb3r135 vs wt]
+OSD-506,Mus musculus,SpaceX-21,transcription profiling,1659484800.0,Transcriptional profiling of spleens from mice flown on the RR-23 mission
+OSD-511,Mus musculus,SpaceX-16,transcription profiling,1659484800.0,Transcriptional profiling of mammary glands from mice flown on the RRRM-1 mission
+OSD-512,Mus musculus,SpaceX-21,transcription profiling,1659484800.0,Transcriptional profiling of adrenal glands from mice flown on the RR-23 mission
+OSD-513,Mus musculus,SpaceX-21,transcription profiling,1666051200.0,Transcriptional profiling of kidneys from mice flown on the RR-23 mission
+OSD-514,Drosophila melanogaster,SpaceX-14,transcription profiling     protein expression profiling,1662595200.0,Artificial gravity partially protects space-induced neurological deficits in Drosophila melanogaster
+OSD-515,Mus musculus,SpaceX-21,transcription profiling,1666051200.0,Transcriptional profiling of thymus from mice flown on the RR-23 mission
+OSD-516,Homo sapiens,SpaceX-17,transcription profiling,1721260800.0,Modeling cellular responses to serum and vitamin D in microgravity using a human kidney microphysiological system
+OSD-522,Arabidopsis thaliana,SpaceX-13  SpaceX-14,protein expression profiling     transcription profiling,1709510400.0,Integrative Transcriptomics and Proteomics Profiling of Arabidopsis thaliana Elucidates Novel Mechanisms Underlying Spaceflight Adaptation
+OSD-525,Mus musculus,SpaceX-21,transcription profiling,1666051200.0,Transcriptional profiling of cerebellums from mice flown on the RR-23 mission
+OSD-539,Homo sapiens,,transcription profiling,1664496000.0,Transcriptomic response of bioengineered human cartilage to parabolic flight microgravity is sex-dependent
+OSD-540,Homo sapiens,,transcription profiling,1664236800.0,Ten-day human unilateral lower limb suspension and active recovery in young healthy men
+OSD-546,Homo sapiens,Soyuz TMA-16M  Soyuz TMA-15M,transcription profiling,1548892800.0,SCD – Stem Cell Differentiation Toward Osteoblast Onboard the International Space Station
+OSD-548,Mus musculus,,transcription profiling,1547769600.0,Balancing apelin and angiotensin-II signaling to reduce heart injury during weightlessness
+OSD-561,Mus musculus,SpaceX-18,transcription profiling     transcription profiling,1671062400.0,Bulk RNA sequencing and spatially resolved transcriptional profiling of cerebellums from mice flown on the RRRM-2 mission
+OSD-562,Mus musculus,SpaceX-18,transcription profiling     transcription profiling,1671062400.0,Bulk RNA sequencing and spatially resolved transcriptional profiling of hippocampi from mice flown on the RRRM-2 mission
+OSD-563,Mus musculus,SpaceX-21,transcription profiling     transcription profiling,1671062400.0,Bulk RNA sequencing and spatially resolved transcriptional profiling of cerebellums from mice flown on the RR-10 mission
+OSD-564,Mus musculus,SpaceX-21,transcription profiling     transcription profiling,1671062400.0,Bulk RNA sequencing and spatially resolved transcriptional profiling of hippocampi from mice flown on the RR-10 mission
+OSD-566,Mus musculus,,transcription profiling,1715904000.0,Sexual Dimorphism during Integrative Endocrine and Immune Responses to Ionizing Radiation in Mice -- Adrenal data
+OSD-576,Mus musculus,SpaceX-21,transcription profiling,1674172800.0,Transcriptional profiling of tibialis anterior muscle from mice flown on the RR-23 mission
+OSD-577,Homo sapiens,,transcription profiling,1674086400.0,3D Human Umbilical Vein Endothelial Cells (HUVECs) irradiated with GCR simulated irradiation with miRNA based countermeasures
+OSD-580,Mus musculus,SpaceX-18,transcription profiling,1677456000.0,Transcriptional profiling of heart tissue from mice flown on the RRRM-2 mission
+OSD-590,Drosophila melanogaster,,transcription profiling,1709769600.0,First transcriptome profiling of D. melanogaster after development in a deep underground low radiation background laboratory
+OSD-599,Mus musculus,NG-11,transcription profiling,1708560000.0,Transcriptomic Effects on the Mouse Heart Following 30 Days on the International Space Station
+OSD-612,Mus musculus,SpaceX-21,transcription profiling     Chromatin Accessibility     transcription profiling,1690848000.0,Bulk RNA sequencing and single nuclei transcriptomics and epigenomics of brain tissue from mice flown on the RR-10 mission
+OSD-613,Mus musculus,SpaceX-18,transcription profiling     Chromatin Accessibility     transcription profiling,1690848000.0,Bulk RNA sequencing and single nuclei transcriptomics and epigenomics of brain tissue from mice flown on the RRRM-2 mission
+OSD-635,Homo sapiens,SpaceX-17,transcription profiling,1712102400.0,Spaceflight effects on human vascular smooth muscle cell phenotype and function
+OSD-665,Mus musculus,SpaceX-21,transcription profiling,1697587200.0,Transcriptional profiling of right extensor digitorum longus muscle from mice flown on the RR-23 mission
+OSD-666,Mus musculus,SpaceX-21,transcription profiling,1697587200.0,Transcriptional profiling of right quadriceps femoris muscle from mice flown on the RR-23 mission
+OSD-667,Mus musculus,SpaceX-21,transcription profiling,1697587200.0,Transcriptional profiling of colon from mice flown on the RR-10 mission
+OSD-684,Homo sapiens,SpaceX-21,transcription profiling,1709769600.0,Human skeletal muscle tissue chip autonomous payload reveals changes in fiber type and metabolic gene expression due to spaceflight
+OSD-686,Mus musculus,SpaceX-12,transcription profiling,1709596800.0,Impact of spaceflight and artificial gravity on sulfur metabolism in mouse liver: sulfur metabolomic and transcriptomic analysis
+OSD-689,Homo sapiens,,transcription profiling     transcription profiling,1731888000.0,Single-cell analysis identifies conserved features of immune dysfunction in simulated microgravity and spaceflight
+OSD-714,Mus musculus,SpaceX-9  SpaceX-17  SpaceX-20,transcription profiling,1714953600.0,Lunar gravity prevents skeletal muscle atrophy but not myofiber type shift in mice
+OSD-715,Mus musculus,SpaceX-12,protein expression profiling,1710892800.0,Characterization of mouse ocular response to a 35-day spaceflight mission: Evidence of blood-retinal barrier disruption and ocular adaptations - Proteomics data
+OSD-719,Mus musculus,,transcription profiling,1715904000.0,Sexual Dimorphism during Integrative Endocrine and Immune Responses to Ionizing Radiation in Mice -- Blood data
+OSD-720,Mus musculus,,transcription profiling,1721174400.0,Long-lasting sex-specific alteration in left ventricular cardiac transcriptome following gamma and simGCRsim radiation
+OSD-758,Mus musculus,SpaceX-27,transcription profiling,1730851200.0,Artificial Gravity Attenuates the Transcriptomic Response to Spaceflight in the Optic Nerve and Retina -- Retina data
+OSD-759,Mus musculus,SpaceX-27,transcription profiling,1730851200.0,Artificial Gravity Attenuates the Transcriptomic Response to Spaceflight in the Optic Nerve and Retina -- Optic nerve data
+OSD-770,Mus musculus,SpaceX-21,transcription profiling,1731456000.0,Transcriptional profiling of soleus muscle from mice flown on the RR-23 mission
+OSD-771,Mus musculus,SpaceX-18,transcription profiling,1731456000.0,Transcriptional profiling of kidney tissue from mice flown on the Rodent Research Reference Mission-2 (RRRM-2)
+OSD-781,Homo sapiens,NG-16,transcription profiling,1719878400.0,Skeletal muscle-on-a-chip in microgravity as a platform for regeneration modeling and drug screening - myoblast data
+OSD-792,Mus musculus,,transcription profiling,1734912000.0,Transcriptomic analysis of embryonic mouse hypothalamic N38 cells exposed to high-energy protons and/or simulated microgravity.
+OSD-813,Mus musculus,,transcription profiling,1744761600.0,Impact of near continuous low dose rate neutron irradiation on pregnancy outcomes in mice.
+OSD-863,Homo sapiens,SpaceX-19,transcription profiling,1723593600.0,Effects of microgravity on human iPSC-derived neural organoids on the International Space Station - cortical organoids
+OSD-867,Homo sapiens,SpaceX-10,transcription profiling,1742342400.0,Impact of spaceflight on gene expression in cultured human mesenchymal stem/stromal cell
+OSD-871,Homo sapiens,SpaceX-19,transcription profiling,1723593600.0,Effects of microgravity on human iPSC-derived neural organoids on the International Space Station - dopaminergic organoids
+OSD-876,Mus musculus,,transcription profiling,1689465600.0,Zfp697 is an RNA-binding protein that regulates skeletal muscle inflammation and remodeling
+OSD-880,Mus musculus,,transcription profiling,1722297600.0,Zfp697 is an RNA-binding protein that regulates skeletal muscle inflammation and remodeling - Zfp697 skeletal muscle knockout RNA-Seq of unloading-reloading protocol
+OSD-881,Mus musculus,,transcription profiling,1750809600.0,Life long effects of radiation and high fat diet on the mouse right ventricular tissue
+OSD-899,Mus musculus,SpaceX-21,transcription profiling,1764892800.0,Transcriptional profiling of cecum from mice flown on the RR-10 mission
+OSD-900,Mus musculus,SpaceX-21,transcription profiling,1762300800.0,Transcriptional profiling of lungs from mice flown on the RR-10 mission
+OSD-937,Homo sapiens,SpaceX-25,transcription profiling,1755043200.0,Microgravity accelerates skeletal muscle degeneration: Functional and transcriptomic insights from an ISS muscle lab-on-chip model
+OSD-940,Homo sapiens,,transcription profiling,1726012800.0,Effects of simulated microgravity on colorectal cancer organoids growth and drug response
+OSD-941,Homo sapiens,SpaceX-30,transcription profiling,1792972800.0,Spaceflight reshapes Alzheimer's disease–associated molecular programs in human brain organoids
+OSD-949,Mus musculus,,transcription profiling,1702080000.0,"Skeletal muscle-specific inducible AMPKa1/a2 knockout mice develop muscle weakness, glycogen depletion, and fibrosis that persists during disuse atrophy."
+OSD-956,Caenorhabditis elegans,SpaceX-5,transcription profiling     translation profiling,1769385600.0,Gravitational and mechanical forces drive mitochondrial translation - C. elegans datasets
+OSD-973,Mus musculus,,transcription profiling,1243382400.0,Microarray analysis of differentially expressed genes in the kidneys and testes of mice after long-term irradiation with low-dose-rate gamma-rays- kidney data
+OSD-974,Mus musculus,,transcription profiling,1243382400.0,Microarray analysis of differentially expressed genes in the kidneys and testes of mice after long-term irradiation with low-dose-rate gamma-rays - testis data
+OSD-993,Homo sapiens,,transcription profiling,1765238400.0,Space radiation induces distinct senescent phenotypes: Implications for space travel [bulk RNA-Seq]

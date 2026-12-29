@@ -1,0 +1,218 @@
+comparison_id	accession	tissue	mission	strain	sex	age_weeks	dose_mGy	duration_days	collection_timing	days_after_return	days_after_return_label
+OSD-107|Pthrp-/- & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system|Pthrp-/- & 10-8 PTHrP1-36 peptide & 1G on Earth	OSD-107	cell culture: osteoblast		not recorded	not recorded			6.0			
+OSD-107|Pthrp-/- & None & uG by rotary cell culture system|Pthrp-/- & None & 1G on Earth	OSD-107	cell culture: osteoblast		not recorded	not recorded			6.0			
+OSD-107|Wild Type & 10-8 PTHrP1-36 peptide & uG by rotary cell culture system|Wild Type & 10-8 PTHrP1-36 peptide & 1G on Earth	OSD-107	cell culture: osteoblast		not recorded	not recorded			6.0			
+OSD-107|Wild Type & None & uG by rotary cell culture system|Wild Type & None & 1G on Earth	OSD-107	cell culture: osteoblast		not recorded	not recorded			6.0			
+OSD-201|Hindlimb Unloaded & not tetanus toxoid injected & CpG injected|Hindlimb Loaded Control & not tetanus toxoid injected & CpG injected	OSD-201	spleen		C57BL/6	F	10.0					
+OSD-201|Hindlimb Unloaded & not tetanus toxoid injected & not CpG injected|Hindlimb Loaded Control & not tetanus toxoid injected & not CpG injected	OSD-201	spleen		C57BL/6	F	10.0					
+OSD-201|Hindlimb Unloaded & tetanus toxoid injected & CpG injected|Hindlimb Loaded Control & tetanus toxoid injected & CpG injected	OSD-201	spleen		C57BL/6	F	10.0					
+OSD-201|Hindlimb Unloaded & tetanus toxoid injected & not CpG injected|Hindlimb Loaded Control & tetanus toxoid injected & not CpG injected	OSD-201	spleen		C57BL/6	F	10.0					
+OSD-202|cobalt-57 gamma radiation & Hindlimb Unloaded & 1 month|cobalt-57 gamma radiation & Normally Loaded Control & 1 month	OSD-202	brain		C57BL/6	F	26.088	40.0	21.0			
+OSD-202|cobalt-57 gamma radiation & Hindlimb Unloaded & 4 month|cobalt-57 gamma radiation & Normally Loaded Control & 4 month	OSD-202	brain		C57BL/6	F	26.088	40.0	21.0			
+OSD-202|non-irradiated & Hindlimb Unloaded & 4 month|non-irradiated & Normally Loaded Control & 4 month	OSD-202	brain		C57BL/6	F	26.088	0.0				
+OSD-203|1 month & cobalt-57 gamma radiation & Hindlimb Unloaded|1 month & cobalt-57 gamma radiation & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|1 month & non-irradiated & Hindlimb Unloaded|1 month & non-irradiated & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	0.0				
+OSD-203|4 month & cobalt-57 gamma radiation & Hindlimb Unloaded|4 month & cobalt-57 gamma radiation & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|4 month & non-irradiated & Hindlimb Unloaded|4 month & non-irradiated & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	0.0				
+OSD-203|7 day & cobalt-57 gamma radiation & Hindlimb Unloaded|7 day & cobalt-57 gamma radiation & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|7 day & non-irradiated & Hindlimb Unloaded|7 day & non-irradiated & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	0.0				
+OSD-211|Hindlimb Unloaded & cobalt-57 gamma radiation|Normally Loaded Control & cobalt-57 gamma radiation	OSD-211	spleen		C57BL/6	F	26.088	40.0	21.0			
+OSD-211|Hindlimb Unloaded & non-irradiated|Normally Loaded Control & non-irradiated	OSD-211	spleen		C57BL/6	F	26.088					
+OSD-227|gastrocnemius muscle & Hindlimb Suspension|gastrocnemius muscle & control	OSD-227	soleus; gastrocnemius		other	M	26.088		1.0			
+OSD-227|soleus muscle & Hindlimb Suspension|soleus muscle & control	OSD-227	soleus; gastrocnemius		other	M	26.088		1.0			
+OSD-237|Hindlimb Unloaded & cobalt-57 gamma radiation|Normally Loaded Control & cobalt-57 gamma radiation	OSD-237	skin		C57BL/6	F	26.088	40.0	21.0			
+OSD-237|Hindlimb Unloaded & non-irradiated|Normally Loaded Control & non-irradiated	OSD-237	skin		C57BL/6	F	26.088					
+OSD-295|6 month & Hindlimb Unloaded & Not Applicable|6 month & Normally Loaded Control & Not Applicable	OSD-295	soleus		C57BL/6	M	26.088		10.0			
+OSD-30|uG by RWV|1G on Earth	OSD-30	cell culture: osteoblast		not recorded	not recorded						
+OSD-467|Hindlimb Unloaded|Normal Loading Control	OSD-467	bone (cortical)		C57BL/6	F	11.0		7.0			
+OSD-548|tail suspension|sham	OSD-548	heart		C57BL/6	M	10.0		28.0			
+OSD-714|Mouse Habitat Unit 1 (MHU-1) & Space Flight & uG|Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G on Earth	OSD-714	soleus		C57BL/6	M	8.0		39.0			
+OSD-792|non-irradiated & uG by 3D clinostat|non-irradiated & 1G on Earth	OSD-792	cell culture: hypothalamic cell		not recorded	M						
+OSD-792|proton & uG by 3D clinostat|proton & 1G on Earth	OSD-792	cell culture: hypothalamic cell		not recorded	M		1000.0				
+OSD-876|Hindlimb Unloaded|Normally Loaded Control	OSD-876	gastrocnemius		C57BL/6	M			10.0			
+OSD-880|Control & Hindlimb Unloaded|Control & Normally Loaded Control	OSD-880	gastrocnemius		C57BL/6	F	8.0		10.0			
+OSD-880|Zfp697 mKO & Hindlimb Unloaded|Zfp697 mKO & Normally Loaded Control	OSD-880	gastrocnemius		C57BL/6	F	8.0		10.0			
+OSD-949|AMPKalpha mKO & Female & Hindlimb Unloaded|AMPKalpha mKO & Female & Normally Loaded Control	OSD-949	soleus		C57BL/6	not recorded	15.218		14.0			
+OSD-949|AMPKalpha mKO & Male & Hindlimb Unloaded|AMPKalpha mKO & Male & Normally Loaded Control	OSD-949	soleus		C57BL/6	not recorded	15.218		14.0			
+OSD-949|Control & Female & Hindlimb Unloaded|Control & Female & Normally Loaded Control	OSD-949	soleus		C57BL/6	not recorded	15.218		14.0			
+OSD-949|Control & Male & Hindlimb Unloaded|Control & Male & Normally Loaded Control	OSD-949	soleus		C57BL/6	not recorded	15.218		14.0			
+OSD-109|Fe-56 ion radiation & 1 day|sham-irradiated & 1 day	OSD-109	cell culture: cardiac myocyte		C57BL/6	M	36.958	150.0	0.0020833333333333333			
+OSD-117|proton & 1 day|sham-irradiated & 1 day	OSD-117	cell culture: cardiac myocyte		C57BL/6	M	36.958	900.0	0.0036736111111111114			
+OSD-153|Cobalt-60 gamma radiation & Tgfb1 heterozygote & 1 week|sham-irradiated & Tgfb1 heterozygote & 1 week	OSD-153	mammary gland		BALB/c	F	10.0	100.0	0.0003018518518518518			
+OSD-153|Cobalt-60 gamma radiation & Wild Type & 1 week|sham-irradiated & Wild Type & 1 week	OSD-153	mammary gland		BALB/c	F	10.0	100.0	0.0003018518518518518			
+OSD-160|1D11 Injection & Cobalt-60 gamma radiation|1D11 Injection & sham-irradiated	OSD-160	mammary tumor		BALB/c	F	6.0	30000.0	5.0			
+OSD-160|Isotype Control Injection & Cobalt-60 gamma radiation|Isotype Control Injection & sham-irradiated	OSD-160	mammary tumor		BALB/c	F	6.0	30000.0	5.0			
+OSD-202|cobalt-57 gamma radiation & Hindlimb Unloaded & 4 month|non-irradiated & Hindlimb Unloaded & 4 month	OSD-202	brain		C57BL/6	F	26.088	40.0	21.0			
+OSD-202|cobalt-57 gamma radiation & Normally Loaded Control & 4 month|non-irradiated & Normally Loaded Control & 4 month	OSD-202	brain		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|1 month & cobalt-57 gamma radiation & Hindlimb Unloaded|1 month & non-irradiated & Hindlimb Unloaded	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|1 month & cobalt-57 gamma radiation & Normally Loaded Control|1 month & non-irradiated & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|4 month & cobalt-57 gamma radiation & Hindlimb Unloaded|4 month & non-irradiated & Hindlimb Unloaded	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|4 month & cobalt-57 gamma radiation & Normally Loaded Control|4 month & non-irradiated & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|7 day & cobalt-57 gamma radiation & Hindlimb Unloaded|7 day & non-irradiated & Hindlimb Unloaded	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-203|7 day & cobalt-57 gamma radiation & Normally Loaded Control|7 day & non-irradiated & Normally Loaded Control	OSD-203	retina		C57BL/6	F	26.088	40.0	21.0			
+OSD-211|Hindlimb Unloaded & cobalt-57 gamma radiation|Hindlimb Unloaded & non-irradiated	OSD-211	spleen		C57BL/6	F	26.088	40.0	21.0			
+OSD-211|Normally Loaded Control & cobalt-57 gamma radiation|Normally Loaded Control & non-irradiated	OSD-211	spleen		C57BL/6	F	26.088	40.0	21.0			
+OSD-237|Hindlimb Unloaded & cobalt-57 gamma radiation|Hindlimb Unloaded & non-irradiated	OSD-237	skin		C57BL/6	F	26.088	40.0	21.0			
+OSD-237|Normally Loaded Control & cobalt-57 gamma radiation|Normally Loaded Control & non-irradiated	OSD-237	skin		C57BL/6	F	26.088	40.0	21.0			
+OSD-294|Fe-56 ion radiation & 1 month|non-irradiated & 1 month	OSD-294	liver		C57BL/6	M		200.0				
+OSD-294|Fe-56 ion radiation & 2 month|non-irradiated & 2 month	OSD-294	liver		C57BL/6	M		200.0				
+OSD-294|Fe-56 ion radiation & 4 month|non-irradiated & 4 month	OSD-294	liver		C57BL/6	M		200.0				
+OSD-318|Control diet containing 1% sucrose & cesium-137 gamma radiation|Control diet containing 1% sucrose & sham-irradiated	OSD-318	mammary tumor		not recorded	not recorded	11.0	1000.0				
+OSD-318|Control diet containing CAPE & cesium-137 gamma radiation|Control diet containing CAPE & sham-irradiated	OSD-318	mammary tumor		not recorded	not recorded	11.0	1000.0				
+OSD-322|Fe-56 ion radiation & 1 month|non-irradiated & 1 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Fe-56 ion radiation & 12 month|non-irradiated & 12 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Fe-56 ion radiation & 2 month|non-irradiated & 2 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Fe-56 ion radiation & 4 month|non-irradiated & 4 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Fe-56 ion radiation & 9 month|non-irradiated & 9 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|O-16 ion radiation & 1 month|non-irradiated & 1 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|O-16 ion radiation & 12 month|non-irradiated & 12 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|O-16 ion radiation & 9 month|non-irradiated & 9 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Si-28 ion radiation & 1 month|non-irradiated & 1 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Si-28 ion radiation & 12 month|non-irradiated & 12 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Si-28 ion radiation & 2 month|non-irradiated & 2 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Si-28 ion radiation & 4 month|non-irradiated & 4 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|Si-28 ion radiation & 9 month|non-irradiated & 9 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-374|proton|sham-irradiated	OSD-374	brain (hippocampus)		C57BL/6	M	26.088	1000.0				
+OSD-455|Cesium-137 gamma radiation & 1.5 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	OSD-455	blood		C57BL/6	M	9.0	1500.0				
+OSD-455|Cesium-137 gamma radiation & 10 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	OSD-455	blood		C57BL/6	M	9.0	10000.0				
+OSD-455|Cesium-137 gamma radiation & 3 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	OSD-455	blood		C57BL/6	M	9.0	3000.0				
+OSD-455|Cesium-137 gamma radiation & 6 gray & 7 day|Cesium-137 gamma radiation & 0 gray & 7 day	OSD-455	blood		C57BL/6	M	9.0	6000.0				
+OSD-566|Female & mixed radiation field|Female & sham-irradiated	OSD-566	adrenal gland		C57BL/6	not recorded	26.0	500.0	0.027361111111111114			
+OSD-566|Male & mixed radiation field|Male & sham-irradiated	OSD-566	adrenal gland		C57BL/6	not recorded	26.0	500.0	0.026076388888888892			
+OSD-719|Female & mixed radiation field|Female & sham-irradiated	OSD-719	blood		C57BL/6	not recorded	26.0	500.0	0.027361111111111114			
+OSD-719|Male & mixed radiation field|Male & sham-irradiated	OSD-719	blood		C57BL/6	not recorded	26.0	500.0	0.026076388888888892			
+OSD-720|Female & cesium-137 gamma radiation & 440 day|Female & sham-irradiated & 440 day	OSD-720	heart		C57BL/6	not recorded	13.044	1000.0	0.0006944444444444445			
+OSD-720|Female & cesium-137 gamma radiation & 550 day|Female & sham-irradiated & 550 day	OSD-720	heart		C57BL/6	not recorded	13.044	1000.0	0.0006944444444444445			
+OSD-720|Female & mixed radiation & 440 day|Female & sham-irradiated & 440 day	OSD-720	heart		C57BL/6	not recorded	13.044	500.0	0.034722222222222224			
+OSD-720|Female & mixed radiation & 550 day|Female & sham-irradiated & 550 day	OSD-720	heart		C57BL/6	not recorded	13.044	500.0	0.034722222222222224			
+OSD-720|Male & cesium-137 gamma radiation & 440 day|Male & sham-irradiated & 440 day	OSD-720	heart		C57BL/6	not recorded	13.044	1000.0	0.0006944444444444445			
+OSD-720|Male & cesium-137 gamma radiation & 660 day|Male & sham-irradiated & 660 day	OSD-720	heart		C57BL/6	not recorded	13.044	1000.0	0.0006944444444444445			
+OSD-720|Male & mixed radiation & 440 day|Male & sham-irradiated & 440 day	OSD-720	heart		C57BL/6	not recorded	13.044	500.0	0.034722222222222224			
+OSD-720|Male & mixed radiation & 660 day|Male & sham-irradiated & 660 day	OSD-720	heart		C57BL/6	not recorded	13.044	500.0	0.034722222222222224			
+OSD-79|TGFb1 heterozygote & Cobalt-60 gamma radiation|TGFb1 heterozygote & sham-irradiated	OSD-79	mammary tumor		BALB/c	not recorded		100.0	0.0002986111111111111			
+OSD-79|Wild Type & Cobalt-60 gamma radiation|Wild Type & sham-irradiated	OSD-79	mammary tumor		BALB/c	not recorded		100.0	0.0002986111111111111			
+OSD-792|proton & 1G on Earth|non-irradiated & 1G on Earth	OSD-792	cell culture: hypothalamic cell		not recorded	M		1000.0				
+OSD-792|proton & uG by 3D clinostat|non-irradiated & uG by 3D clinostat	OSD-792	cell culture: hypothalamic cell		not recorded	M		1000.0				
+OSD-813|neutron|non-irradiated	OSD-813	placenta		C57BL/6	not recorded		18.0	18.0			
+OSD-88|Fe-56 ion radiation & 143 day|sham-irradiated & 143 day	OSD-88	lung tumor (LLC)		not recorded	M	20.428571428571427	1000.0	5.0			
+OSD-88|Fe-56 ion radiation & 551 day|sham-irradiated & 551 day	OSD-88	lung tumor (LLC)		not recorded	M	78.71428571428571	1000.0	5.0			
+OSD-881|Female & cesium-137 gamma radiation & Normal Diet & 530 day|Female & sham-irradiated & Normal Diet & 530 day	OSD-881	heart		C57BL/6	not recorded	13.044	1000.0	0.0006944444444444445			
+OSD-881|Female & mixed radiation & Normal Diet & 530 day|Female & sham-irradiated & Normal Diet & 530 day	OSD-881	heart		C57BL/6	not recorded	13.044	500.0	0.034722222222222224			
+OSD-881|Male & mixed radiation & Normal Diet & 750 day|Male & sham-irradiated & Normal Diet & 750 day	OSD-881	heart		C57BL/6	not recorded	13.044	500.0	0.034722222222222224			
+OSD-89|proton & 68 day|sham-irradiated & 68 day	OSD-89	spleen		C57BL/6	M	9.714285714285714	1500.0	3.0			
+OSD-89|proton & 736 day|sham-irradiated & 736 day	OSD-89	spleen		C57BL/6	M	105.14285714285714	1500.0	3.0			
+OSD-93|A/JSlc & C-12 ion radiation|A/JSlc & non-irradiated	OSD-93	lung		not recorded	not recorded		10000.0				
+OSD-93|A/JSlc & cesium-137 gamma radiation|A/JSlc & non-irradiated	OSD-93	lung		not recorded	not recorded		10000.0				
+OSD-93|C3H/HeNrs & C-12 ion radiation|C3H/HeNrs & non-irradiated	OSD-93	lung		C3H/HeJ	not recorded		10000.0				
+OSD-93|C3H/HeNrs & cesium-137 gamma radiation|C3H/HeNrs & non-irradiated	OSD-93	lung		C3H/HeJ	not recorded		10000.0				
+OSD-93|C57BL/6JSlc & C-12 ion radiation|C57BL/6JSlc & non-irradiated	OSD-93	lung		C57BL/6	not recorded		10000.0				
+OSD-93|C57BL/6JSlc & cesium-137 gamma radiation|C57BL/6JSlc & non-irradiated	OSD-93	lung		C57BL/6	not recorded		10000.0				
+OSD-973|cesium-137 gamma radiation & 21 milligray|non-irradiated &	OSD-973	kidney		C57BL/6	M		21.0	485.0			
+OSD-974|cesium-137 gamma radiation & 21 milligray|non-irradiated &	OSD-974	testis		C57BL/6	M		21.0	485.0			
+OSD-100|Space Flight|Ground Control	OSD-100	eye	SpaceX-4	C57BL/6	F	16.0		37.0	in-flight		
+OSD-101|Space Flight|Ground Control	OSD-101	gastrocnemius	SpaceX-4	C57BL/6	F	16.0		37.0	in-flight		
+OSD-102|Space Flight|Ground Control	OSD-102	kidney	SpaceX-4	C57BL/6	F	16.0	7.752	37.0	in-flight		
+OSD-103|Space Flight|Ground Control	OSD-103	quadriceps	SpaceX-4	C57BL/6	F	16.0		37.0	in-flight		
+OSD-104|Space Flight|Ground Control	OSD-104	soleus	SpaceX-4	C57BL/6	F	16.0	7.752	37.0	in-flight		
+OSD-105|Space Flight|Ground Control	OSD-105	tibialis anterior	SpaceX-4	C57BL/6	F	16.0	7.752	38.0	in-flight		
+OSD-111|Space Flight & Extensor digitorum longus|Ground Control & Extensor digitorum longus	OSD-111	EDL	Bion_M1	C57BL/6	M	19.5	30.07	29.85	return	1.0	≤1
+OSD-111|Space Flight & Soleus|Ground Control & Soleus	OSD-111	soleus	Bion_M1	C57BL/6	M	19.5	30.07	29.85	return	1.0	≤1
+OSD-135|Space Flight & longissimus dorsi muscle|Ground Control & longissimus dorsi muscle	OSD-135	other skeletal muscle	Bion_M1	C57BL/6	M	19.5	30.07	29.85	return	1.0	≤1
+OSD-135|Space Flight & tongue muscle|Ground Control & tongue muscle	OSD-135	other skeletal muscle	Bion_M1	C57BL/6	M	19.5	30.07	29.85	return	1.0	≤1
+OSD-137|Space Flight|Ground Control	OSD-137	liver	SpaceX-8	BALB/c	F	12.0	9.213666666666667	40.0	in-flight		
+OSD-161|Space Flight|Ground Control	OSD-161	adrenal gland	SpaceX-8	BALB/c	F	12.0	9.33575	40.5	in-flight		
+OSD-162|Space Flight|Ground Control	OSD-162	eye	SpaceX-8	BALB/c	F	12.0	9.213666666666667	40.0	in-flight		
+OSD-163|Space Flight|Ground Control	OSD-163	kidney	SpaceX-8	BALB/c	F	12.0	9.213666666666667	40.0	in-flight		
+OSD-164|Space Flight & Spleen|Ground Control & Spleen	OSD-164	spleen	SpaceX-4	C57BL/6	F	34.784		21.0	in-flight		
+OSD-164|Space Flight & Liver|Ground Control & Liver	OSD-164	liver	SpaceX-4	C57BL/6	F	34.784		21.0	in-flight		
+OSD-173|Space Flight|Ground Control	OSD-173	liver	STS-135	C57BL/6	F	9.0	4.66	12.76	return	0.15	<1
+OSD-194|Space Flight|Ground Control	OSD-194	retina	SpaceX-8	BALB/c	F	12.0	9.586500000000001	41.5	in-flight		
+OSD-21|Not Applicable & 11 days 19hr & Gastrocnemius & Space Flight|Not Applicable & 11 days 19hr & Gastrocnemius & Ground Control	OSD-21	gastrocnemius	STS-108	C57BL/6	F	9.285714285714285	2.19	11.83	return	0.15	<1
+OSD-238|Space Flight & uG & JAXA Chow|Ground Control & 1G on Earth & JAXA Chow	OSD-238	skin	SpaceX-12	C57BL/6	M	9.0			return	1.5	≤1.5
+OSD-239|Space Flight & uG & JAXA Chow|Ground Control & 1G on Earth & JAXA Chow	OSD-239	skin	SpaceX-12	C57BL/6	M	9.0			return	1.5	≤1.5
+OSD-241|Space Flight|Ground Control	OSD-241	skin	SpaceX-11	BALB/c	F	30.0			return	30.0	30
+OSD-242|Space Flight|Ground Control	OSD-242	liver	SpaceX-12	C57BL/6	M	10.0			return	1.58	1.6
+OSD-243|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	OSD-243	skin	SpaceX-13	C57BL/6	F	36.0		30.0	return	4.0	4
+OSD-243|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	OSD-243	skin	SpaceX-13	C57BL/6	F	36.0		60.0	in-flight		
+OSD-244|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	OSD-244	thymus	SpaceX-13	C57BL/6	F	36.0		30.0	return	4.0	4
+OSD-244|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	OSD-244	thymus	SpaceX-13	C57BL/6	F	36.0		60.0	in-flight		
+OSD-245|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	OSD-245	liver	SpaceX-13	C57BL/6	F	36.0		30.0	return	4.0	4
+OSD-245|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	OSD-245	liver	SpaceX-13	C57BL/6	F	36.0		60.0	in-flight		
+OSD-246|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	OSD-246	spleen	SpaceX-13	C57BL/6	F	36.0	8.49	30.0	return	4.0	4
+OSD-246|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	OSD-246	spleen	SpaceX-13	C57BL/6	F	36.0	15.424	60.0	in-flight		
+OSD-248|Space Flight & ~30 day & On Earth & Upon euthanasia|Ground Control & ~30 day & On Earth & Upon euthanasia	OSD-248	lung	SpaceX-13	C57BL/6	F	36.0		30.0	return	4.0	4
+OSD-248|Space Flight & ~60 day & On ISS & Carcass|Ground Control & ~60 day & On Earth & Carcass	OSD-248	lung	SpaceX-13	C57BL/6	F	36.0		60.0	in-flight		
+OSD-25|Space Flight|Ground Control	OSD-25	liver	STS-135	C57BL/6	F	9.0	4.66	12.76	return	0.15	<1
+OSD-253|C3H/HeJ & Space Flight & ~25 day & White light|C3H/HeJ & Ground Control Rerun & ~25 day & White light	OSD-253	kidney	SpaceX-15	C3H/HeJ	F	11.0		25.0	in-flight		
+OSD-253|C3H/HeJ & Space Flight & ~75 day & White light|C3H/HeJ & Ground Control Rerun & ~75 day & White light	OSD-253	kidney	SpaceX-15	C3H/HeJ	F	11.0		75.0	in-flight		
+OSD-253|C57BL/6J & Space Flight & ~25 day & White light|C57BL/6J & Ground Control Rerun & ~25 day & White light	OSD-253	kidney	SpaceX-15	C57BL/6	F	11.0		25.0	in-flight		
+OSD-253|C57BL/6J & Space Flight & ~75 day & White light|C57BL/6J & Ground Control Rerun & ~75 day & White light	OSD-253	kidney	SpaceX-15	C57BL/6	F	11.0		75.0	in-flight		
+OSD-254|C3H/HeJ & Space Flight & ~25 day|C3H/HeJ & Ground Control & ~25 day	OSD-254	skin	SpaceX-15	C3H/HeJ	F	11.0		25.0	in-flight		
+OSD-254|C3H/HeJ & Space Flight & ~75 day|C3H/HeJ & Ground Control & ~75 day	OSD-254	skin	SpaceX-15	C3H/HeJ	F	11.0		75.0	in-flight		
+OSD-254|C57BL/6J & Space Flight & ~25 day|C57BL/6J & Ground Control & ~25 day	OSD-254	skin	SpaceX-15	C57BL/6	F	11.0		25.0	in-flight		
+OSD-254|C57BL/6J & Space Flight & ~75 day|C57BL/6J & Ground Control & ~75 day	OSD-254	skin	SpaceX-15	C57BL/6	F	11.0		75.0	in-flight		
+OSD-255|Space Flight|Ground Control	OSD-255	retina	SpaceX-12	C57BL/6	M	10.0	8.295	35.0	return	1.58	1.6
+OSD-270|Space Flight|Ground Control	OSD-270	heart	SpaceX-8	BALB/c	F	12.0	9.336	40.5	in-flight		
+OSD-288|Space Flight & uG|Ground Control & 1G on Earth	OSD-288	spleen	SpaceX-9	C57BL/6	M	8.0	8.97	39.0	return	2.0	2
+OSD-289|MHU-1 & Space Flight & uG|MHU-1 & Ground Control & 1G on Earth	OSD-289	thymus	SpaceX-9 SpaceX-12	C57BL/6	M	8.0	8.97	39.0	return	2.0	2
+OSD-326|Space Flight|Ground Control	OSD-326	quadriceps	SpaceX-10	C57BL/6	M	9.0	5.445	26.0	in-flight		
+OSD-352|Space Flight|Ground Control	OSD-352	brain	SpaceX-8	BALB/c	F	12.0	8.97	40.0	in-flight		
+OSD-379|Space Flight & 22 to 23 day & On ISS & Carcass & 10 to 12 week|Ground Control & 24 day & On Earth & Carcass & 10 to 12 week	OSD-379	liver	SpaceX-16	BALB/c	F	11.0		22.5	in-flight		
+OSD-379|Space Flight & 22 to 23 day & On ISS & Carcass & 32 week|Ground Control & 24 day & On Earth & Carcass & 32 week	OSD-379	liver	SpaceX-16	BALB/c	F	32.0		22.5	in-flight		
+OSD-379|Space Flight & ~40 day & On Earth & Upon euthanasia & 10 to 12 week|Ground Control & ~40 day & On Earth & Upon euthanasia & 10 to 12 week	OSD-379	liver	SpaceX-16	BALB/c	F	11.0		40.0	return	2.0	2
+OSD-379|Space Flight & ~40 day & On Earth & Upon euthanasia & 32 week|Ground Control & ~40 day & On Earth & Upon euthanasia & 32 week	OSD-379	liver	SpaceX-16	BALB/c	F	32.0		40.0	return	2.0	2
+OSD-4|Space Flight|Ground Control	OSD-4	thymus	not recorded	C57BL/6	F	8.0	3.15	12.76	return	0.17	<1
+OSD-401|Space Flight & Gastrocnemius|Ground Control & Gastrocnemius	OSD-401	gastrocnemius	SpaceX-11	BALB/c	F	30.0		63.0	in-flight		
+OSD-401|Space Flight & Quadriceps femoris|Ground Control & Quadriceps femoris	OSD-401	quadriceps	SpaceX-11	BALB/c	F	30.0		63.0	in-flight		
+OSD-419|Space Flight|Ground Control	OSD-419	gastrocnemius	SpaceX-4	C57BL/6	F	16.0		37.0	in-flight		
+OSD-420|Space Flight|Ground Control	OSD-420	spleen	SpaceX-12	C57BL/6	M	10.0		33.0	return	1.58	1.6
+OSD-421|Space Flight|Ground Control	OSD-421	thymus	SpaceX-12	C57BL/6	M	10.0		33.0	return	1.58	1.6
+OSD-462|Space Flight|Ground Control	OSD-462	kidney	SpaceX-21	B6129SF2	F	14.5	10.203	28.5	in-flight		
+OSD-463|Space Flight|Ground Control	OSD-463	liver	SpaceX-21	C57BL/6	M	16.5	14.2	38.0	return	1.0	1
+OSD-464|Space Flight|Ground Control	OSD-464	lung	SpaceX-21	C57BL/6	M	16.5	14.2	38.0	return	1.0	1
+OSD-47|Space Flight|Ground Control	OSD-47	liver	SpaceX-4	C57BL/6	F	34.784	4.68	21.5	in-flight		
+OSD-48|Space Flight & Carcass|Ground Control & Carcass	OSD-48	liver	SpaceX-4	C57BL/6	F	16.0	7.752	37.0	in-flight		
+OSD-48|Space Flight & Upon euthanasia|Ground Control & Upon euthanasia	OSD-48	liver	SpaceX-4	C57BL/6	F	16.0	7.752	37.0	in-flight		
+OSD-506|Space Flight|Ground Control	OSD-506	spleen	SpaceX-21	C57BL/6	M	16.5	14.2	38.0	return	1.0	1
+OSD-511|10 to 12 week & Space Flight|10 to 12 week & Ground Control	OSD-511	mammary gland	SpaceX-16	BALB/c	F	11.0	11.282	39.0	return	2.0	2
+OSD-511|32 week & Space Flight|32 week & Ground Control	OSD-511	mammary gland	SpaceX-16	BALB/c	F	32.0	11.282	39.0	return	2.0	2
+OSD-512|Space Flight|Ground Control	OSD-512	adrenal gland	SpaceX-21	C57BL/6	M	16.5	14.2	38.0	return	1.0	1
+OSD-513|Space Flight|Ground Control	OSD-513	kidney	SpaceX-21	C57BL/6	M	16.5	13.135	38.0	return	1.0	1
+OSD-515|Space Flight|Ground Control	OSD-515	thymus	SpaceX-21	C57BL/6	M	16.5	13.135	38.0	return	1.0	1
+OSD-525|Space Flight|Ground Control	OSD-525	brain (cerebellum)	SpaceX-21	C57BL/6	M	16.5	13.135	38.0	return	1.0	1
+OSD-561|12 week & Space Flight & On Earth & LAR|12 week & Ground Control & On Earth & LAR	OSD-561	brain (cerebellum)	SpaceX-18	C57BL/6	F	12.0	10.428	33.0	return	24.0	24
+OSD-561|29 week & Space Flight & On Earth & LAR|29 week & Ground Control & On Earth & LAR	OSD-561	brain (cerebellum)	SpaceX-18	C57BL/6	F	29.0	15.371666666666668	48.0	return	24.0	24
+OSD-562|12 week & Space Flight & On Earth & LAR|12 week & Ground Control & On Earth & LAR	OSD-562	brain (hippocampus)	SpaceX-18	C57BL/6	F	12.0	13.881	43.5	return	24.0	24
+OSD-562|29 week & Space Flight & On Earth & LAR|29 week & Ground Control & On Earth & LAR	OSD-562	brain (hippocampus)	SpaceX-18	C57BL/6	F	29.0	14.23	44.5	return	24.0	24
+OSD-563|Space Flight|Ground Control	OSD-563	brain (cerebellum)	SpaceX-21	B6129SF2	F	14.5	9.666	28.0	in-flight		
+OSD-564|Space Flight|Ground Control	OSD-564	brain (hippocampus)	SpaceX-21	B6129SF2	F	14.5	9.666	28.0	in-flight		
+OSD-576|Space Flight|Ground Control	OSD-576	tibialis anterior	SpaceX-21	C57BL/6	M	16.5	13.135	38.0	return	1.0	1
+OSD-580|Space Flight & 12 week & On ISS & ISS-T & Heart|Ground Control & 12 week & On Earth & ISS-T & Heart	OSD-580	heart	SpaceX-18	C57BL/6	F	12.0	17.1735	53.5	in-flight		
+OSD-580|Space Flight & 29 week & On ISS & ISS-T & Heart|Ground Control & 29 week & On Earth & ISS-T & Heart	OSD-580	heart	SpaceX-18	C57BL/6	F	29.0	17.8435	55.5	in-flight		
+OSD-580|Space Flight & 12 week & On Earth & LAR & heart right ventricle|Ground Control & 12 week & On Earth & LAR & heart right ventricle	OSD-580	heart	SpaceX-18	C57BL/6	F	12.0	10.428	33.0	return	24.0	24
+OSD-580|Space Flight & 29 week & On Earth & LAR & heart right ventricle|Ground Control & 29 week & On Earth & LAR & heart right ventricle	OSD-580	heart	SpaceX-18	C57BL/6	F	29.0	10.428	33.0	return	24.0	24
+OSD-599|Space Flight|Ground Control	OSD-599	heart	NG-11	C57BL/6	F	10.0		30.0	in-flight		
+OSD-612|Space Flight|Ground Control	OSD-612	brain (cerebral hemisphere)	SpaceX-21	B6129SF2	F	14.5		28.0	in-flight		
+OSD-613|Space Flight & 12 week|Ground Control & 12 week	OSD-613	brain (cerebral hemisphere)	SpaceX-18	C57BL/6	F	12.0		53.0	in-flight		
+OSD-613|Space Flight & 29 week|Ground Control & 29 week	OSD-613	brain (cerebral hemisphere)	SpaceX-18	C57BL/6	F	29.0		53.0	in-flight		
+OSD-665|Space Flight|Ground Control	OSD-665	EDL	SpaceX-21	C57BL/6	M	16.5		38.0	return	1.0	1
+OSD-666|Space Flight|Ground Control	OSD-666	quadriceps	SpaceX-21	C57BL/6	M	16.5		38.0	return	1.0	1
+OSD-667|Wild Type & Space Flight|Wild Type & Ground Control	OSD-667	colon	SpaceX-21	B6129SF2	F	14.5		28.5	in-flight		
+OSD-686|Space Flight & uG|Ground Control & 1G on Earth	OSD-686	liver	SpaceX-12	C57BL/6	M	9.0		30.0	return	1.5	≤1.5
+OSD-758|Space Flight & uG|Ground Control & 1G on Earth	OSD-758	retina	SpaceX-27	C57BL/6	M	11.5		30.0	return	0.25	≤0.25
+OSD-759|Space Flight & uG|Ground Control & 1G on Earth	OSD-759	optic nerve	SpaceX-27	C57BL/6	M	11.5		30.0	return	0.25	≤0.25
+OSD-770|Space Flight|Ground Control	OSD-770	soleus	SpaceX-21	C57BL/6	M	16.5		38.0	return	1.0	1
+OSD-771|Space Flight & 12 week & On Earth & LAR|Ground Control & 12 week & On Earth & LAR	OSD-771	kidney	SpaceX-18	C57BL/6	F	12.0		32.0	return	24.0	24
+OSD-771|Space Flight & 29 week & On Earth & LAR|Ground Control & 29 week & On Earth & LAR	OSD-771	kidney	SpaceX-18	C57BL/6	F	29.0		32.0	return	24.0	24
+OSD-87|Space Flight|Ground Control	OSD-87	retina	STS-135	C57BL/6	F	9.0	4.66	12.76	return	1.0	1
+OSD-899|Wild Type & Space Flight|Wild Type & Ground Control	OSD-899	cecum	SpaceX-21	B6129SF2	F	14.5		28.5	in-flight		
+OSD-899|p21-null & Space Flight|p21-null & Ground Control	OSD-899	cecum	SpaceX-21	B6129SF2	F	14.5		28.5	in-flight		
+OSD-900|Space Flight & Wild Type|Ground Control & Wild Type	OSD-900	lung	SpaceX-21	B6129SF2	F	14.5		28.0	in-flight		
+OSD-900|Space Flight & p21-null|Ground Control & p21-null	OSD-900	lung	SpaceX-21	B6129SF2	F	14.5		28.0	in-flight		
+OSD-98|Space Flight|Ground Control	OSD-98	adrenal gland	SpaceX-4	C57BL/6	F	16.0	7.752	37.0	in-flight		
+OSD-99|Space Flight|Ground Control	OSD-99	EDL	SpaceX-4	C57BL/6	F	16.0	7.752	37.0	in-flight		
+OSD-32|Hindlimb Unloaded|Normally Loaded Control	OSD-32	brain		C57BL/6	M	23.913999999999998					
+OSD-322|O-16 ion radiation & 2 month|non-irradiated & 2 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-322|O-16 ion radiation & 4 month|non-irradiated & 4 month	OSD-322	liver		C3H/HeJ	M	9.0	200.0				
+OSD-715|Space Flight|Ground Control	OSD-715	retina	SpaceX-12	C57BL/6	M	10.0		35.0	return	1.58	1.6
+OSD-202|cobalt-57 gamma radiation & Normally Loaded Control & 1 month|non-irradiated & Normally Loaded Control & 1 month	OSD-202	brain		C57BL/6	F	26.088	40.0	21.0			

@@ -1,0 +1,352 @@
+analysis	group	label	collection	gene_set
+modules	OXPHOS	Custom:OXPHOS	custom	Custom:OXPHOS
+modules	OXPHOS	Custom:OXPHOS_ Complex I	custom	Custom:OXPHOS_ Complex I
+modules	OXPHOS	Custom:OXPHOS_ Complex I-V	custom	Custom:OXPHOS_ Complex I-V
+modules	OXPHOS	Custom:OXPHOS_ Complex II	custom	Custom:OXPHOS_ Complex II
+modules	OXPHOS	Custom:OXPHOS_ Complex III	custom	Custom:OXPHOS_ Complex III
+modules	OXPHOS	Custom:OXPHOS_ Complex IV	custom	Custom:OXPHOS_ Complex IV
+modules	OXPHOS	Custom:OXPHOS_ Complex V	custom	Custom:OXPHOS_ Complex V
+modules	OXPHOS	Custom:OXPHOS_ MT-Biogenesis	custom	Custom:OXPHOS_ MT-Biogenesis
+modules	OXPHOS	Custom:OXPHOS_ MT-Biogenesis_ mtDNA replication	custom	Custom:OXPHOS_ MT-Biogenesis_ mtDNA replication
+modules	OXPHOS	Custom:OXPHOS_ MT-Biogenesis_ mtDNA transcription	custom	Custom:OXPHOS_ MT-Biogenesis_ mtDNA transcription
+modules	OXPHOS	Custom:OXPHOS_ MT-Biogenesis_ nDNA transcription	custom	Custom:OXPHOS_ MT-Biogenesis_ nDNA transcription
+modules	OXPHOS	Custom:OXPHOS_ MT-Ribosome	custom	Custom:OXPHOS_ MT-Ribosome
+modules	OXPHOS	Custom:OXPHOS_ MT-Ribosome Subunits	custom	Custom:OXPHOS_ MT-Ribosome Subunits
+modules	OXPHOS	Custom:OXPHOS_ MT-Ribosome Subunits_ Large	custom	Custom:OXPHOS_ MT-Ribosome Subunits_ Large
+modules	OXPHOS	Custom:OXPHOS_ MT-Ribosome Subunits_ Small	custom	Custom:OXPHOS_ MT-Ribosome Subunits_ Small
+modules	OXPHOS	Custom:OXPHOS_ MT-Ribosome_ Biogenesis/Assembly	custom	Custom:OXPHOS_ MT-Ribosome_ Biogenesis/Assembly
+modules	OXPHOS	Custom:OXPHOS_ mtDNA Complexes	custom	Custom:OXPHOS_ mtDNA Complexes
+modules	OXPHOS	Custom:OXPHOS_OXPHOS+TCA	custom	Custom:OXPHOS_OXPHOS+TCA
+modules	HIF / mTOR	Custom:HIF	custom	Custom:HIF
+modules	HIF / mTOR	Custom:HIF/mTOR/Glycolysis	custom	Custom:HIF/mTOR/Glycolysis
+modules	HIF / mTOR	Custom:HIF_ HIF Regulators	custom	Custom:HIF_ HIF Regulators
+modules	HIF / mTOR	Custom:HIF_ HIF/glycolysis	custom	Custom:HIF_ HIF/glycolysis
+modules	HIF / mTOR	Custom:HIF_ HIF1a Regulation of Mitochondrial	custom	Custom:HIF_ HIF1a Regulation of Mitochondrial
+modules	HIF / mTOR	Custom:HIF_ Selected HIF Target	custom	Custom:HIF_ Selected HIF Target
+modules	HIF / mTOR	Custom:mTOR	custom	Custom:mTOR
+modules	HIF / mTOR	Custom:mTOR_ mTOR Activator	custom	Custom:mTOR_ mTOR Activator
+modules	HIF / mTOR	Custom:mTOR_ mTOR Activator_ Ampk	custom	Custom:mTOR_ mTOR Activator_ Ampk
+modules	HIF / mTOR	Custom:mTOR_ mTOR Activator_ Gsk3b	custom	Custom:mTOR_ mTOR Activator_ Gsk3b
+modules	HIF / mTOR	Custom:mTOR_ mTOR Structural	custom	Custom:mTOR_ mTOR Structural
+modules	HIF / mTOR	Custom:mTOR_ mTOR Structural_ mTORC1	custom	Custom:mTOR_ mTOR Structural_ mTORC1
+modules	Metabolism	Custom:Metabolism	custom	Custom:Metabolism
+modules	Metabolism	Custom:Metabolism_ ATP/NAD+ Carriers	custom	Custom:Metabolism_ ATP/NAD+ Carriers
+modules	Metabolism	Custom:Metabolism_ Additional Carriers	custom	Custom:Metabolism_ Additional Carriers
+modules	Metabolism	Custom:Metabolism_ CoQ Synthesis	custom	Custom:Metabolism_ CoQ Synthesis
+modules	Metabolism	Custom:Metabolism_ Fatty Acid Oxidation	custom	Custom:Metabolism_ Fatty Acid Oxidation
+modules	Metabolism	Custom:Metabolism_ Fatty Acid Synthesis	custom	Custom:Metabolism_ Fatty Acid Synthesis
+modules	Metabolism	Custom:Metabolism_ Folate Single Carbon Metabolism	custom	Custom:Metabolism_ Folate Single Carbon Metabolism
+modules	Metabolism	Custom:Metabolism_ Gluconeogenesis	custom	Custom:Metabolism_ Gluconeogenesis
+modules	Metabolism	Custom:Metabolism_ Glycolysis	custom	Custom:Metabolism_ Glycolysis
+modules	Metabolism	Custom:Metabolism_ NADPH Synthesis-pentose Phosphate Cycle	custom	Custom:Metabolism_ NADPH Synthesis-pentose Phosphate Cycle
+modules	Metabolism	Custom:Metabolism_ Non-oxidative Metabolism	custom	Custom:Metabolism_ Non-oxidative Metabolism
+modules	Metabolism	Custom:Metabolism_ Nucleotide Synthesis	custom	Custom:Metabolism_ Nucleotide Synthesis
+modules	Metabolism	Custom:Metabolism_ Nucleotide Synthesis_ Mitochondrial	custom	Custom:Metabolism_ Nucleotide Synthesis_ Mitochondrial
+modules	Metabolism	Custom:Metabolism_ Nucleotide Synthesis_ Nuclear	custom	Custom:Metabolism_ Nucleotide Synthesis_ Nuclear
+modules	Metabolism	Custom:Metabolism_ Oxidative Metabolism	custom	Custom:Metabolism_ Oxidative Metabolism
+modules	Metabolism	Custom:Metabolism_ Peroxisome	custom	Custom:Metabolism_ Peroxisome
+modules	Metabolism	Custom:Metabolism_ TCA Cycle	custom	Custom:Metabolism_ TCA Cycle
+modules	Metabolism	Custom:Metabolism_ Urea Cycle	custom	Custom:Metabolism_ Urea Cycle
+modules	Innate immune	Custom:Innate Immune	custom	Custom:Innate Immune
+modules	Innate immune	Custom:Innate Immune_ Antigen Presentation	custom	Custom:Innate Immune_ Antigen Presentation
+modules	Innate immune	Custom:Innate Immune_ Canonical	custom	Custom:Innate Immune_ Canonical
+modules	Innate immune	Custom:Innate Immune_ Inflammation	custom	Custom:Innate Immune_ Inflammation
+modules	Innate immune	Custom:Innate Immune_ Non-Canonical	custom	Custom:Innate Immune_ Non-Canonical
+modules	Adaptive immune	Custom:Adaptive Immune	custom	Custom:Adaptive Immune
+modules	Adaptive immune	Custom:Adaptive Immune_ Antigen Presentation	custom	Custom:Adaptive Immune_ Antigen Presentation
+modules	Adaptive immune	Custom:Adaptive Immune_ Cytokines	custom	Custom:Adaptive Immune_ Cytokines
+modules	Adaptive immune	Custom:Adaptive Immune_ Interleukins	custom	Custom:Adaptive Immune_ Interleukins
+modules	Adaptive immune	Custom:Adaptive Immune_ Surface Marker/Receptor Signaling	custom	Custom:Adaptive Immune_ Surface Marker/Receptor Signaling
+modules	MT-stress	Custom:ISR	custom	Custom:ISR
+modules	MT-stress	Custom:ISR / UPR MT/ER	custom	Custom:ISR / UPR MT/ER
+modules	MT-stress	Custom:ISR_ Regulator	custom	Custom:ISR_ Regulator
+modules	MT-stress	Custom:ISR_ Sensor/Initiator	custom	Custom:ISR_ Sensor/Initiator
+modules	MT-stress	Custom:ISR_ Target-Gene	custom	Custom:ISR_ Target-Gene
+modules	MT-stress	Custom:ISR_ Target-Gene_ AA-Uptake/Biosynthesis	custom	Custom:ISR_ Target-Gene_ AA-Uptake/Biosynthesis
+modules	MT-stress	Custom:ISR_ Target-Gene_ Anti-oxidant	custom	Custom:ISR_ Target-Gene_ Anti-oxidant
+modules	MT-stress	Custom:ISR_ Target-Gene_ Autophagy	custom	Custom:ISR_ Target-Gene_ Autophagy
+modules	MT-stress	Custom:ISR_ Target-Gene_ Cytokine/Chemokine	custom	Custom:ISR_ Target-Gene_ Cytokine/Chemokine
+modules	MT-stress	Custom:ISR_ Target-Gene_ Death Factors	custom	Custom:ISR_ Target-Gene_ Death Factors
+modules	MT-stress	Custom:ISR_ Target-Gene_ Survival Factors	custom	Custom:ISR_ Target-Gene_ Survival Factors
+modules	MT-stress	Custom:UPR MT/ER	custom	Custom:UPR MT/ER
+modules	MT-stress	Custom:UPR MT/ER_ Sensor/Initiator	custom	Custom:UPR MT/ER_ Sensor/Initiator
+modules	MT-stress	Custom:UPR MT/ER_ Sensor/Initiator_ UPR ER	custom	Custom:UPR MT/ER_ Sensor/Initiator_ UPR ER
+modules	MT-stress	Custom:UPR MT/ER_ Target-Gene	custom	Custom:UPR MT/ER_ Target-Gene
+modules	MT-stress	Custom:UPR MT/ER_ Target-Gene_ UPR ER	custom	Custom:UPR MT/ER_ Target-Gene_ UPR ER
+modules	MT-stress	Custom:UPR MT/ER_ Target-Gene_ UPR MT	custom	Custom:UPR MT/ER_ Target-Gene_ UPR MT
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune	custom	Custom:mtDNA/dsRNA Innate Immune
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ Inflammasome	custom	Custom:mtDNA/dsRNA Innate Immune_ Inflammasome
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ MAVS singlesome	custom	Custom:mtDNA/dsRNA Innate Immune_ MAVS singlesome
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ NFKB-Signaling	custom	Custom:mtDNA/dsRNA Innate Immune_ NFKB-Signaling
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ Release mtDNA/dsRNA	custom	Custom:mtDNA/dsRNA Innate Immune_ Release mtDNA/dsRNA
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ Toll Like Receptors	custom	Custom:mtDNA/dsRNA Innate Immune_ Toll Like Receptors
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ ZBP1	custom	Custom:mtDNA/dsRNA Innate Immune_ ZBP1
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ mtDNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtDNA
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA/mtDNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA/mtDNA
+modules	Cell death	Custom:PANoptosis	custom	Custom:PANoptosis
+modules	Cell death	Custom:PANoptosis_ Apoptosis	custom	Custom:PANoptosis_ Apoptosis
+modules	Cell death	Custom:PANoptosis_ Apoptosis_ Extrinsic	custom	Custom:PANoptosis_ Apoptosis_ Extrinsic
+modules	Cell death	Custom:PANoptosis_ Apoptosis_ Intrinsic	custom	Custom:PANoptosis_ Apoptosis_ Intrinsic
+modules	Cell death	Custom:PANoptosis_ Necroptosis	custom	Custom:PANoptosis_ Necroptosis
+modules	Cell death	Custom:PANoptosis_ PANoptosis Regulators	custom	Custom:PANoptosis_ PANoptosis Regulators
+modules	Cell death	Custom:PANoptosis_ PANoptosis Regulators_ Death Factors	custom	Custom:PANoptosis_ PANoptosis Regulators_ Death Factors
+modules	Cell death	Custom:PANoptosis_ PANoptosis Regulators_ Survival	custom	Custom:PANoptosis_ PANoptosis Regulators_ Survival
+modules	Cell death	Custom:PANoptosis_ Pyroptosis	custom	Custom:PANoptosis_ Pyroptosis
+modules	Cell death	Custom:PANoptosis_ Pyroptosis_ Inflammasome	custom	Custom:PANoptosis_ Pyroptosis_ Inflammasome
+modules	Cell death	Custom:PANoptosis_ Pyroptosis_ NLRP3-I	custom	Custom:PANoptosis_ Pyroptosis_ NLRP3-I
+modules	Cell death	Custom:Senescence induced (CellAge build 3)	custom	Custom:Senescence induced (CellAge build 3)
+modules	Cell death	Custom:Senescence inhibited (CellAge build 3)	custom	Custom:Senescence inhibited (CellAge build 3)
+modules	ECM	Custom:Extracellular matrix organization (Reactome v98 R-HSA-1474244)	custom	Custom:Extracellular matrix organization (Reactome v98 R-HSA-1474244)
+modules	Mitophagy	Custom:Mitophagy	custom	Custom:Mitophagy
+modules	Mitophagy	Custom:Mitophagy_ Mitochondrial Contact Sites	custom	Custom:Mitophagy_ Mitochondrial Contact Sites
+modules	Mitophagy	mitophagy_2026-11-27	curated	mitophagy_2026-11-27
+modules	Mitophagy	mitophagy_machinery_2026-11-27	curated	mitophagy_machinery_2026-11-27
+modules	Mitophagy	mitophagy_receptor_2026-11-27	curated	mitophagy_receptor_2026-11-27
+modules	Mitophagy	mitophagy_ubiquitin_2026-11-27	curated	mitophagy_ubiquitin_2026-11-27
+modules	Fe-S	fes_biogenesis_2026-11-27	curated	fes_biogenesis_2026-11-27
+modules	Fe-S	fes_cia_2026-11-27	curated	fes_cia_2026-11-27
+modules	Fe-S	fes_clients_2026-11-27	curated	fes_clients_2026-11-27
+modules	Fe-S	fes_clients_genome_2026-11-27	curated	fes_clients_genome_2026-11-27
+modules	Fe-S	fes_clients_respiratory_2026-11-27	curated	fes_clients_respiratory_2026-11-27
+modules	Fe-S	fes_isc_2026-11-27	curated	fes_isc_2026-11-27
+modules	Ferroptosis / iron	ferroptosis_2026-11-27	curated	ferroptosis_2026-11-27
+modules	Ferroptosis / iron	iron_homeostasis_2026-11-27	curated	iron_homeostasis_2026-11-27
+modules	DSB repair	dsb_hr_2026-11-27	curated	dsb_hr_2026-11-27
+modules	DSB repair	dsb_nhej_2026-11-27	curated	dsb_nhej_2026-11-27
+modules	DSB repair	dsb_repair_2026-11-27	curated	dsb_repair_2026-11-27
+modules	DSB repair	dsb_signaling_2026-11-27	curated	dsb_signaling_2026-11-27
+pathways by tissue and timing	Mitochondria	Central dogma	mitocarta	MitoCarta:Mitochondrial central dogma
+pathways by tissue and timing	Mitochondria	OXPHOS	custom	Custom:OXPHOS
+pathways by tissue and timing	Mitochondria	Complex I	custom	Custom:OXPHOS_ Complex I
+pathways by tissue and timing	Mitochondria	Complex II	custom	Custom:OXPHOS_ Complex II
+pathways by tissue and timing	Mitochondria	Complex III	custom	Custom:OXPHOS_ Complex III
+pathways by tissue and timing	Mitochondria	Complex IV	custom	Custom:OXPHOS_ Complex IV
+pathways by tissue and timing	Mitochondria	Complex V	custom	Custom:OXPHOS_ Complex V
+pathways by tissue and timing	Mitochondria	mt-ribosome	custom	Custom:OXPHOS_ MT-Ribosome
+pathways by tissue and timing	Mitochondria	Biogenesis	custom	Custom:OXPHOS_ MT-Biogenesis
+pathways by tissue and timing	Mitochondria	Protein import	mitocarta	MitoCarta:Protein import and sorting
+pathways by tissue and timing	Mitochondria	CoQ synthesis	custom	Custom:Metabolism_ CoQ Synthesis
+pathways by tissue and timing	MT-stress	UPR	custom	Custom:UPR MT/ER
+pathways by tissue and timing	MT-stress	ISR	custom	Custom:ISR
+pathways by tissue and timing	MT-stress	mtdsRNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA
+pathways by tissue and timing	MT-stress	mtdsRNA/mtDNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA/mtDNA
+pathways by tissue and timing	MT-stress	mtDNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtDNA
+pathways by tissue and timing	MT-stress	mtDNA/dsRNA	custom	Custom:mtDNA/dsRNA Innate Immune
+pathways by tissue and timing	Innate immune	Innate Immune	custom	Custom:Innate Immune
+pathways by tissue and timing	Innate immune	Inflammation	custom	Custom:Innate Immune_ Inflammation
+pathways by tissue and timing	Innate immune	Non-Canonical	custom	Custom:Innate Immune_ Non-Canonical
+pathways by tissue and timing	Innate immune	Canonical	custom	Custom:Innate Immune_ Canonical
+pathways by tissue and timing	Adaptive immune	Adaptive Immune	custom	Custom:Adaptive Immune
+pathways by tissue and timing	Adaptive immune	Interleukins	custom	Custom:Adaptive Immune_ Interleukins
+pathways by tissue and timing	Adaptive immune	Cytokines	custom	Custom:Adaptive Immune_ Cytokines
+pathways by tissue and timing	Adaptive immune	Antigen Presentation	custom	Custom:Adaptive Immune_ Antigen Presentation
+pathways by tissue and timing	Cell death & ECM	Extracellular Matrix	custom	Custom:Extracellular matrix organization (Reactome v98 R-HSA-1474244)
+pathways by tissue and timing	Cell death & ECM	Pyroptosis	custom	Custom:PANoptosis_ Pyroptosis
+pathways by tissue and timing	Cell death & ECM	Apoptosis	custom	Custom:PANoptosis_ Apoptosis
+pathways by tissue and timing	Cell death & ECM	Necroptosis	custom	Custom:PANoptosis_ Necroptosis
+pathways by tissue and timing	Cell death & ECM	Inhibited Senescence	custom	Custom:Senescence inhibited (CellAge build 3)
+pathways by tissue and timing	Cell death & ECM	Induced Senescence	custom	Custom:Senescence induced (CellAge build 3)
+pathways by tissue and timing	Mitophagy, Fe-S, iron & DSB	Mitophagy	curated	mitophagy_2026-11-27
+pathways by tissue and timing	Mitophagy, Fe-S, iron & DSB	Fe-S biogenesis	curated	fes_biogenesis_2026-11-27
+pathways by tissue and timing	Mitophagy, Fe-S, iron & DSB	Ferroptosis	curated	ferroptosis_2026-11-27
+pathways by tissue and timing	Mitophagy, Fe-S, iron & DSB	Iron homeostasis	curated	iron_homeostasis_2026-11-27
+pathways by tissue and timing	Mitophagy, Fe-S, iron & DSB	DSB repair	curated	dsb_repair_2026-11-27
+pathways by study arm	Metabolism	MT-Central Dogma	mitocarta	MitoCarta:Mitochondrial central dogma
+pathways by study arm	Metabolism	OXPHOS	custom	Custom:OXPHOS
+pathways by study arm	Metabolism	Complex I-V	custom	Custom:OXPHOS_ Complex I-V
+pathways by study arm	Metabolism	Complex I	custom	Custom:OXPHOS_ Complex I
+pathways by study arm	Metabolism	Complex II	custom	Custom:OXPHOS_ Complex II
+pathways by study arm	Metabolism	Complex III	custom	Custom:OXPHOS_ Complex III
+pathways by study arm	Metabolism	Complex IV	custom	Custom:OXPHOS_ Complex IV
+pathways by study arm	Metabolism	Complex V	custom	Custom:OXPHOS_ Complex V
+pathways by study arm	Metabolism	MT-Ribosome	custom	Custom:OXPHOS_ MT-Ribosome
+pathways by study arm	Metabolism	MT-Biogenesis	custom	Custom:OXPHOS_ MT-Biogenesis
+pathways by study arm	Metabolism	MT-Protein Import	mitocarta	MitoCarta:Protein import and sorting
+pathways by study arm	Metabolism	MT-CoQ Synthesis	custom	Custom:Metabolism_ CoQ Synthesis
+pathways by study arm	Metabolism	HIF/mTOR/Glycolysis	custom	Custom:HIF/mTOR/Glycolysis
+pathways by study arm	Metabolism	HIF	custom	Custom:HIF
+pathways by study arm	Metabolism	mTOR	custom	Custom:mTOR
+pathways by study arm	Metabolism	Metabolism	custom	Custom:Metabolism
+pathways by study arm	Metabolism	Glycolysis	custom	Custom:Metabolism_ Glycolysis
+pathways by study arm	Metabolism	TCA Cycle	custom	Custom:Metabolism_ TCA Cycle
+pathways by study arm	Metabolism	Fatty Acid Synthesis	custom	Custom:Metabolism_ Fatty Acid Synthesis
+pathways by study arm	Metabolism	Fatty Acid Oxidation	custom	Custom:Metabolism_ Fatty Acid Oxidation
+pathways by study arm	Metabolism	ATP/NAD+ Carriers	custom	Custom:Metabolism_ ATP/NAD+ Carriers
+pathways by study arm	Metabolism	Urea Cycle	custom	Custom:Metabolism_ Urea Cycle
+pathways by study arm	Metabolism	Gluconeogenesis	custom	Custom:Metabolism_ Gluconeogenesis
+pathways by study arm	Metabolism	Pentose Phosphate Cycle	custom	Custom:Metabolism_ NADPH Synthesis-pentose Phosphate Cycle
+pathways by study arm	Metabolism	Nucleotide Synthesis	custom	Custom:Metabolism_ Nucleotide Synthesis
+pathways by study arm	Metabolism	Folate/Single Carbon	custom	Custom:Metabolism_ Folate Single Carbon Metabolism
+pathways by study arm	Metabolism	Peroxisome	custom	Custom:Metabolism_ Peroxisome
+pathways by study arm	Metabolism	Antioxidant Defenses	custom	Custom:Antioxidant Defenses
+pathways by study arm	Immune	Innate Immune	custom	Custom:Innate Immune
+pathways by study arm	Immune	Canonical	custom	Custom:Innate Immune_ Canonical
+pathways by study arm	Immune	Non-Canonical	custom	Custom:Innate Immune_ Non-Canonical
+pathways by study arm	Immune	Inflammation	custom	Custom:Innate Immune_ Inflammation
+pathways by study arm	Immune	Adaptive Immune	custom	Custom:Adaptive Immune
+pathways by study arm	Immune	Antigen Presentation	custom	Custom:Adaptive Immune_ Antigen Presentation
+pathways by study arm	Immune	Cytokines	custom	Custom:Adaptive Immune_ Cytokines
+pathways by study arm	Immune	Interleukins	custom	Custom:Adaptive Immune_ Interleukins
+pathways by study arm	Immune	mtDNA/dsRNA	custom	Custom:mtDNA/dsRNA Innate Immune
+pathways by study arm	Immune	mtDNA/dsRNA Activated	custom	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA/mtDNA
+pathways by study arm	Immune	mtDNA Activated	custom	Custom:mtDNA/dsRNA Innate Immune_ mtDNA
+pathways by study arm	Immune	mtdsRNA Activated	custom	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA
+pathways by study arm	Immune	ISR	custom	Custom:ISR
+pathways by study arm	Immune	UPR	custom	Custom:UPR MT/ER
+pathways by study arm	Immune	Induced Senescence	custom	Custom:Senescence induced (CellAge build 3)
+pathways by study arm	Immune	Inhibited Senescence	custom	Custom:Senescence inhibited (CellAge build 3)
+pathways by study arm	Immune	Necroptosis	custom	Custom:PANoptosis_ Necroptosis
+pathways by study arm	Immune	Apoptosis	custom	Custom:PANoptosis_ Apoptosis
+pathways by study arm	Immune	Pyroptosis	custom	Custom:PANoptosis_ Pyroptosis
+pathways by study arm	Immune	Extracellular Matrix	custom	Custom:Extracellular matrix organization (Reactome v98 R-HSA-1474244)
+pathways by study arm	New	Mitophagy	curated	mitophagy_2026-11-27
+pathways by study arm	New	Mitophagy machinery	curated	mitophagy_machinery_2026-11-27
+pathways by study arm	New	Mitophagy receptors	curated	mitophagy_receptor_2026-11-27
+pathways by study arm	New	Mitophagy ubiquitin	curated	mitophagy_ubiquitin_2026-11-27
+pathways by study arm	New	Mito. dynamics	curated	mitochondrial_dynamics_2026-11-27
+pathways by study arm	New	Fe-S biogenesis	curated	fes_biogenesis_2026-11-27
+pathways by study arm	New	Fe-S ISC	curated	fes_isc_2026-11-27
+pathways by study arm	New	Fe-S CIA	curated	fes_cia_2026-11-27
+pathways by study arm	New	Fe-S clients	curated	fes_clients_2026-11-27
+pathways by study arm	New	DSB repair	curated	dsb_repair_2026-11-27
+pathways by study arm	New	DSB HR	curated	dsb_hr_2026-11-27
+pathways by study arm	New	DSB NHEJ	curated	dsb_nhej_2026-11-27
+pathways by study arm	New	DSB signalling	curated	dsb_signaling_2026-11-27
+pathways by study arm	New	Iron homeostasis	curated	iron_homeostasis_2026-11-27
+pathways by study arm	New	Ferroptosis	curated	ferroptosis_2026-11-27
+modules by tissue and exposure		OXPHOS	custom	Custom:OXPHOS
+modules by tissue and exposure		Mitoribosome	custom	Custom:OXPHOS_ MT-Ribosome
+modules by tissue and exposure		Mitophagy	curated	mitophagy_2026-11-27
+modules by tissue and exposure		Fe-S ISC	curated	fes_isc_2026-11-27
+modules by tissue and exposure		DSB repair	curated	dsb_repair_2026-11-27
+modules by tissue and exposure		ISR	custom	Custom:ISR
+MitoCarta pathways	A OXPHOS: complexes and subunits	OXPHOS	mitocarta	MitoCarta:OXPHOS
+MitoCarta pathways	A OXPHOS: complexes and subunits	OXPHOS subunits	mitocarta	MitoCarta:OXPHOS subunits
+MitoCarta pathways	A OXPHOS: complexes and subunits	Complex I	mitocarta	MitoCarta:Complex I
+MitoCarta pathways	A OXPHOS: complexes and subunits	Complex II	mitocarta	MitoCarta:Complex II
+MitoCarta pathways	A OXPHOS: complexes and subunits	Complex III	mitocarta	MitoCarta:Complex III
+MitoCarta pathways	A OXPHOS: complexes and subunits	Complex IV	mitocarta	MitoCarta:Complex IV
+MitoCarta pathways	A OXPHOS: complexes and subunits	Complex V	mitocarta	MitoCarta:Complex V
+MitoCarta pathways	A OXPHOS: complexes and subunits	CI subunits	mitocarta	MitoCarta:CI subunits
+MitoCarta pathways	A OXPHOS: complexes and subunits	CIII subunits	mitocarta	MitoCarta:CIII subunits
+MitoCarta pathways	A OXPHOS: complexes and subunits	CIV subunits	mitocarta	MitoCarta:CIV subunits
+MitoCarta pathways	A OXPHOS: complexes and subunits	CV subunits	mitocarta	MitoCarta:CV subunits
+MitoCarta pathways	B OXPHOS assembly	OXPHOS assembly factors	mitocarta	MitoCarta:OXPHOS assembly factors
+MitoCarta pathways	B OXPHOS assembly	CI assembly factors	mitocarta	MitoCarta:CI assembly factors
+MitoCarta pathways	B OXPHOS assembly	CIII assembly factors	mitocarta	MitoCarta:CIII assembly factors
+MitoCarta pathways	B OXPHOS assembly	CIV assembly factors	mitocarta	MitoCarta:CIV assembly factors
+MitoCarta pathways	B OXPHOS assembly	CV assembly factors	mitocarta	MitoCarta:CV assembly factors
+MitoCarta pathways	C Electron carriers	Electron carriers	mitocarta	MitoCarta:Electron carriers
+MitoCarta pathways	C Electron carriers	Q-linked reactions, other	mitocarta	MitoCarta:Q-linked reactions, other
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	Mitochondrial central dogma	mitocarta	MitoCarta:Mitochondrial central dogma
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	Transcription	mitocarta	MitoCarta:Transcription
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	mtRNA metabolism	mitocarta	MitoCarta:mtRNA metabolism
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	Polycistronic mtRNA processing	mitocarta	MitoCarta:Polycistronic mtRNA processing
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	mt-rRNA modifications	mitocarta	MitoCarta:mt-rRNA modifications
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	mt-tRNA modifications	mitocarta	MitoCarta:mt-tRNA modifications
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	mtRNA granules	mitocarta	MitoCarta:mtRNA granules
+MitoCarta pathways	D Mitochondrial central dogma and mtRNA metabolism	mtRNA stability and decay	mitocarta	MitoCarta:mtRNA stability and decay
+MitoCarta pathways	E mtDNA maintenance	mtDNA maintenance	mitocarta	MitoCarta:mtDNA maintenance
+MitoCarta pathways	E mtDNA maintenance	mtDNA replication	mitocarta	MitoCarta:mtDNA replication
+MitoCarta pathways	E mtDNA maintenance	mtDNA nucleoid	mitocarta	MitoCarta:mtDNA nucleoid
+MitoCarta pathways	E mtDNA maintenance	mtDNA repair	mitocarta	MitoCarta:mtDNA repair
+MitoCarta pathways	F Mitochondrial translation	Translation	mitocarta	MitoCarta:Translation
+MitoCarta pathways	F Mitochondrial translation	Mitochondrial ribosome	mitocarta	MitoCarta:Mitochondrial ribosome
+MitoCarta pathways	F Mitochondrial translation	Mitochondrial ribosome assembly	mitocarta	MitoCarta:Mitochondrial ribosome assembly
+MitoCarta pathways	F Mitochondrial translation	mt-tRNA synthetases	mitocarta	MitoCarta:mt-tRNA synthetases
+MitoCarta pathways	F Mitochondrial translation	Translation factors	mitocarta	MitoCarta:Translation factors
+MitoCarta pathways	G Protein import, sorting and homeostasis	Protein import, sorting and homeostasis	mitocarta	MitoCarta:Protein import, sorting and homeostasis
+MitoCarta pathways	G Protein import, sorting and homeostasis	Protein import and sorting	mitocarta	MitoCarta:Protein import and sorting
+MitoCarta pathways	G Protein import, sorting and homeostasis	TOM	mitocarta	MitoCarta:TOM
+MitoCarta pathways	G Protein import, sorting and homeostasis	TIM23 presequence pathway	mitocarta	MitoCarta:TIM23 presequence pathway
+MitoCarta pathways	G Protein import, sorting and homeostasis	Import motor	mitocarta	MitoCarta:Import motor
+MitoCarta pathways	G Protein import, sorting and homeostasis	Preprotein cleavage	mitocarta	MitoCarta:Preprotein cleavage
+MitoCarta pathways	G Protein import, sorting and homeostasis	Protein homeostasis	mitocarta	MitoCarta:Protein homeostasis
+MitoCarta pathways	G Protein import, sorting and homeostasis	Proteases	mitocarta	MitoCarta:Proteases
+MitoCarta pathways	G Protein import, sorting and homeostasis	Chaperones	mitocarta	MitoCarta:Chaperones
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Fe-S cluster biosynthesis	mitocarta	MitoCarta:Fe-S cluster biosynthesis
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Fe-S-containing proteins	mitocarta	MitoCarta:Fe-S-containing proteins
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Iron homeostasis	curated	iron_homeostasis_2026-11-27
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Heme synthesis and processing	mitocarta	MitoCarta:Heme synthesis and processing
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Heme-containing proteins	mitocarta	MitoCarta:Heme-containing proteins
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Sulfur metabolism	mitocarta	MitoCarta:Sulfur metabolism
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Metals and cofactors	mitocarta	MitoCarta:Metals and cofactors
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Copper metabolism	mitocarta	MitoCarta:Copper metabolism
+MitoCarta pathways	H Fe-S cluster biosynthesis and related iron, heme, sulfur and metal pathways	Molybdenum cofactor synthesis and proteins	mitocarta	MitoCarta:Molybdenum cofactor synthesis and proteins
+MitoCarta pathways	I Metals and cofactors: other cofactors	Coenzyme Q metabolism	mitocarta	MitoCarta:Coenzyme Q metabolism
+MitoCarta pathways	I Metals and cofactors: other cofactors	Coenzyme A metabolism	mitocarta	MitoCarta:Coenzyme A metabolism
+MitoCarta pathways	I Metals and cofactors: other cofactors	NAD biosynthesis and metabolism	mitocarta	MitoCarta:NAD biosynthesis and metabolism
+MitoCarta pathways	I Metals and cofactors: other cofactors	Carnitine synthesis and transport	mitocarta	MitoCarta:Carnitine synthesis and transport
+MitoCarta pathways	I Metals and cofactors: other cofactors	Biotin utilizing proteins	mitocarta	MitoCarta:Biotin utilizing proteins
+MitoCarta pathways	I Metals and cofactors: other cofactors	Vitamin metabolism	mitocarta	MitoCarta:Vitamin metabolism
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Mitochondrial dynamics and surveillance	mitocarta	MitoCarta:Mitochondrial dynamics and surveillance
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Fusion	mitocarta	MitoCarta:Fusion
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Fission	mitocarta	MitoCarta:Fission
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Mitophagy	mitocarta	MitoCarta:Mitophagy
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Autophagy	mitocarta	MitoCarta:Autophagy
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Apoptosis	mitocarta	MitoCarta:Apoptosis
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Cristae formation	mitocarta	MitoCarta:Cristae formation
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	MICOS complex	mitocarta	MitoCarta:MICOS complex
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Organelle contact sites	mitocarta	MitoCarta:Organelle contact sites
+MitoCarta pathways	J Mitochondrial dynamics and surveillance (including mitophagy)	Intramitochondrial membrane interactions	mitocarta	MitoCarta:Intramitochondrial membrane interactions
+modules across species		OXPHOS	mitocarta	MitoCarta:OXPHOS
+modules across species		Mitoribosome	mitocarta	MitoCarta:Mitochondrial ribosome
+modules across species		Mitophagy (all)	curated	mitophagy_2026-11-27
+modules across species		Mitophagy: PINK1-parkin ubiquitin	curated	mitophagy_ubiquitin_2026-11-27
+modules across species		Mitophagy: receptors	curated	mitophagy_receptor_2026-11-27
+modules across species		Mitophagy: autophagy machinery	curated	mitophagy_machinery_2026-11-27
+modules across species		Mitochondrial dynamics	curated	mitochondrial_dynamics_2026-11-27
+modules across species		Fe-S: ISC machinery	curated	fes_isc_2026-11-27
+modules across species		Fe-S: CIA	curated	fes_cia_2026-11-27
+modules across species		DSB repair (all)	curated	dsb_repair_2026-11-27
+modules across species		DSB repair: HR	curated	dsb_hr_2026-11-27
+modules across species		DSB repair: NHEJ	curated	dsb_nhej_2026-11-27
+modules across species		UPRmt (target genes)	custom	Custom:UPR MT/ER_ Target-Gene_ UPR MT
+modules across species		Hypoxia (Hallmark)	hallmark	Hallmark:HALLMARK_HYPOXIA
+mitochondrial elements		Glycolysis	custom	Custom:Metabolism_ Glycolysis
+mitochondrial elements		TCA cycle	mitocarta	MitoCarta:TCA cycle
+mitochondrial elements		Complex I	mitocarta	MitoCarta:Complex I
+mitochondrial elements		Complex II	mitocarta	MitoCarta:Complex II
+mitochondrial elements		Complex III	mitocarta	MitoCarta:Complex III
+mitochondrial elements		Complex IV	mitocarta	MitoCarta:Complex IV
+mitochondrial elements		Complex V	mitocarta	MitoCarta:Complex V
+mitochondrial elements		CoQ synthesis	custom	Custom:Metabolism_ CoQ Synthesis
+mitochondrial elements		Mitoribosome	mitocarta	MitoCarta:Mitochondrial ribosome
+mitochondrial elements		mtDNA maintenance	mitocarta	MitoCarta:mtDNA maintenance
+mitochondrial elements		Protein import	mitocarta	MitoCarta:Protein import and sorting
+dose association	Immunity	Adaptive Immune	custom	Custom:Adaptive Immune
+dose association	Immunity	Antigen Presentation	custom	Custom:Adaptive Immune_ Antigen Presentation
+dose association	Immunity	Apoptosis	custom	Custom:PANoptosis_ Apoptosis
+dose association	Immunity	Cytokines	custom	Custom:Adaptive Immune_ Cytokines
+dose association	Immunity	Extracellular Matrix	custom	Custom:Extracellular matrix organization (Reactome v98 R-HSA-1474244)
+dose association	Immunity	Induced Senescence	custom	Custom:Senescence induced (CellAge build 3)
+dose association	Immunity	Inflammation	custom	Custom:Innate Immune_ Inflammation
+dose association	Immunity	Inhibited Senescence	custom	Custom:Senescence inhibited (CellAge build 3)
+dose association	Immunity	Interleukins	custom	Custom:Adaptive Immune_ Interleukins
+dose association	Immunity	mtDNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtDNA
+dose association	Immunity	mtDNA/dsRNA	custom	Custom:mtDNA/dsRNA Innate Immune_ mtdsRNA/mtDNA
+dose association	Immunity	Necroptosis	custom	Custom:PANoptosis_ Necroptosis
+dose association	Immunity	Non-Canonical	custom	Custom:Innate Immune_ Non-Canonical
+dose association	Metabolic	Antioxidant Defenses	custom	Custom:Antioxidant Defenses
+dose association	Metabolic	Fatty Acid Oxidation	custom	Custom:Metabolism_ Fatty Acid Oxidation
+dose association	Metabolic	Fatty Acid Synthesis	custom	Custom:Metabolism_ Fatty Acid Synthesis
+dose association	Metabolic	Folate Single Carbon	custom	Custom:Metabolism_ Folate Single Carbon Metabolism
+dose association	Metabolic	Glycolysis	custom	Custom:Metabolism_ Glycolysis
+dose association	Metabolic	HIF	custom	Custom:HIF
+dose association	Metabolic	HIF/mTOR/Glycolysis	custom	Custom:HIF/mTOR/Glycolysis
+dose association	Metabolic	Metabolism	custom	Custom:Metabolism
+dose association	Metabolic	mTOR	custom	Custom:mTOR
+dose association	Metabolic	Peroxisome	custom	Custom:Metabolism_ Peroxisome
+dose association	Mitochondria	MT-Central Dogma	mitocarta	MitoCarta:Mitochondrial central dogma
+dose association	Mitochondria	OXPHOS	custom	Custom:OXPHOS
+dose association	Mitochondria	Complex I-V	custom	Custom:OXPHOS_ Complex I-V
+dose association	Mitochondria	Complex I	custom	Custom:OXPHOS_ Complex I
+dose association	Mitochondria	Complex II	custom	Custom:OXPHOS_ Complex II
+dose association	Mitochondria	Complex III	custom	Custom:OXPHOS_ Complex III
+dose association	Mitochondria	Complex IV	custom	Custom:OXPHOS_ Complex IV
+dose association	Mitochondria	Complex V	custom	Custom:OXPHOS_ Complex V
+dose association	Mitochondria	MT-Ribosome	custom	Custom:OXPHOS_ MT-Ribosome
+dose association	Mitochondria	MT-Biogenesis	custom	Custom:OXPHOS_ MT-Biogenesis
+dose association	Mitochondria	MT-Protein Import	mitocarta	MitoCarta:Protein import and sorting
+dose association	Mitochondria	MT-CoQ Synthesis	custom	Custom:Metabolism_ CoQ Synthesis
