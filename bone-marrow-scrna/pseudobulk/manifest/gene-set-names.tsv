@@ -26,7 +26,7 @@ mtDNA/dsRNA Innate Immune: ZBP1: Activator	mtDNA/dsRNA Innate Immune: ZBP1: Acti
 mtDNA/dsRNA Innate Immune: ZBP1: Repressor	mtDNA/dsRNA Innate Immune: ZBP1: Repressor	Custom:mtDNA/dsRNA Innate Immune_ ZBP1_ Repressor	name	3	3	1.000
 mtDNA/dsRNA Innate Immune: Inflammasome	mtDNA/dsRNA Innate Immune: Inflammasome	Custom:mtDNA/dsRNA Innate Immune_ Inflammasome	name	8	8	1.000
 mtDNA/dsRNA Innate Immune: Toll Like Receptors	mtDNA/dsRNA Innate Immune: Toll Like Receptors	Custom:mtDNA/dsRNA Innate Immune_ Toll Like Receptors	name	4	4	1.000
-mtDNA/dsRNA Innate Immune: MAVS signalosome	mtDNA/dsRNA Innate Immune: MAVS singlesome	Custom:mtDNA/dsRNA Innate Immune_ MAVS singlesome	name	13	12	0.786
+mtDNA/dsRNA Innate Immune: MAVS signalosome	mtDNA/dsRNA Innate Immune: MAVS singlesome	Custom:mtDNA/dsRNA Innate Immune_ MAVS signalosome	name	13	12	0.786
 ISR / UPR MT/ER	ISR / UPR MT/ER	Custom:ISR / UPR MT/ER	name	110	111	0.973
 ISR	ISR	Custom:ISR	name	73	74	0.960
 ISR: Sensor/Initiator	ISR: Sensor/Initiator	Custom:ISR_ Sensor/Initiator	name	12	12	1.000

@@ -76,7 +76,7 @@ modules	MT-stress	Custom:UPR MT/ER_ Target-Gene_ UPR ER	custom	Custom:UPR MT/ER_
 modules	MT-stress	Custom:UPR MT/ER_ Target-Gene_ UPR MT	custom	Custom:UPR MT/ER_ Target-Gene_ UPR MT
 modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune	custom	Custom:mtDNA/dsRNA Innate Immune
 modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ Inflammasome	custom	Custom:mtDNA/dsRNA Innate Immune_ Inflammasome
-modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ MAVS singlesome	custom	Custom:mtDNA/dsRNA Innate Immune_ MAVS singlesome
+modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ MAVS signalosome	custom	Custom:mtDNA/dsRNA Innate Immune_ MAVS signalosome
 modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ NFKB-Signaling	custom	Custom:mtDNA/dsRNA Innate Immune_ NFKB-Signaling
 modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ Release mtDNA/dsRNA	custom	Custom:mtDNA/dsRNA Innate Immune_ Release mtDNA/dsRNA
 modules	MT-stress	Custom:mtDNA/dsRNA Innate Immune_ Toll Like Receptors	custom	Custom:mtDNA/dsRNA Innate Immune_ Toll Like Receptors
