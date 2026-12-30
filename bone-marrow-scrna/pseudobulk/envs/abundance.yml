@@ -1,4 +1,4 @@
-name: schisler-pseudobulk-abundance
+name: pseudobulk-abundance
 channels: [conda-forge, bioconda]
 dependencies:
   - r-base=4.5.3

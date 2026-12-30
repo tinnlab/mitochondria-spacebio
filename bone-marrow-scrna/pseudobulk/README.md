@@ -1,4 +1,4 @@
-# Bone marrow pseudobulk analysis (Schisler Lab)
+# Bone marrow pseudobulk analysis
 
 **Figures:** 6 and S8, S9, S10
 

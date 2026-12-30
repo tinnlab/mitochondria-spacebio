@@ -1,4 +1,4 @@
-name: schisler-pseudobulk-check
+name: pseudobulk-check
 channels: [conda-forge]
 dependencies:
   - python=3.12.16

@@ -1,4 +1,4 @@
-name: schisler-pseudobulk-figures
+name: pseudobulk-figures
 channels: [conda-forge]
 dependencies:
   - r-base=4.3.3
