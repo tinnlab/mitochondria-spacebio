@@ -1,0 +1,232 @@
+# Bone marrow pseudobulk analysis: Fig 6 and Figs S8, S9 and S10.
+# Run from this folder (see README):  snakemake all -c4 --use-conda --resources heavy=1
+# Inputs and outputs are under work/ (not committed).
+
+configfile: "config.yaml"
+PB = config["pseudobulk"]
+BM = config["bone_marrow"]
+GS = config["gene_sets"]
+R = "work/results"
+FIGS = {"fig6": "fig_bone_marrow", "figS8": "fig_bm_supp_atlas",
+        "figS9": "fig_bm_supp_modules", "figS10": "fig_bm_supp_cell_fgsea"}
+SET_TESTS = [f"{R}/pseudobulk/real/camera.csv", f"{R}/pseudobulk/real/oxphos_module_test.csv",
+             f"{R}/pseudobulk/real/posthoc_panel_c/oxphos_module_test.csv",
+             f"{R}/pseudobulk/real/oxphos_aggregate_tests.csv", f"{R}/pseudobulk/real/concordance_perm.csv",
+             f"{R}/bone_marrow/abundance_tests.csv"]
+FIG_HELPERS = ["scripts/figures/fig_helpers.R", "scripts/figures/bm_data.R", "journal_fig.json", "config.yaml"]
+
+wildcard_constraints:
+    obj = "femur|humerus"
+
+# ------------------------------------------------------------------ targets
+
+rule all:
+    input: expand("work/logs/{f}.check", f=FIGS.values()), SET_TESTS
+
+rule fig6:
+    input: "work/logs/fig_bone_marrow.check"
+
+rule figS8:
+    input: "work/logs/fig_bm_supp_atlas.check"
+
+rule figS9:
+    input: "work/logs/fig_bm_supp_modules.check"
+
+rule figS10:
+    input: "work/logs/fig_bm_supp_cell_fgsea.check"
+
+# set tests and module test without figures
+rule set_tests:
+    input: SET_TESTS
+
+# ------------------------------------------------------------------ inputs
+
+rule bm_inventory:
+    input:
+        script = "scripts/analysis/bm_inventory.R", key = BM["sample_key"],
+        objs = [v[k] for v in BM["objects"].values() for k in ("rds", "cells")]
+    output: f"{R}/bone_marrow/inventory_animals.csv", f"{R}/bone_marrow/inventory_cells.csv"
+    conda:  "envs/bioc.yml"
+    resources: heavy = 1    # one memory-heavy job at a time
+    shell:  "Rscript {input.script} config.yaml {output}"
+
+rule bm_umap:
+    input:  script = "scripts/analysis/bm_umap.R", cells = lambda w: BM["objects"][w.obj]["cells"]
+    output: f"{R}/processed/umap_{{obj}}.csv"
+    conda:  "envs/bioc.yml"
+    resources: heavy = 1
+    shell:  "Rscript {input.script} {input.cells} {wildcards.obj} {output}"
+
+rule osdr_isa:
+    output: "work/downloads/isa/{osd}-ISA.zip"
+    shell:  "curl -sSfL -o {output} 'https://osdr.nasa.gov/geode-py/ws/studies/{wildcards.osd}/download?source=datamanager&file={wildcards.osd}_metadata_{wildcards.osd}-ISA.zip'"
+
+rule bm_study_design:
+    input:  script = "scripts/analysis/bm_study_design.R",
+            isa = expand("work/downloads/isa/{osd}-ISA.zip", osd=["OSD-402", "OSD-403"])
+    output: f"{R}/bone_marrow/study_design.csv"
+    conda:  "envs/figures.yml"
+    shell:  "Rscript {input.script} {output} {input.isa}"
+
+# ------------------------------------------------------------------ pseudobulk
+
+def pb_args(w):
+    o = PB["runs"]["real"]["objects"][w.obj]
+    colmap = {**PB["columns"], **PB["runs"]["real"].get("columns", {})}
+    cols = " ".join(f"{k}={v}" for k, v in colmap.items())
+    const = " ".join(f"const:{k}={v}" for k, v in o.get("const", {}).items())
+    return f"{cols} {const}".strip()
+
+PB_TABLES = [f"{R}/pseudobulk/real/agg/{o}.rds.{t}" for o in PB["runs"]["real"]["objects"]
+             for t in ("counts.csv.gz", "samples.csv")]
+
+# summed RNA counts per animal x bone x cell type
+rule pb_aggregate:
+    input:  script = "scripts/analysis/pb_aggregate_seurat.R",
+            obj = lambda w: PB["runs"]["real"]["objects"][w.obj]["path"]
+    output: counts = f"{R}/pseudobulk/real/agg/{{obj}}.rds.counts.csv.gz",
+            samples = f"{R}/pseudobulk/real/agg/{{obj}}.rds.samples.csv"
+    params: args = pb_args
+    conda:  "envs/bioc.yml"
+    resources: heavy = 1
+    shell:  "Rscript {input.script} {input.obj} {output.counts} {output.samples} assay=RNA {params.args}"
+
+# edgeR quasi-likelihood fits per bone and cell type (age x flight)
+rule pb_edger:
+    input:  script = "scripts/analysis/pb_edger.R", tables = PB_TABLES
+    output: res = f"{R}/pseudobulk/real/edger.csv.gz", design = f"{R}/pseudobulk/real/edger_design.csv",
+            csamp = f"{R}/pseudobulk/real/edger_contrast_samples.csv",
+            dropped = f"{R}/pseudobulk/real/dropped_samples.csv", fits = f"{R}/pseudobulk/real/edger_fits.rds"
+    params: min_cells = PB["min_cells"]
+    log:    "work/logs/pb_edger.log"
+    conda:  "envs/bioc.yml"
+    shell:  "Rscript {input.script} {params.min_cells} {output.res} {output.design} {output.csamp} {output.dropped} {output.fits} {input.tables} > {log} 2>&1"
+
+# ------------------------------------------------------------------ gene sets
+
+rule bm_gene_list:
+    input:  PB_TABLES[0::2]
+    output: f"{R}/gene-sets/bm_object_genes.txt"
+    # C collation: the same order on macOS and GNU sort
+    shell:  "for f in {input}; do gzip -dc $f | tail -n +2 | cut -d, -f1; done | LC_ALL=C sort -u > {output}"
+
+rule bm_gene_sets:
+    input:  script = "scripts/analysis/bm_gene_sets.R", lib = "scripts/analysis/lib_symbols.R",
+            gmt = GS["clean_gmt"], mc = GS["mitocarta"], genes = f"{R}/gene-sets/bm_object_genes.txt"
+    output: GS["gmt"], GS["bm_gmt"]
+    log:    "work/logs/bm_gene_sets.log"
+    conda:  "envs/genesets.yml"
+    shell:  "Rscript {input.script} config.yaml {input.genes} > {log} 2>&1"
+
+# ------------------------------------------------------------------ tests
+
+# camera (inter-gene correlation estimated) and fry on the edgeR fits
+rule pb_camera:
+    input:  script = "scripts/analysis/pb_camera.R", fits = f"{R}/pseudobulk/real/edger_fits.rds", sets = GS["bm_gmt"]
+    output: camera = f"{R}/pseudobulk/real/camera.csv", fry = f"{R}/pseudobulk/real/fry.csv"
+    log:    "work/logs/pb_camera.log"
+    conda:  "envs/bioc.yml"
+    shell:  "Rscript {input.script} config.yaml real {input.fits} {output.camera} {output.fry} > {log} 2>&1"
+
+# pre-specified OXPHOS module test with its exact permutation null (70 relabelings)
+rule pb_oxphos_module:
+    input:  script = "scripts/analysis/pb_oxphos_module.R", fits = f"{R}/pseudobulk/real/edger_fits.rds",
+            gmt = GS["bm_gmt"], lib = "scripts/analysis/lib_pathways.R"
+    output: f"{R}/pseudobulk/real/oxphos_module_scores.csv", f"{R}/pseudobulk/real/oxphos_module_test.csv",
+            f"{R}/pseudobulk/real/oxphos_module_null.csv"
+    log:    "work/logs/pb_oxphos_module.log"
+    conda:  "envs/lme4.yml"
+    shell:  "Rscript {input.script} config.yaml {input.fits} {output} > {log} 2>&1"
+
+# post hoc: the same test on the Fig 6 panel C rows as displayed (config bone_marrow.panel_c)
+rule pb_oxphos_module_panel_c:
+    input:  script = "scripts/analysis/pb_oxphos_module.R", fits = f"{R}/pseudobulk/real/edger_fits.rds",
+            gmt = GS["bm_gmt"], lib = "scripts/analysis/lib_pathways.R"
+    output: f"{R}/pseudobulk/real/posthoc_panel_c/oxphos_module_scores.csv",
+            f"{R}/pseudobulk/real/posthoc_panel_c/oxphos_module_test.csv",
+            f"{R}/pseudobulk/real/posthoc_panel_c/oxphos_module_null.csv"
+    log:    "work/logs/pb_oxphos_module_panel_c.log"
+    conda:  "envs/lme4.yml"
+    shell:  "Rscript {input.script} config.yaml {input.fits} {output} panel_c > {log} 2>&1"
+
+# post hoc aggregate direction tests on the module scores (no refits)
+rule pb_oxphos_aggregate:
+    input:  script = "scripts/analysis/pb_oxphos_aggregate.R", scores = f"{R}/pseudobulk/real/oxphos_module_scores.csv"
+    output: f"{R}/pseudobulk/real/oxphos_aggregate_tests.csv", f"{R}/pseudobulk/real/oxphos_aggregate_null.csv",
+            f"{R}/pseudobulk/real/oxphos_animal_scores.csv"
+    log:    "work/logs/pb_oxphos_aggregate.log"
+    conda:  "envs/lme4.yml"
+    shell:  "Rscript {input.script} config.yaml {input.scores} {output} > {log} 2>&1"
+
+# femur vs humerus concordance of camera z: null of 70 relabelings per age stratum
+rule pb_concordance_perm:
+    input:  script = "scripts/analysis/pb_concordance_perm.R", fits = f"{R}/pseudobulk/real/edger_fits.rds", gmt = GS["bm_gmt"]
+    output: f"{R}/pseudobulk/real/concordance_perm.csv"
+    params: workers = 8
+    log:    "work/logs/pb_concordance_perm.log"
+    conda:  "envs/bioc.yml"
+    shell:  "Rscript {input.script} config.yaml {input.fits} {output}.part {params.workers} > {log} 2>&1 && mv {output}.part {output}"
+
+# differential abundance of cell types (propeller, edgeR on cell counts, exact relabelling)
+rule bm_abundance:
+    input:  script = "scripts/analysis/bm_abundance.R", inv = f"{R}/bone_marrow/inventory_cells.csv"
+    output: f"{R}/bone_marrow/abundance_tests.csv", f"{R}/bone_marrow/abundance_props.csv",
+            f"{R}/bone_marrow/cells_per_animal_celltype.csv", f"{R}/bone_marrow/abundance_null.csv"
+    log:    "work/logs/bm_abundance.log"
+    conda:  "envs/abundance.yml"
+    shell:  "Rscript {input.script} config.yaml {input.inv} {output} > {log} 2>&1"
+
+# ------------------------------------------------------------------ figures
+
+CAMERA_FIG = [f"{R}/pseudobulk/real/camera.csv", f"{R}/pseudobulk/real/fry.csv", GS["bm_gmt"],
+              "scripts/figures/bm_camera_data.R", "scripts/analysis/lib_pathways.R"]
+
+rule fig_bone_marrow:
+    input:  CAMERA_FIG, FIG_HELPERS, BM["umap"].values(),
+            f"{R}/pseudobulk/real/oxphos_module_test.csv", f"{R}/pseudobulk/real/oxphos_animal_scores.csv",
+            f"{R}/pseudobulk/real/oxphos_aggregate_tests.csv",
+            f"{R}/bone_marrow/abundance_tests.csv", f"{R}/bone_marrow/abundance_props.csv",
+            f"{R}/bone_marrow/study_design.csv",
+            "scripts/figures/fig_bone_marrow.R", "scripts/figures/fig_bm_design.R", "scripts/figures/fig_bm_age_matrix.R"
+    output: "work/figures/fig_bone_marrow.svg", "work/figures/fig_bone_marrow.pdf",
+            f"{R}/pseudobulk/real/main_panel_c_data.csv"
+    log:    "work/logs/fig_bone_marrow.log"
+    conda:  "envs/figures.yml"
+    shell:  "LC_ALL=en_US.UTF-8 Rscript scripts/figures/fig_bone_marrow.R > {log} 2>&1"
+
+rule fig_bm_supp_atlas:
+    input:  CAMERA_FIG, FIG_HELPERS, BM["umap"].values(), f"{R}/pseudobulk/real/concordance_perm.csv",
+            "scripts/figures/fig_bm_supp_atlas.R", "scripts/figures/fig_bm_concordance.R"
+    output: f"{R}/pseudobulk/real/concordance_perm_p.csv", f"{R}/pseudobulk/real/femur_humerus_concordance_camera.csv",
+            "work/figures/fig_bm_supp_atlas.svg", "work/figures/fig_bm_supp_atlas.pdf"
+    log:    "work/logs/fig_bm_supp_atlas.log"
+    conda:  "envs/figures.yml"
+    shell:  "LC_ALL=en_US.UTF-8 Rscript scripts/figures/fig_bm_supp_atlas.R > {log} 2>&1"
+
+rule fig_bm_supp_modules:
+    input:  CAMERA_FIG, FIG_HELPERS, "scripts/figures/fig_bm_supp_modules.R", "scripts/figures/fig_bm_age_matrix.R"
+    output: "work/figures/fig_bm_supp_modules.svg", "work/figures/fig_bm_supp_modules.pdf",
+            f"{R}/pseudobulk/real/supp_modules_data.csv"
+    log:    "work/logs/fig_bm_supp_modules.log"
+    conda:  "envs/figures.yml"
+    shell:  "LC_ALL=en_US.UTF-8 Rscript scripts/figures/fig_bm_supp_modules.R > {log} 2>&1"
+
+# cell-level fgsea tables of the bone-marrow-scrna analysis, drawn as they are
+rule fig_bm_supp_cell_fgsea:
+    input:  FIG_HELPERS, BM["fgsea"].values(), "scripts/figures/fig_bm_supp_cell_fgsea.R",
+            "scripts/figures/fig_bm_age_matrix.R", "scripts/figures/fig_bm_concordance.R"
+    output: "work/figures/fig_bm_supp_cell_fgsea.svg", "work/figures/fig_bm_supp_cell_fgsea.pdf",
+            expand("work/figures/fig_bm_lollipop_{c}.{e}", c=["all", "young", "old"], e=["svg", "pdf"]),
+            f"{R}/bm_significant_counts.csv", f"{R}/bm_femur_humerus_concordance.csv",
+            f"{R}/bm_femur_humerus_concordance_flagged.csv"
+    log:    "work/logs/fig_bm_supp_cell_fgsea.log"
+    conda:  "envs/figures.yml"
+    shell:  "LC_ALL=en_US.UTF-8 Rscript scripts/figures/fig_bm_supp_cell_fgsea.R > {log} 2>&1"
+
+# font, size, stroke, clipping and warning checks on a built figure
+rule fig_check:
+    input:  script = "scripts/figures/check_figure.py", log = "work/logs/{fig}.log",
+            figs = multiext("work/figures/{fig}", ".pdf", ".svg")
+    output: "work/logs/{fig}.check"
+    conda:  "envs/check.yml"
+    shell:  "python -I {input.script} work/figures {input.log} {wildcards.fig} > {output} || (cat {output}; exit 1); cat {output}"

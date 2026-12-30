@@ -1,0 +1,7 @@
+name: schisler-pseudobulk-check
+channels: [conda-forge]
+dependencies:
+  - python=3.12.16
+  - numpy=2.5.5
+  - pymupdf=2.2
+  - uharfbuzz=0.57.0

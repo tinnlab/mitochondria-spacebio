@@ -1,0 +1,13 @@
+set_in_source	set_now	module_in_source	module_now	n_genes	reason	approved
+mtDNA/dsRNA Innate Immune: MAVS singlesome	mtDNA/dsRNA Innate Immune: MAVS signalosome	mtDNA/dsRNA Innate Immune	mtDNA/dsRNA Innate Immune	13	typo in the source: the set is the MAVS signalosome (Ifih1, Rigi, Mavs, Trim25 and ISGs)	2026-12-30
+PANoptosis: Necroptosis	PANoptosis: Pyroptosis	PANoptosis	PANoptosis	11	source Necroptosis set holds the inflammasome/pyroptosis genes (Nlrp3, Pycard, Casp1, Gsdmd); labels swapped	2026-12-04
+PANoptosis: Necroptosis: NLRP3-I	PANoptosis: Pyroptosis: NLRP3-I	PANoptosis	PANoptosis	7	source Necroptosis set holds the inflammasome/pyroptosis genes (Nlrp3, Pycard, Casp1, Gsdmd); labels swapped	2026-12-04
+PANoptosis: Necroptosis: Inflammasome	PANoptosis: Pyroptosis: Inflammasome	PANoptosis	PANoptosis	4	source Necroptosis set holds the inflammasome/pyroptosis genes (Nlrp3, Pycard, Casp1, Gsdmd); labels swapped	2026-12-04
+PANoptosis: Pyroptosis	PANoptosis: Necroptosis	PANoptosis	PANoptosis	7	source Pyroptosis set holds the necroptosis genes (Fadd, Ripk1, Ripk3, Mlkl); labels swapped	2026-12-04
+PANoptosis: Pyroptosis: Intrinsic	PANoptosis: Necroptosis: Intrinsic	PANoptosis	PANoptosis	4	source Pyroptosis set holds the necroptosis genes (Fadd, Ripk1, Ripk3, Mlkl); labels swapped	2026-12-04
+OXPHOS: Complex I-IV	OXPHOS: Complex I-V	OXPHOS	OXPHOS	149	confirmed by Afshin Beheshti (2026-12-04): the set is Complex I-V; 172 of its 174 source entries are in the union of the Complex I-V sets, including 44 of 46 Complex V entries (the 5 differences are spelling variants; cleaned, the set equals the union, 149 genes)	2026-12-04
+Cytosolic Protein Import	Mitochondrial Protein Import	Cytosolic Protein Import	Mitochondrial Protein Import	30	the set is the TOMM/TIMM mitochondrial import machinery	2026-12-04
+Cytosolic Protein Import: Tomm	Mitochondrial Protein Import: Tomm	Cytosolic Protein Import	Mitochondrial Protein Import	9	the set is the TOMM/TIMM mitochondrial import machinery	2026-12-04
+Cytosolic Protein Import: Timm	Mitochondrial Protein Import: Timm	Cytosolic Protein Import	Mitochondrial Protein Import	13	the set is the TOMM/TIMM mitochondrial import machinery	2026-12-04
+Cytosolic Protein Import: Pre-sequence Cleavage	Mitochondrial Protein Import: Pre-sequence Cleavage	Cytosolic Protein Import	Mitochondrial Protein Import	7	the set is the TOMM/TIMM mitochondrial import machinery	2026-12-04
+Cytosolic Protein Import: Thioprotein Import	Mitochondrial Protein Import: Thioprotein Import	Cytosolic Protein Import	Mitochondrial Protein Import	2	the set is the TOMM/TIMM mitochondrial import machinery	2026-12-04

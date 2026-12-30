@@ -1,0 +1,135 @@
+# Configuration of the bone marrow pseudobulk analysis (Fig 6, Figs S8 to S10).
+# Paths are relative to this folder. Inputs and outputs are under work/, which is not
+# committed; README lists the files to place there.
+
+gene_sets:
+  # the 145 consortium sets, cleaned to current MGI symbols and corrected (committed)
+  clean_gmt: gene-sets/MT-SpaceBio_mouse_clean.gmt
+  # MitoCarta3.0 mouse workbook (Broad; not redistributed, see README)
+  mitocarta: work/reference/mitocarta/Mouse.MitoCarta3.0.xls
+  # written by rule bm_gene_sets: the 145 sets plus the additions below, and the same
+  # GMT in the gene names of the bone marrow objects (the GMT every set test reads)
+  gmt: work/results/gene-sets/MT-SpaceBio_mouse_clean.gmt
+  bm_gmt: work/results/gene-sets/MT-SpaceBio_mouse_clean.bm_objects.gmt
+  clean:
+    # flagged, never mapped: human-only families (a mouse ortholog would be a guess)
+    human_only: ["^HLA-", "^CXCL8$", "^IL8$", "^MIR[0-9]", "^KIR[0-9]"]
+    # sets added for approved figure rows that have no consortium set; symbols cleaned by the same rules
+    additions:
+      - {set: "MitoCarta3.0: Mitochondrial central dogma", module: "MitoCarta3.0 (not from the MT-SpaceBio consortium source)", mitopathway: "Mitochondrial central dogma",
+         approved: 2026-12-04, reason: "MT-Central Dogma figure row"}
+  # no set of the clean GMT is flagged
+  unresolved: {}
+  # the cell-level fgsea tables (Fig S10) use the gene set file of the original
+  # analysis. Two of its sets are not interpretable and are drawn as untested:
+  unresolved_rds:
+    Antioxidant Defenses: "unresolved: source set is a copy of Nucleotide Synthesis; not tested"
+    MT-Complexs: "unresolved: Mt- symbols match no gene; not tested"
+  # display names for those tables, as corrected in the clean GMT (manifest/gene-set-corrections.tsv)
+  rds_relabel: {Necroptosis: Pyroptosis, Pyroptosis: Necroptosis, "Complex I-IV": "Complex I-V"}
+
+# Figure rows: paper pathway name -> set in the clean GMT. module is the figure
+# grouping; label (where given) is the row label the figures print.
+pathways:
+  OXPHOS:               {module: OXPHOS, set: "OXPHOS"}
+  Complex I-IV:         {module: OXPHOS, set: "OXPHOS: Complex I-V", label: "Complex I\u2013V", approved: 2026-12-04}   # set renamed from Complex I-IV (Afshin, 2026-12-04); key kept as the row id
+  Complex I:            {module: OXPHOS, set: "OXPHOS: Complex I"}
+  Complex II:           {module: OXPHOS, set: "OXPHOS: Complex II"}
+  Complex III:          {module: OXPHOS, set: "OXPHOS: Complex III"}
+  Complex IV:           {module: OXPHOS, set: "OXPHOS: Complex IV"}
+  Complex V:            {module: OXPHOS, set: "OXPHOS: Complex V"}
+  mtDNA complexes:      {module: OXPHOS, set: "OXPHOS: mtDNA Complexes", approved: 2026-12-04}
+  MT-Ribosome:          {module: OXPHOS, set: "OXPHOS: MT-Ribosome", approved: 2026-12-04}   # 102, with biogenesis/assembly
+  MT-Biogenesis:        {module: OXPHOS, set: "OXPHOS: MT-Biogenesis"}
+  MT-Protein Import:    {module: OXPHOS, set: "Mitochondrial Protein Import", approved: 2026-12-04}
+  MT-CoQ Synthesis:     {module: Metabolism, set: "Metabolism: CoQ Synthesis", approved: 2026-12-04}
+  MT-Central Dogma:     {module: OXPHOS, set: "MitoCarta3.0: Mitochondrial central dogma", approved: 2026-12-04}   # gene_sets.clean.additions (MitoCarta3.0)
+  MT-DNA tRNA:          {module: OXPHOS, set: "OXPHOS: MT-DNA tRNA"}
+  HIF1a:                {module: "HIF1a/mTOR", set: "HIF", approved: 2026-12-04}
+  HIF1a/mTOR:           {module: "HIF1a/mTOR", set: "HIF/mTOR/Glycolysis", label: "HIF/mTOR/glycolysis", approved: 2026-12-04}
+  mTOR:                 {module: "HIF1a/mTOR", set: "mTOR"}
+  Metabolism:           {module: Metabolism, set: "Metabolism"}
+  Glycolysis:           {module: Metabolism, set: "Metabolism: Glycolysis", approved: 2026-12-04}   # replaces the HIF1a/Glycolysis row
+  TCA Cycle:            {module: Metabolism, set: "Metabolism: TCA Cycle"}
+  Fatty Acid Synthesis: {module: Metabolism, set: "Metabolism: Fatty Acid Synthesis"}
+  Fatty Acid Oxidation: {module: Metabolism, set: "Metabolism: Fatty Acid Oxidation"}
+  ATP/NAD+ Carriers:    {module: Metabolism, set: "Metabolism: ATP/NAD+ Carriers"}
+  Urea Cycle:           {module: Metabolism, set: "Metabolism: Urea Cycle"}
+  Gluconeogenesis:      {module: Metabolism, set: "Metabolism: Gluconeogenesis"}
+  Pentose Phosphate Cycle: {module: Metabolism, set: "Metabolism: NADPH Synthesis-pentose Phosphate Cycle"}
+  Nucleotide Synthesis: {module: Metabolism, set: "Metabolism: Nucleotide Synthesis"}
+  Folate / Single Carbon: {module: Metabolism, set: "Metabolism: Folate Single Carbon Metabolism"}
+  Peroxisome:           {module: Metabolism, set: "Metabolism: Peroxisome"}
+  Antioxidant Defenses: {module: Metabolism, set: "Antioxidant Defenses"}
+  Innate Immune:        {module: Immune, set: "Innate Immune"}
+  Canonical:            {module: Immune, set: "Innate Immune: Canonical"}
+  Non-Canonical:        {module: Immune, set: "Innate Immune: Non-Canonical"}
+  Inflammation:         {module: Immune, set: "Innate Immune: Inflammation"}
+  Adaptive Immune:      {module: Immune, set: "Adaptive Immune"}
+  Antigen Presentation: {module: Immune, set: "Adaptive Immune: Antigen Presentation", label: "Antigen presentation (MHC II)", approved: 2026-12-04}
+  Cytokines:            {module: Immune, set: "Adaptive Immune: Cytokines"}
+  Interleukins:         {module: Immune, set: "Adaptive Immune: Interleukins"}
+  mtDNA/dsRNA:          {module: Immune, set: "mtDNA/dsRNA Innate Immune"}
+  mtDNA/dsRNA Activated: {module: Immune, set: "mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA", approved: 2026-12-04}  # by name
+  mtDNA Activated:      {module: Immune, set: "mtDNA/dsRNA Innate Immune: mtDNA", approved: 2026-12-04}   # by name
+  mtdsRNA Activated:    {module: Immune, set: "mtDNA/dsRNA Innate Immune: mtdsRNA", approved: 2026-12-04}   # by name
+  ISR:                  {module: Immune, set: "ISR"}
+  UPR:                  {module: Immune, set: "UPR MT/ER"}
+  Induced Senescence:   {module: Immune, set: "Senescence: Induced"}
+  Inhibited Senescence: {module: Immune, set: "Senescence: Inhibited"}
+  PANoptosis:           {module: Immune, set: "PANoptosis", approved: 2026-12-04}
+  Necroptosis:          {module: Immune, set: "PANoptosis: Necroptosis"}   # Fadd/Ripk1/Ripk3/Mlkl after the correction
+  Pyroptosis:           {module: Immune, set: "PANoptosis: Pyroptosis"}    # inflammasome genes after the correction
+  Apoptosis:            {module: Immune, set: "PANoptosis: Apoptosis"}
+  Extracellular Matrix: {module: Immune, set: "Extracellular Matrix"}
+  Mitophagy:            {module: Mitophagy, set: "Mitophagy", approved: 2026-12-04}
+  Fe-S clusters:        {module: "Fe-S", set: null}
+
+
+bone_marrow:
+  # labeled objects of the bone-marrow-scrna processing (README, "Inputs")
+  sample_key: work/inputs/bone-marrow-objects/mouse_sample_key.tsv
+  objects:
+    femur:   {rds: work/inputs/bone-marrow-objects/OSD-402_femur/marrow.seurat.rds,   cells: work/inputs/bone-marrow-objects/OSD-402_femur/cells.tsv.gz}
+    humerus: {rds: work/inputs/bone-marrow-objects/OSD-403_humerus/marrow.seurat.rds, cells: work/inputs/bone-marrow-objects/OSD-403_humerus/cells.tsv.gz}
+  # cell-level fgsea tables of the bone-marrow-scrna analysis (Fig S10 only)
+  fgsea:
+    femur:   work/inputs/cell-level-fgsea/OSD-402_femur_existing_fgsea.csv
+    humerus: work/inputs/cell-level-fgsea/OSD-403_humerus_existing_fgsea.csv
+  umap:      # stored per-bone embedding from cells.tsv.gz (rule bm_umap)
+    femur:   work/results/processed/umap_femur.csv
+    humerus: work/results/processed/umap_humerus.csv
+  fdr: 0.05
+  # facet order of Fig 6 panels B to D, left to right; wider gap between the bones
+  facets:
+    order: [[Femur, Young], [Femur, Old], [Humerus, Young], [Humerus, Old]]
+    gap_mm: {within: 1.5, between: 5}
+  # row labels drawn bold in the Fig 6A colour
+  highlight: [granulocyte, immature_B_cell, monocyte]
+  # Fig 6C rows, in this order (pathways above)
+  panel_c: [OXPHOS, Complex I-IV, Complex I, Complex II, Complex III, Complex IV, Complex V,
+            mtDNA complexes, MT-Ribosome, MT-Biogenesis, MT-Protein Import, MT-Central Dogma]
+  # the pre-specified OXPHOS module test (union of these rows' sets), fixed on 2026-12-03
+  # before the module result was seen
+  oxphos_module: [OXPHOS, Complex I-IV, Complex I, Complex II, Complex III, Complex IV, Complex V,
+                  mtDNA complexes, MT-Ribosome, MT-Biogenesis, MT-Protein Import, MT-CoQ Synthesis]
+  contrasts:
+    all:   "Flight vs Ground"
+    young: "Young age: Flight vs Ground"
+    old:   "Old age: Flight vs Ground"
+
+pseudobulk:
+  # standard name -> column in the object's cell metadata (a run may override)
+  columns: {animal_id: animal_id, bone: bone, condition: condition, age: age, cell_type: cell_type}
+  min_cells: 20          # pseudobulk samples (animal x bone x cell type) under this are dropped and listed
+  # set size limits of camera and fry (genes of a set present in the fit)
+  fgsea: {min_size: 5, max_size: 500}
+  # fry for these tests only; FDR threshold of the calls
+  set_tests: {fry_tests: [flight_young, flight_old], fdr: 0.05}
+  runs:
+    real:
+      columns: {age: age_group, cell_type: predicted.id}
+      objects:
+        femur:   {path: work/inputs/bone-marrow-objects/OSD-402_femur/marrow.seurat.rds, const: {bone: Femur}}
+        humerus: {path: work/inputs/bone-marrow-objects/OSD-403_humerus/marrow.seurat.rds, const: {bone: Humerus}}
+      gene_sets: work/results/gene-sets/MT-SpaceBio_mouse_clean.bm_objects.gmt

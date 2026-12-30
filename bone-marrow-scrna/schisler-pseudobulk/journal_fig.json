@@ -1,0 +1,94 @@
+{
+  "_comment": "Project override for Space Mito 2.0 (Cell Press Blue). Arial because the whole consortium figure set is in Arial (JCS, 2026-12-02). Widths are Cell Press: 85, 114, 174 mm, uppercase panel labels; read 2026-12-02 from secondary summaries of the Cell Press figure guidelines, confirm against the journal's own page before final export. All three width keys carried so no script falls back to the 89/136/183 lab values.",
+  "widths_mm": {
+    "1col": 85,
+    "1.5col": 114,
+    "2col": 174
+  },
+  "fonts": {
+    "collab": "Arial"
+  },
+  "default_font": "collab",
+  "default_labels": "upper",
+  "_palette_comment": "Data colors for this project. Direction (down/up) is reserved for NES sign everywhere in the bone marrow figure; cell-type hues avoid that blue and red so neither meaning borrows the other's colour. Lineages share a hue family, members step in lightness. Checked for deuteranopia/protanopia separation between lineages, not within.",
+  "palette": {
+    "direction": {
+      "down": "#2166AC",
+      "up": "#B2182B",
+      "ns": "#D0D0D0"
+    },
+    "status": {
+      "_comment": "a result that cannot be estimated (Fig 5A: RR-1 NASA liver protein, flight confounded with TMT plex)",
+      "not_estimable": "#E3E3E3"
+    },
+    "celltype": {
+      "hematopoietic_precursor_cell": "#7F5F3F",
+      "promonocyte": "#F5C26B",
+      "monocyte": "#E69F00",
+      "macrophage": "#9E6A00",
+      "granulocytopoietic_cell": "#D9C759",
+      "granulocyte": "#A89A2E",
+      "basophil": "#6E6516",
+      "proerythroblast": "#D9A6D4",
+      "erythroblast": "#A2559D",
+      "Fraction_A_pre_pro_B_cell": "#99DBC6",
+      "early_pro_B_cell": "#45BC97",
+      "late_pro_B_cell": "#009E73",
+      "immature_B_cell": "#00664A",
+      "T_cell": "#4D4D4D"
+    },
+    "condition": {
+      "flight": "#1A1A1A",
+      "ground": "#9A9A9A"
+    }
+  },
+  "celltype_order": [
+    "hematopoietic_precursor_cell",
+    "promonocyte",
+    "monocyte",
+    "macrophage",
+    "granulocytopoietic_cell",
+    "granulocyte",
+    "basophil",
+    "proerythroblast",
+    "erythroblast",
+    "Fraction_A_pre_pro_B_cell",
+    "early_pro_B_cell",
+    "late_pro_B_cell",
+    "immature_B_cell",
+    "T_cell"
+  ],
+  "_celltype_label_comment": "Two-line forms for the narrow header caps. A hard hyphen before the line break (Pro-\\nmono) is part of the name and is kept on one line; a soft hyphen (\\u00ad) marks a break that exists only for wrapping, so Granulo\\u00ad\\npoietic is Granulo-/poietic in a cap and Granulopoietic everywhere else. ct_label() in R/bm_data.R applies this.",
+  "celltype_label": {
+    "hematopoietic_precursor_cell": "HPC",
+    "promonocyte": "Pro-\nmono",
+    "monocyte": "Mono",
+    "macrophage": "Mac",
+    "granulocytopoietic_cell": "Granulo\u00ad\npoietic",
+    "granulocyte": "Gran",
+    "basophil": "Baso",
+    "proerythroblast": "Pro-\nery",
+    "erythroblast": "Ery",
+    "Fraction_A_pre_pro_B_cell": "Pre-\npro-B",
+    "early_pro_B_cell": "Early\npro-B",
+    "late_pro_B_cell": "Late\npro-B",
+    "immature_B_cell": "Imm.\nB",
+    "T_cell": "T"
+  },
+  "lineage": {
+    "hematopoietic_precursor_cell": "Prog.",
+    "promonocyte": "Monocytic",
+    "monocyte": "Monocytic",
+    "macrophage": "Monocytic",
+    "granulocytopoietic_cell": "Granulocytic",
+    "granulocyte": "Granulocytic",
+    "basophil": "Granulocytic",
+    "proerythroblast": "Erythroid",
+    "erythroblast": "Erythroid",
+    "Fraction_A_pre_pro_B_cell": "B lymphoid",
+    "early_pro_B_cell": "B lymphoid",
+    "late_pro_B_cell": "B lymphoid",
+    "immature_B_cell": "B lymphoid",
+    "T_cell": "T"
+  }
+}
